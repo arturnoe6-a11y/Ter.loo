@@ -9,7 +9,7 @@ referentieregio, gerecht en woonmaatschappij.
     python3 -m http.server 8000
 
 Open daarna http://localhost:8000. Rechtstreeks dubbelklikken op `index.html` werkt niet: de browser laadt de data dan niet.
-De tijdlijn van de gemeentefusies (1961-2025) staat op http://localhost:8000/fusies.html.
+Bovenaan wissel je tussen Besturen en Fusies: een tijdlijn van alle gemeentefusies (1961-2025), rechtstreeks via `#fusies-1977`.
 Er is geen buildstap; elke statische hosting volstaat.
 
 ## Bronnen

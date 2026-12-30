@@ -51,7 +51,7 @@ Een gemeente mag in meer dan één zone van een type zitten als dat echt zo is (
 Antwerpen bij de eerstelijnszones); dat staat dan in de omschrijving.
 
 ## data/fusies.json
-Gemaakt door `scripts/fusies/maak.py`, gebruikt door `fusies.html`.
+Gemaakt door `scripts/fusies/maak.py`, gebruikt door `fusies.js` (weergave Fusies en de fusiegeschiedenis in het detailpaneel).
 ```
 { "telling": { "<jaar>": aantal gemeenten },
   "stappen": { "<deelgemeente-id>": [[jaar, kern-id, naam van de gemeente], ...] } }

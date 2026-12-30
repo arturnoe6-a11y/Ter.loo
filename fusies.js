@@ -1,5 +1,5 @@
-/* Tijdlijn van de gemeentefusies. Data: data/geo.json en data/fusies.json (zie docs/datacontract.md). */
-{
+/* Weergave "Fusies": tijdlijn van de gemeentefusies. app.js laadt de data en gebruikt window.Fusies. */
+window.Fusies = (() => {
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
 const norm = s => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
@@ -22,6 +22,7 @@ const UITLEG = {
 };
 const plek = new Map();              // id -> {id, naam, gemeente, stappen: [{jaar, kern, naam}]}
 const stand = new Map();             // jaar -> {eenheden: Map(kern -> eenheid), van: Map(plek-id -> eenheid), mesh, oud}
+const kern = new Map();               // slug -> plek die de kern van de gemeente van vandaag is
 const nieuw = new Map();              // slug -> {oud, naam, vanaf, al}: naamswijziging na de laatste fusie
 const S = { jaar: 1977, alle: false, plek: null };
 const doek = $('doek'), ctx = doek.getContext('2d');
@@ -29,14 +30,14 @@ let geo, tekenaar, omtrek, brussel, T = d3.zoomIdentity, W = 0, H = 0, basis = 1
 
 let K = {};
 function leesKleuren() { // light-dark() oplossen via een echt element
-  const e = document.createElement('i'); document.body.append(e);
+  const e = document.createElement('i'); $('fusies').append(e);
   for (const n of ['land', 'eerder', 'nieuw', 'grens', 'brussel', 'halo', 'inkt', 'paneel', ...GOLVEN.map(j => 'j' + j)]) { e.style.color = `var(--${n})`; K[n] = getComputedStyle(e).color; }
   e.remove();
 }
 
 /* ---------- Data ---------- */
 const eenheidIn = (p, jaar) => p.stappen.findLast(s => s.jaar <= jaar);
-function bouw(jaar) {
+function groep(jaar) { // welke gemeenten bestonden er in dit jaar, zonder vormen
   if (stand.has(jaar)) return stand.get(jaar);
   const vorig = JAREN[JAREN.indexOf(jaar) - 1], eenheden = new Map(), van = new Map();
   for (const p of plek.values()) {
@@ -44,22 +45,28 @@ function bouw(jaar) {
     if (!eenheden.has(s.kern)) eenheden.set(s.kern, { kern: s.kern, naam: s.naam, plekken: [], delen: [], laatste: 0 });
     const e = eenheden.get(s.kern); e.plekken.push(p); van.set(p.id, e);
   }
-  const V = vorig && bouw(vorig);
+  const V = vorig && groep(vorig);
   for (const e of eenheden.values()) {
     if (V) {
       const d = new Map(); for (const p of e.plekken) { const o = V.van.get(p.id); d.set(o, (d.get(o) || 0) + 1); }
       e.delen = [...d].map(([o, n]) => ({ naam: o.naam, kern: o.kern, deels: n < o.plekken.length, laatste: o.laatste, n })).sort(abc);
       const groei = e.delen.length > 1; e.nieuw = groei; e.laatste = groei ? jaar : e.delen[0].laatste;
     }
+  }
+  const r = { eenheden, van, V }; stand.set(jaar, r); return r;
+}
+function bouw(jaar) { // met vormen, voor de kaart
+  const r = groep(jaar), { eenheden, van, V } = r; if (r.grens) return r;
+  for (const e of eenheden.values()) {
     e.vorm = topojson.merge(geo, e.plekken.flatMap(p => p.vormen));
     e.pad = new Path2D(tekenaar(e.vorm)); e.opp = tekenaar.area(e.vorm); e.kader = tekenaar.bounds(e.vorm);
     e.punt = tekenaar.centroid(d3.greatest(e.vorm.coordinates.map(c => ({ type: 'Polygon', coordinates: c })), g => tekenaar.area(g)));
   }
   const nr = new Map(geo.objects.deelgemeenten.geometries.map(g => [g, van.get(g.id)]));
   const lijnen = f => new Path2D(tekenaar(topojson.mesh(geo, geo.objects.deelgemeenten, f)) || '');
-  const r = { eenheden, van, grens: lijnen((a, b) => a !== b && nr.get(a) !== nr.get(b)) };
+  r.grens = lijnen((a, b) => a !== b && nr.get(a) !== nr.get(b));
   r.oud = V ? lijnen((a, b) => a !== b && nr.get(a) === nr.get(b) && V.van.get(a.id) !== V.van.get(b.id)) : new Path2D();
-  stand.set(jaar, r); return r;
+  return r;
 }
 const nu = () => bouw(S.jaar);
 const kleurVan = e => S.alle ? (e.laatste ? K['j' + e.laatste] : K.land) : e.nieuw ? K.nieuw : e.laatste ? K.eerder : K.land;
@@ -89,7 +96,7 @@ function echt() {
   }
   doek.dataset.namen = n;
 }
-const zoom = d3.zoom().scaleExtent([.5, 60]).on('zoom', e => { T = e.transform; $('tip').hidden = true; teken(); });
+const zoom = d3.zoom().scaleExtent([.5, 60]).on('zoom', e => { T = e.transform; $('f-tip').hidden = true; teken(); });
 function naar(kader, max = 9) {
   const [[a, b], [c, d]] = kader, m = Math.min(28, W / 12), k = Math.min((W - 2 * m) / (c - a), (H - 2 * m) / (d - b), basis * max);
   const t = d3.zoomIdentity.translate(W / 2 - k * (a + c) / 2, H / 2 - k * (b + d) / 2).scale(k), s = d3.select(doek);
@@ -98,7 +105,7 @@ function naar(kader, max = 9) {
 const heel = () => naar(tekenaar.bounds(geoAlles));
 let geoAlles;
 function maat() {
-  const r = doek.getBoundingClientRect(), eerst = !W, dpr = Math.min(devicePixelRatio || 1, 2); W = r.width; H = r.height; doek.width = W * dpr; doek.height = H * dpr; if (!W) return;
+  const r = doek.getBoundingClientRect(); if (!r.width) return; const eerst = !W, dpr = Math.min(devicePixelRatio || 1, 2); W = r.width; H = r.height; doek.width = W * dpr; doek.height = H * dpr; if (!W) return;
   const [[a, b], [c, d]] = tekenaar.bounds(geoAlles), m = Math.min(28, W / 12), oud = basis; basis = Math.min((W - 2 * m) / (c - a), (H - 2 * m) / (d - b)); zoom.scaleExtent([basis * .7, basis * 40]);
   if (eerst || Math.abs(T.k - oud) < 1e-6) d3.select(doek).interrupt().call(zoom.transform, d3.zoomIdentity.translate(W / 2 - basis * (a + c) / 2, H / 2 - basis * (b + d) / 2).scale(basis));
   teken();
@@ -115,16 +122,23 @@ function onder(x, y) {
 const delen = e => e.delen.map(d => d.naam + (d.deels ? ' (deel)' : '')).join(', ');
 const sleutel = (k, t, n = '') => `<li><i style="--k:var(--${k})"></i><span>${t}</span><b>${n}</b></li>`;
 const infoKnop = '<button type="button" class="info-mobiel" data-info>Over deze kaart</button>';
+function weg(p) { // de jaren waarin er voor deze plek iets veranderde
+  const stap = [];
+  for (const jr of JAREN) { const e = groep(jr).van.get(p.id); if (jr === 1961 || e.delen.length > 1 || e.naam !== stap.at(-1).e.naam) stap.push({ jr, e }); }
+  return stap;
+}
+function wegHtml(p, jaar) {
+  const stap = weg(p), actief = jaar && stap.findLast(s => s.jr <= jaar), nw = nieuw.get(p.slug);
+  return `<ol class="weg">${stap.map(s => `<li class="${s === actief ? 'nu' : ''}" style="--k:var(--${s.jr === 1961 ? 'land' : 'j' + s.jr})"><button type="button" data-jaar="${s.jr}" aria-label="Toon ${s.jr} op de fusiekaart">${s.jr}</button><p><b>${esc(s.e.naam)}</b></p><small>${
+    s.jr === 1961 ? (s.e.kern === p.id || p.los ? 'Zelfstandige gemeente' : `Al deel van ${esc(s.e.naam)}`) : s.e.delen.length > 1 ? `Fusie van ${esc(delen(s.e))}` : 'Overgang naar deze gemeente'}</small></li>`).join('')}${nw ? `<li style="--k:var(--j2025)"><p><b>${datum(nw.vanaf)}</b></p><p><b>${esc(nw.naam)}</b></p><small>Nieuwe naam van ${esc(nw.oud)}</small></li>` : ''}</ol>`;
+}
 function paneel() {
   const st = nu(), j = S.jaar, el = $('inhoud');
   if (S.plek) {
-    const p = plek.get(S.plek), stap = [], nw = nieuw.get(p.slug);
-    for (const jr of JAREN) { const e = bouw(jr).van.get(p.id); if (jr === 1961 || e.delen.length > 1 || e.naam !== stap.at(-1).e.naam) stap.push({ jr, e }); }
-    const actief = stap.findLast(s => s.jr <= j);
+    const p = plek.get(S.plek);
     el.innerHTML = `<button type="button" class="terug" data-terug>Terug naar ${S.alle ? 'alle jaren' : j}</button><h2 style="font-size:30px">${esc(p.naam)}</h2>
-      <p class="som">${stap.length === 1 ? 'Sinds 1961 nooit gefuseerd.' : `Hoort vandaag bij ${esc(p.gemeente)}.`}</p>
-      <ol class="weg">${stap.map(s => `<li class="${s === actief ? 'nu' : ''}" style="--k:var(--${s.jr === 1961 ? 'land' : 'j' + s.jr})"><button type="button" data-jaar="${s.jr}">${s.jr}</button><p><b>${esc(s.e.naam)}</b></p><small>${
-        s.jr === 1961 ? (s.e.kern === p.id || p.los ? 'Zelfstandige gemeente' : `Al deel van ${esc(s.e.naam)}`) : s.e.delen.length > 1 ? `Fusie van ${esc(delen(s.e))}` : 'Overgang naar deze gemeente'}</small></li>`).join('')}${nw ? `<li style="--k:var(--j2025)"><p><b>${datum(nw.vanaf)}</b></p><p><b>${esc(nw.naam)}</b></p><small>Nieuwe naam van ${esc(nw.oud)}</small></li>` : ''}</ol>${infoKnop}`;
+      <p class="som">${weg(p).length === 1 ? 'Sinds 1961 nooit gefuseerd.' : `Hoort vandaag bij ${esc(p.gemeente)}.`}</p>
+      ${wegHtml(p, j)}<button type="button" class="terug" data-bestuur="${esc(p.id)}">Bekijk het bestuur van ${esc(p.gemeente)}</button><br>${infoKnop}`;
   } else if (S.alle) {
     const tel = d3.rollup(st.eenheden.values(), v => v.length, e => e.laatste);
     el.innerHTML = `<h2>1961-2025</h2><p class="som">Van ${nl(telling[1961])} naar ${nl(telling[2025])} gemeenten.</p><p class="uitleg">De kleur toont wanneer elke gemeente van vandaag voor het laatst fuseerde. Kies een jaar om de fusies van toen te zien.</p>
@@ -140,9 +154,9 @@ function tijdlijn() {
   $('jaren').innerHTML = JAREN.map(j => `<button type="button" data-jaar="${j}" aria-label="${j}: ${telling[j]} gemeenten"><span>${telling[j]}</span><i style="--h:${telling[j] / telling[1961]}"></i><b>${j}</b></button>`).join('') + '<button type="button" class="alle" data-jaar="alle"><i></i><b>Alle</b></button>';
 }
 function toon({ houHash } = {}) {
-  hover = null; $('tip').hidden = true;
+  hover = null; $('f-tip').hidden = true;
   for (const b of $('jaren').children) b.setAttribute('aria-pressed', b.dataset.jaar === (S.alle ? 'alle' : String(S.jaar)));
-  if (!houHash) try { history.replaceState(null, '', '#' + (S.alle ? 'alle' : S.jaar)); } catch { /* kader zonder history */ }
+  if (!houHash) try { history.replaceState(null, '', '#fusies-' + (S.alle ? 'alle' : S.jaar)); } catch { /* kader zonder history */ }
   paneel(); teken();
 }
 function kiesJaar(j) { S.alle = j === 'alle'; S.jaar = S.alle ? 2025 : +j; const r = S.plek; toon(); if (!r) $('inhoud').scrollTop = 0; }
@@ -155,56 +169,72 @@ function speel() {
   timer = setInterval(() => { const n = JAREN[JAREN.indexOf(S.jaar) + 1]; if (n) kiesJaar(n); if (!n || n === 2025) stop(); }, 2200);
 }
 function zoek() {
-  const q = norm($('zoek').value), l = $('treffers'); l.hidden = !q; if (!q) return;
+  const q = norm($('f-zoek').value), l = $('treffers'); l.hidden = !q; if (!q) return;
   const r = index.filter(x => (' ' + x.n).includes(' ' + q)).sort((a, b) => (b.n === q) - (a.n === q) || a.naam.length - b.naam.length || abc(a, b)).slice(0, 12);
   l.innerHTML = r.map(x => `<li><button type="button" data-tref="${esc(x.plek)}" ${x.jaar ? `data-in="${x.jaar}"` : ''}>${esc(x.naam)}<small>${esc(x.uitleg)}</small></button></li>`).join('') || '<li><p>Niets gevonden.</p></li>';
 }
 
 /* ---------- Start ---------- */
-const lees = async n => { const r = await fetch(`data/${n}.json`); if (!r.ok) throw Error(`${n}.json: ${r.status}`); return r.json(); };
-async function start() {
-  let F; [geo, F] = await Promise.all([lees('geo'), lees('fusies')]); telling = F.telling;
-  const gem = new Map(geo.objects.gemeenten.geometries.map(g => [g.id, g]));
+let naarBestuur = () => {}, klaar = false;
+function init(bronGeo, F, terug) { // enkel de gegevens; de kaart zelf volgt bij de eerste keer openen
+  naarBestuur = terug; telling = F.telling;
+  const dg = bronGeo.objects.deelgemeenten, gem = new Map(bronGeo.objects.gemeenten.geometries.map(g => [g.id, g]));
+  geo = { ...bronGeo, objects: { ...bronGeo.objects, deelgemeenten: { ...dg, geometries: [...dg.geometries] } } };
   for (const g of gem.values()) { const e = g.properties; if (e.nieuweNaam) nieuw.set(g.id, { oud: e.naam, naam: e.nieuweNaam, vanaf: e.nieuweNaamVanaf, al: vandaag() >= e.nieuweNaamVanaf }); }
   // Gemeenten zonder deelgemeenten als één deel toevoegen, zodat één laag volstaat
-  const met = new Set(geo.objects.deelgemeenten.geometries.map(g => g.properties.gemeente));
+  const met = new Set(dg.geometries.map(g => g.properties.gemeente));
   for (const g of gem.values()) if (!met.has(g.id)) geo.objects.deelgemeenten.geometries.push({ ...g, properties: { naam: g.properties.naam, gemeente: g.id, los: true } });
-  geoAlles = topojson.merge(geo, geo.objects.gemeenten.geometries);
-  tekenaar = d3.geoPath(d3.geoMercator().fitSize([1000, 460], geoAlles)); omtrek = new Path2D(tekenaar(geoAlles)); brussel = new Path2D(tekenaar(topojson.feature(geo, geo.objects.brussel)));
   for (const g of geo.objects.deelgemeenten.geometries) {
     const { naam, gemeente, los } = g.properties, s = F.stappen[g.id] || [[1961, g.id, naam]];
     plek.set(g.id, { id: g.id, naam, los, slug: gemeente, gemeente: nieuw.get(gemeente)?.al ? nieuw.get(gemeente).naam : gem.get(gemeente).properties.naam, vormen: [g], stappen: s.map(([jaar, kern, n]) => ({ jaar, kern, naam: n })) });
   }
+  for (const p of plek.values()) if (p.stappen.at(-1).kern === p.id) kern.set(p.slug, p);
   for (const p of plek.values()) index.push({ naam: p.naam, n: norm(p.naam), plek: p.id, uitleg: p.gemeente === p.naam ? 'Gemeente' : `Nu in ${p.gemeente}` });
   const bekend = new Set(index.map(x => x.n)); // verdwenen fusienamen zoals Honsem of Spouwen
   for (const p of plek.values()) p.stappen.forEach((s, i) => { const n = norm(s.naam); if (bekend.has(n)) return; bekend.add(n); const eind = p.stappen[i + 1]?.jaar; index.push({ naam: s.naam, n, plek: p.id, jaar: s.jaar, uitleg: eind ? `Gemeente van ${s.jaar} tot ${eind}` : `Gemeente sinds ${s.jaar}` }); });
-  for (const [slug, w] of nieuw) index.push({ naam: w.naam, n: norm(w.naam), plek: [...plek.values()].find(p => p.slug === slug && p.stappen.at(-1).kern === p.id).id, jaar: 2025, uitleg: `Nieuwe naam van ${w.oud} vanaf ${datum(w.vanaf)}` });
+  for (const [slug, w] of nieuw) index.push({ naam: w.naam, n: norm(w.naam), plek: kern.get(slug).id, jaar: 2025, uitleg: `Nieuwe naam van ${w.oud} vanaf ${datum(w.vanaf)}` });
+}
+function eerste() {
+  klaar = true; geoAlles = topojson.merge(geo, geo.objects.gemeenten.geometries);
+  tekenaar = d3.geoPath(d3.geoMercator().fitSize([1000, 460], geoAlles)); omtrek = new Path2D(tekenaar(geoAlles)); brussel = new Path2D(tekenaar(topojson.feature(geo, geo.objects.brussel)));
   leesKleuren(); tijdlijn();
   d3.select(doek).call(zoom).on('dblclick.zoom', null); new ResizeObserver(maat).observe(doek); maat();
-  const uitHash = () => { const h = location.hash.slice(1); if (h === 'alle' || JAREN.includes(+h)) { S.alle = h === 'alle'; S.jaar = S.alle ? 2025 : +h; } };
-  uitHash(); toon({ houHash: true }); addEventListener('hashchange', () => { uitHash(); toon({ houHash: true }); });
-  document.fonts?.ready.then(teken); $('melding').hidden = true; document.body.classList.add('klaar');
+  document.fonts?.ready.then(teken); $('f-melding').hidden = true;
 }
-document.addEventListener('click', e => {
+/* Voor app.js: plek = deelgemeente-id, gemeenteslug of niets; jaar = jaartal, 'alle' of niets (laatst gekozen) */
+const zoekPlek = id => plek.has(id) ? id : kern.get(id)?.id || null;
+function open(id, jaar) {
+  $('fusies').hidden = false; document.body.classList.add('toont-fusies'); if (!klaar) eerste(); maat();
+  if (jaar === 'alle' || JAREN.includes(+jaar)) { S.alle = jaar === 'alle'; S.jaar = S.alle ? 2025 : +jaar; }
+  const wissel = id && zoekPlek(id) !== S.plek; kiesPlek(id ? zoekPlek(id) : null, wissel);
+}
+function sluit() { stop(); $('fusies').hidden = true; document.body.classList.remove('toont-fusies'); }
+function geschiedenis(id) { // blok voor het detailpaneel van de besturen
+  const p = plek.get(zoekPlek(id)); if (!p) return '';
+  if (weg(p).length === 1) return `<p class="regel">Sinds 1961 nooit gefuseerd.</p>${nieuw.has(p.slug) ? wegHtml(p) : ''}`;
+  return `${!plek.has(id) ? `<p class="regel">Van ${esc(p.naam)}, de kern. Kies hierboven een deelgemeente om haar weg te zien.</p>` : ''}${wegHtml(p)}`;
+}
+$('fusies').addEventListener('click', e => {
   const b = e.target.closest('button'); if (!e.target.closest('.zoek')) $('treffers').hidden = true; if (!b) return; const d = b.dataset;
   if (d.jaar) { stop(); kiesJaar(d.jaar); } else if (d.plek) kiesPlek(d.plek, true); else if ('terug' in d) kiesPlek(null);
-  else if (d.tref) { stop(); $('treffers').hidden = true; $('zoek').value = ''; if (d.in) { S.alle = false; S.jaar = +d.in; } kiesPlek(d.tref, true); }
-  else if ('info' in d || b.id === 'knop-info') $('info').showModal();
+  else if (d.bestuur) { stop(); const p = plek.get(d.bestuur); naarBestuur(p.slug, p.los ? null : p.id); }
+  else if (d.tref) { stop(); $('treffers').hidden = true; $('f-zoek').value = ''; if (d.in) { S.alle = false; S.jaar = +d.in; } kiesPlek(d.tref, true); }
+  else if ('info' in d || b.id === 'f-knop-info') $('f-info').showModal();
 });
-$('speel').onclick = speel; $('heel').onclick = heel;
-$('in').onclick = () => d3.select(doek).call(zoom.scaleBy, 1.6); $('uit').onclick = () => d3.select(doek).call(zoom.scaleBy, 1 / 1.6);
-$('zoek').oninput = zoek; $('zoek').onkeydown = e => { if (e.key === 'Enter') $('treffers').querySelector('button')?.click(); if (e.key === 'Escape') { $('zoek').value = ''; zoek(); } if (e.key === 'ArrowDown') { e.preventDefault(); $('treffers').querySelector('button')?.focus(); } };
-$('treffers').onkeydown = e => { const r = e.target.closest('li'), n = e.key === 'ArrowDown' ? r?.nextSibling : e.key === 'ArrowUp' ? r?.previousSibling || $('zoek') : null; if (n) { e.preventDefault(); (n.querySelector?.('button') || n).focus(); } };
+$('speel').onclick = speel; $('f-heel').onclick = heel;
+$('f-in').onclick = () => d3.select(doek).call(zoom.scaleBy, 1.6); $('f-uit').onclick = () => d3.select(doek).call(zoom.scaleBy, 1 / 1.6);
+$('f-zoek').oninput = zoek; $('f-zoek').onkeydown = e => { if (e.key === 'Enter') $('treffers').querySelector('button')?.click(); if (e.key === 'Escape') { $('f-zoek').value = ''; zoek(); } if (e.key === 'ArrowDown') { e.preventDefault(); $('treffers').querySelector('button')?.focus(); } };
+$('treffers').onkeydown = e => { const r = e.target.closest('li'), n = e.key === 'ArrowDown' ? r?.nextSibling : e.key === 'ArrowUp' ? r?.previousSibling || $('f-zoek') : null; if (n) { e.preventDefault(); (n.querySelector?.('button') || n).focus(); } };
 doek.onclick = e => { const r = doek.getBoundingClientRect(), o = onder(e.clientX - r.left, e.clientY - r.top); kiesPlek(o ? o.p.id : null); };
 doek.onpointermove = e => {
-  if (e.pointerType !== 'mouse' || e.buttons) return; const r = doek.getBoundingClientRect(), o = onder(e.clientX - r.left, e.clientY - r.top), t = $('tip');
+  if (e.pointerType !== 'mouse' || e.buttons) return; const r = doek.getBoundingClientRect(), o = onder(e.clientX - r.left, e.clientY - r.top), t = $('f-tip');
   if (hover !== (o?.e || null)) { hover = o?.e || null; teken(); } t.hidden = !o; if (!o) return;
   t.innerHTML = `<b>${esc(o.e.naam)}</b>${o.p.naam !== o.e.naam ? `<small>Hier: ${esc(o.p.naam)}</small>` : ''}<small>${S.alle ? (o.e.laatste ? `Laatste fusie in ${o.e.laatste}` : 'Nooit gefuseerd') : o.e.nieuw ? `Fusie van ${esc(delen(o.e))}` : o.e.laatste ? `Laatste fusie in ${o.e.laatste}` : 'Nog niet gefuseerd'}</small>`;
   t.style.transform = `translate(${Math.min(e.clientX + 14, innerWidth - t.offsetWidth - 8)}px, ${e.clientY + 18 + t.offsetHeight > innerHeight ? e.clientY - t.offsetHeight - 12 : e.clientY + 18}px)`;
 };
-doek.onpointerleave = () => { hover = null; $('tip').hidden = true; teken(); };
-doek.onkeydown = e => { const s = d3.select(doek), v = { ArrowLeft: [80, 0], ArrowRight: [-80, 0], ArrowUp: [0, 80], ArrowDown: [0, -80] }[e.key]; if (v) { e.preventDefault(); s.call(zoom.translateBy, v[0] / T.k, v[1] / T.k); } else if (e.key === '+' || e.key === '=') $('in').click(); else if (e.key === '-') $('uit').click(); else if (e.key === '0') heel(); };
+doek.onpointerleave = () => { hover = null; $('f-tip').hidden = true; teken(); };
+doek.onkeydown = e => { const s = d3.select(doek), v = { ArrowLeft: [80, 0], ArrowRight: [-80, 0], ArrowUp: [0, 80], ArrowDown: [0, -80] }[e.key]; if (v) { e.preventDefault(); s.call(zoom.translateBy, v[0] / T.k, v[1] / T.k); } else if (e.key === '+' || e.key === '=') $('f-in').click(); else if (e.key === '-') $('f-uit').click(); else if (e.key === '0') heel(); };
 const thema = () => { leesKleuren(); teken(); };
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change', thema); new MutationObserver(thema).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
-start().catch(e => { console.error(e); $('melding').hidden = false; $('melding').textContent = 'De kaart kon niet laden. Vernieuw de pagina of open ze via een webserver.'; });
-}
+return { init, open, sluit, geschiedenis, gekozen: () => plek.get(S.plek) || null, wis: () => S.plek && (kiesPlek(null), true) };
+})();

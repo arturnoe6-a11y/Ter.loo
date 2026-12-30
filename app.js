@@ -583,6 +583,8 @@ function detail() {
 
   <section><h3>Deelgemeenten</h3>${g.deel.length ? `<ul class="knoplijst">${g.deel.map(x => `<li><button type="button" data-deel="${esc(x.id)}" aria-pressed="${S.deel === x.id}">${esc(x.naam)}</button></li>`).join('')}</ul>` : '<p class="regel">Geen deelgemeenten in de kaartgegevens.</p>'}</section>
 
+  ${fusies ? `<section class="fusie-weg"><h3>Fusiegeschiedenis</h3>${window.Fusies.geschiedenis(S.deel || g.slug)}</section>` : ''}
+
   <section><h3>Intercommunales</h3>${!icOk ? `<p>${NB}</p>` : mijnIc.length ? `<ul class="ic-van">${mijnIc.map(i => `<li><button type="button" data-ictoon="${esc(i.id)}"><span>${esc(i.naam)}</span><small>${esc(CATS[i.categorie] || i.categorie)}</small></button></li>`).join('')}</ul>` : '<p class="regel">Geen gevonden in onze lijst.</p>'}</section>
 
   ${zTypes.length ? `<section><h3>Zones</h3><dl class="zones-van">${zTypes.map(t => { const l = zonesVan.get(t.id).get(g.slug); return `<div><dt>${esc(t.enkelvoud)}</dt><dd>${l ? l.map(id => `<button type="button" class="tekstknop" data-zonetoon="${esc(id)}">${esc(zoneById.get(id).naam)}</button>`).join('') : NB}</dd></div>`; }).join('')}</dl></section>` : ''}
@@ -654,7 +656,7 @@ function infoZone(t) {
 }
 function info() {
   const n = [...gem.keys()], heeft = f => n.filter(s => pol(s) && f(pol(s))).length;
-  $('info').innerHTML = `<p>De kaart toont ${gem.size} Vlaamse gemeenten en ${nl(deel.size)} deelgemeenten, met hun bestuur in de periode 2025-2030. Brussel staat er enkel als oriëntatie op.</p>
+  $('info').innerHTML = `<p>De kaart toont ${gem.size} Vlaamse gemeenten en ${nl(deel.size)} deelgemeenten, met hun bestuur in de periode 2025-2030. Onder "Fusies" zie je hoe de gemeenten sinds 1961 zijn samengevoegd. Brussel staat er enkel als oriëntatie op.</p>
   <h3>Hoe volledig zijn de gegevens?</h3><ul><li>Burgemeester: ${heeft(p => p.burgemeester)} van ${gem.size} gemeenten</li><li>Coalitie: ${heeft(p => lijst(p.coalitie).length)} van ${gem.size}</li><li>Zetelverdeling: ${heeft(p => lijst(p.raad?.zetels).length)} van ${gem.size}</li><li>Schepenen: ${heeft(p => lijst(p.schepenen).length)} van ${gem.size}</li><li>Intercommunales: ${ics.length}</li></ul>${zTypes.length ? `<h3>Zones</h3><ul>${zTypes.map(infoZone).join('')}</ul>` : ''}
   <p>Wat we niet in een bron vonden, staat er als "niet bekend". Een ontbrekende intercommunale betekent dus niet dat een gemeente geen lid is. De bronnen staan onderaan bij elke gemeente.${meta.bijgewerkt ? ` Politieke gegevens bijgewerkt op ${esc(new Date(meta.bijgewerkt + 'T12:00').toLocaleDateString('nl-BE', { dateStyle: 'long' }))}.` : ''}</p>
   <h3>Kleuren</h3><p>De kleuren sluiten aan bij de huiskleuren van de partijen. Vlaams Belang en PVDA zijn donkerder gemaakt om ze van N-VA en Vooruit te onderscheiden. Een lokale lijst is grijsblauw, een onbekende partij lichtgrijs met streepjes. Open Vld heet sinds januari 2026 Anders; lokale afdelingen gebruiken soms nog de oude naam.</p>
@@ -675,13 +677,23 @@ function legendeOpen(o, pas = true) { // op gsm: hou de kaart boven het blad zic
   document.body.classList.toggle('legende-open', o); $('legende-greep').setAttribute('aria-expanded', String(o));
   if (pas && smal.matches && T.k < K0 * 1.3) heel(300);
 }
-let eigenHash = null;
+let eigenHash = null, fusies = false; // fusies: is de tijdlijn beschikbaar?
+const inFusies = () => document.body.classList.contains('toont-fusies');
+function toonFusies(plek, jaar) { if (!fusies) return; verbergTip(); markeer(null); window.Fusies.open(plek, jaar); }
+function toonBesturen(slug, deelId) {
+  window.Fusies.sluit(); if (slug) selecteer(slug, { deelId, vlieg: true }); eigenHash = null; schrijfHash();
+  document.querySelector('.kop [aria-pressed=true]').focus({ preventScroll: true });
+}
 function schrijfHash() {
+  if (inFusies()) return;
   const q = new URLSearchParams(); if (S.gemeente) q.set('gemeente', S.gemeente); if (S.deel) q.set('deel', S.deel.split('/')[1]); q.set('modus', S.modus); if (S.modus === 'intercommunale' && S.ic.size) q.set('ic', [...S.ic.keys()].join(',')); if (S.modus === 'zones') { q.set('type', S.zType); if (S.zone) q.set('zone', S.zone); }
   const h = '#' + q; if (h === eigenHash) return; eigenHash = h; try { history.replaceState(null, '', h); } catch { /* ingebed document */ }
 }
 function leesHash(eerste) {
   if (!eerste && location.hash === eigenHash) return;
+  const f = /^#fusies(?:-(\w+))?$/.exec(location.hash);
+  if (f && fusies) { if (eerste) { legende(); kleurKaart(); } toonFusies(window.Fusies.gekozen()?.id, f[1]); return; }
+  if (fusies && inFusies()) window.Fusies.sluit();
   const q = new URLSearchParams(location.hash.slice(1));
   zetModus(q.get('modus') || S.modus); S.ic.clear(); (q.get('ic') || '').split(',').filter(Boolean).forEach(kiesIc);
   if (zTypes.length) { const z = zoneById.get(q.get('zone')), ty = z ? z.type : q.get('type'); S.zone = z ? z.id : null; if (zTypes.some(t => t.id === ty)) S.zType = ty; }
@@ -723,7 +735,8 @@ function koppel() {
   const di = $('detail-inhoud');
   di.addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
-    if (b.dataset.actie === 'sluit') { selecteer(null); $('svg').focus({ preventScroll: true }); }
+    if (b.dataset.jaar) toonFusies(S.deel || S.gemeente, b.dataset.jaar);
+    else if (b.dataset.actie === 'sluit') { selecteer(null); $('svg').focus({ preventScroll: true }); }
     else if (b.dataset.actie === 'geheel') { S.deel = null; selecteer(S.gemeente, { vlieg: true, focus: true }); }
     else if (b.dataset.deel) { const id = b.dataset.deel, uit = S.deel === id, rol = di.scrollTop; selecteer(S.gemeente, { deelId: uit ? null : id }); di.scrollTop = rol; [...di.querySelectorAll('[data-deel]')].find(x => x.dataset.deel === id)?.focus({ preventScroll: true }); if (!uit && !deelZichtbaar()) naarGemeente(gem.get(S.gemeente)); }
     else if (b.dataset.zonetoon) { toonZone(b.dataset.zonetoon); document.body.classList.remove('detail-vol'); heel(600); doelKnop('zone', b.dataset.zonetoon)?.scrollIntoView({ block: 'center' }); }
@@ -759,7 +772,12 @@ function koppel() {
   document.querySelectorAll('dialog').forEach(d => d.addEventListener('click', e => { if (e.target === d || e.target.closest('[data-sluit]')) d.close(); }));
   $('knop-thema').onclick = () => { const t = donker() ? 'light' : 'dark'; document.documentElement.dataset.theme = t; try { localStorage.setItem('thema', t); } catch { /* geen opslag */ } themaKlaar(); };
   matchMedia('(prefers-color-scheme: dark)').addEventListener('change', themaKlaar);
-  addEventListener('keydown', e => { if (e.key === 'Escape' && S.gemeente && !document.querySelector('dialog[open]')) { selecteer(null); $('svg').focus({ preventScroll: true }); } });
+  document.addEventListener('click', e => {
+    const w = e.target.closest('[data-weergave]')?.dataset.weergave; if (!w || (w === 'fusies') === inFusies()) return;
+    if (w === 'fusies') { toonFusies(S.deel || S.gemeente); document.querySelector('#fusies [aria-pressed=true]').focus({ preventScroll: true }); }
+    else { const p = window.Fusies.gekozen(); toonBesturen(p?.slug, p && !p.los ? p.id : null); }
+  });
+  addEventListener('keydown', e => { if (e.key === 'Escape' && inFusies()) { if (!document.querySelector('dialog[open]') && e.target.id !== 'f-zoek') window.Fusies.wis(); return; } if (e.key === 'Escape' && S.gemeente && !document.querySelector('dialog[open]')) { selecteer(null); $('svg').focus({ preventScroll: true }); } });
   addEventListener('hashchange', () => leesHash(false));
   new ResizeObserver(meet).observe($('kaart'));
 }
@@ -786,7 +804,7 @@ function laadZones(d) {
 }
 async function start() {
   $('modi').insertAdjacentHTML('beforeend', '<div class="modi-rij">' + MODI.map(([k, n, kort]) => `<label${k === 'zones' ? ' hidden' : ''}><input type="radio" name="modus" value="${k}"><span class="lang">${n}</span><span class="kort">${kort}</span></label>`).join('') + '</div>');
-  const [g, pa, po, ic, zo] = await Promise.allSettled(['geo', 'partijen', 'politiek', 'intercommunales', 'zones'].map(haal));
+  const [g, pa, po, ic, zo, fu] = await Promise.allSettled(['geo', 'partijen', 'politiek', 'intercommunales', 'zones', 'fusies'].map(haal));
   if (g.status === 'rejected' || pa.status === 'rejected') {
     $('melding').textContent = location.protocol === 'file:' ? 'De kaart kan geen gegevens lezen als je het bestand rechtstreeks opent. Start een lokale webserver in deze map.' : 'De kaartgegevens konden niet geladen worden. Vernieuw de pagina om opnieuw te proberen.';
     $('melding').classList.add('fout'); return;
@@ -801,6 +819,8 @@ async function start() {
   }
   if (zo.status === 'fulfilled') laadZones(zo.value);
   if (zTypes.length) document.querySelector('#modi input[value=zones]').parentElement.hidden = false; else MODI.splice(MODI.findIndex(m => m[0] === 'zones'), 1);
+  if (fu.status === 'fulfilled' && fu.value?.stappen && window.Fusies) try { window.Fusies.init(g.value, fu.value, toonBesturen); fusies = true; } catch (e) { console.error(e); }
+  document.querySelector('.kop .weergave').hidden = !fusies;
   try { await document.fonts.load('600 12px Overpass'); } catch { /* systeemletter */ }
   themaKlaar(); meet(); koppel(); bouwIndex(); heel(0); leesHash(true);
   $('melding').hidden = true; document.body.classList.add('klaar');
