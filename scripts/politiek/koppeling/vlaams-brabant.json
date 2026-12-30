@@ -1,0 +1,2135 @@
+{
+ "aarschot": {
+  "fracties": {
+   "Iedereen Aarschot": {
+    "lijst": "Iedereen Aarschot (Open Vld + Vooruit)",
+    "partij": "openvld"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "cd&v": {
+    "lijst": "CD&V",
+    "partij": "cdv"
+   },
+   "Onafhankelijk": {
+    "lijst": "Onafhankelijk",
+    "partij": "lokaal"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "GROEN": {
+    "lijst": "Groen",
+    "partij": "groen"
+   }
+  },
+  "coalitie": [
+   "Iedereen Aarschot",
+   "N-VA"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Aarschot",
+   "https://nl.wikipedia.org/wiki/Belgische_lokale_verkiezingen_2024"
+  ],
+  "zekerheid": "hoog"
+ },
+ "affligem": {
+  "fracties": {
+   "Team Burgemeester": {
+    "lijst": "Team Burgemeester (CD&V + Vooruit)",
+    "partij": "cdv"
+   },
+   "Open Affligem": {
+    "lijst": "Open Affligem (liberaal)",
+    "partij": "openvld"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   }
+  },
+  "coalitie": [
+   "Team Burgemeester",
+   "Open Affligem"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Affligem",
+   "https://nl.wikipedia.org/wiki/Belgische_lokale_verkiezingen_2024"
+  ],
+  "zekerheid": "hoog"
+ },
+ "asse": {
+  "fracties": {
+   "Team Burgemeester": {
+    "lijst": "Team Burgemeester (CD&V + Vooruit)",
+    "partij": "cdv"
+   },
+   "Anders Liberaal": {
+    "lijst": "Anders Liberaal",
+    "partij": "openvld"
+   },
+   "GROEN": {
+    "lijst": "Groen",
+    "partij": "groen"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "B-A-Z (Burg Asb Zel)": {
+    "lijst": "B-A-Z",
+    "partij": "lokaal"
+   },
+   "PVDA": {
+    "lijst": "PVDA",
+    "partij": "pvda"
+   }
+  },
+  "coalitie": [
+   "Team Burgemeester",
+   "Anders Liberaal",
+   "GROEN"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Asse_(Vlaams-Brabant)",
+   "https://nl.wikipedia.org/wiki/Belgische_lokale_verkiezingen_2024",
+   "https://www.vrt.be/vrtnws/nl/2024/10/15/burgemeester-asse-stelt-nieuwe-bestuursploeg-voor-zonder-n-va-m/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "beersel": {
+  "fracties": {
+   "Lijst Burgemeester": {
+    "lijst": "Lijst Burgemeester (CD&V)",
+    "partij": "cdv"
+   },
+   "N-VA+blauw": {
+    "lijst": "N-VA+Blauw (N-VA + Open Vld)",
+    "partij": "nva"
+   },
+   "WijZijnBeersel": {
+    "lijst": "WijZijnBeersel (Vooruit + Groen)",
+    "partij": "lokaal"
+   },
+   "Onafhankelijk": {
+    "lijst": "Onafhankelijk",
+    "partij": "lokaal"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "MR Beersel": {
+    "lijst": "MR Beersel",
+    "partij": "teamfr"
+   }
+  },
+  "coalitie": [
+   "Lijst Burgemeester",
+   "N-VA+blauw"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": "Lijst Burgemeester heeft alleen al een volstrekte meerderheid (15 van 29 zetels).",
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Beersel",
+   "https://nl.wikipedia.org/wiki/Belgische_lokale_verkiezingen_2024"
+  ],
+  "zekerheid": "hoog"
+ },
+ "begijnendijk": {
+  "fracties": {
+   "MGB": {
+    "lijst": "MGB (Modern Gemeentebeleid)",
+    "partij": "lokaal"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "Samen-cd&v": {
+    "lijst": "Samen-CD&V (CD&V, CDB, Samen en Vooruit)",
+    "partij": "cdv"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   }
+  },
+  "coalitie": [
+   "MGB"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Begijnendijk",
+   "https://nl.wikipedia.org/wiki/Belgische_lokale_verkiezingen_2024",
+   "https://nl.wikipedia.org/wiki/Tremelo"
+  ],
+  "zekerheid": "hoog"
+ },
+ "bekkevoort": {
+  "fracties": {
+   "cd&v PLUS": {
+    "lijst": "CD&V Plus",
+    "partij": "cdv"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "ONS DORP": {
+    "lijst": "Ons Dorp",
+    "partij": "vooruit"
+   }
+  },
+  "coalitie": [
+   "cd&v PLUS",
+   "N-VA"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Bekkevoort",
+   "https://nl.wikipedia.org/wiki/Belgische_lokale_verkiezingen_2024"
+  ],
+  "zekerheid": "hoog"
+ },
+ "bertem": {
+  "fracties": {
+   "PLUS": {
+    "lijst": "PLUS (Open Vld + Vooruit)",
+    "partij": "openvld"
+   },
+   "cd&v": {
+    "lijst": "CD&V",
+    "partij": "cdv"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "GROEN": {
+    "lijst": "Groen",
+    "partij": "groen"
+   }
+  },
+  "coalitie": [
+   "PLUS",
+   "cd&v"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Bertem",
+   "https://nl.wikipedia.org/wiki/Belgische_lokale_verkiezingen_2024",
+   "https://www.vrt.be/vrtnws/nl/2023/05/03/grootste-partij-van-bertem-gemeentebelangen-open-vld-houdt-op/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "bever": {
+  "fracties": {
+   "Thuis in Bever": {
+    "lijst": "Thuis in Bever (CD&V)",
+    "partij": "cdv"
+   },
+   "Helderblauw": {
+    "lijst": "Helderblauw (liberaal)",
+    "partij": "openvld"
+   },
+   "Transparant Bever": {
+    "lijst": "Transparant Bever",
+    "partij": "lokaal"
+   }
+  },
+  "coalitie": [
+   "Thuis in Bever"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Bever_(Belgi%C3%AB)",
+   "https://nl.wikipedia.org/wiki/Belgische_lokale_verkiezingen_2024"
+  ],
+  "zekerheid": "hoog"
+ },
+ "bierbeek": {
+  "fracties": {
+   "cd&v Bierbeek": {
+    "lijst": "CD&V Bierbeek",
+    "partij": "cdv"
+   },
+   "Vooruit Bierbeek": {
+    "lijst": "Vooruit Bierbeek",
+    "partij": "vooruit"
+   },
+   "Open Bierbeek": {
+    "lijst": "Open Bierbeek (liberaal)",
+    "partij": "openvld"
+   },
+   "GROEN": {
+    "lijst": "Groen",
+    "partij": "groen"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   }
+  },
+  "coalitie": [
+   "cd&v Bierbeek",
+   "Open Bierbeek",
+   "Vooruit Bierbeek"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Bierbeek",
+   "https://nl.wikipedia.org/wiki/Belgische_lokale_verkiezingen_2024"
+  ],
+  "zekerheid": "hoog"
+ },
+ "boortmeerbeek": {
+  "fracties": {
+   "SAMEN Boortmeerbeek": {
+    "lijst": "Samen Boortmeerbeek (lokale lijst + Vooruit)",
+    "partij": "lokaal"
+   },
+   "cd&v": {
+    "lijst": "CD&V",
+    "partij": "cdv"
+   },
+   "GROEN": {
+    "lijst": "Groen",
+    "partij": "groen"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "Anders.Boortmeerbeek": {
+    "lijst": "Anders. Boortmeerbeek",
+    "partij": "openvld"
+   }
+  },
+  "coalitie": [
+   "SAMEN Boortmeerbeek",
+   "cd&v"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": "Burgemeester Michel Baert was tot 2022 lid van Open Vld.",
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Boortmeerbeek",
+   "https://nl.wikipedia.org/wiki/Belgische_lokale_verkiezingen_2024",
+   "https://www.vrt.be/vrtnws/nl/2024/08/16/11-lokale-partijen-in-de-regio-bundelen-hun-krachten-in-lokale-p/",
+   "https://www.vrt.be/vrtnws/nl/2024/10/16/michel-baert-wordt-na-6-jaar-in-oppositie-opnieuw-burgemeester-v/",
+   "https://www.vrt.be/vrtnws/nl/2024/10/15/liveblog-lokale-verkiezingen-gemeenteraadsverkiezingen-provincie/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "boutersem": {
+  "fracties": {
+   "Voor Boutersem": {
+    "lijst": "Voor Boutersem (Vooruit)",
+    "partij": "vooruit"
+   },
+   "cd&v": {
+    "lijst": "CD&V",
+    "partij": "cdv"
+   },
+   "Onafhankelijk": {
+    "lijst": "Onafhankelijk",
+    "partij": "lokaal"
+   },
+   "GROEN": {
+    "lijst": "Groen",
+    "partij": "groen"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   }
+  },
+  "coalitie": [
+   "Voor Boutersem",
+   "cd&v"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Boutersem",
+   "https://nl.wikipedia.org/wiki/Belgische_lokale_verkiezingen_2024",
+   "https://www.vrt.be/vrtnws/nl/2024/06/27/boutersem-hierover-gaan-de-verkiezingen/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "diest": {
+  "fracties": {
+   "DDS": {
+    "lijst": "DDS - Diest, Democratie en Solidariteit (CD&V)",
+    "partij": "cdv"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "GROEN": {
+    "lijst": "Groen",
+    "partij": "groen"
+   },
+   "Iedereen Diest": {
+    "lijst": "Iedereen Diest (Open Diest/Open Vld + Vooruit)",
+    "partij": "openvld"
+   },
+   "Vlaams Belang": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "Onafhankelijk": {
+    "lijst": "Onafhankelijk",
+    "partij": "lokaal"
+   },
+   "NU": {
+    "lijst": "NU",
+    "partij": "lokaal"
+   }
+  },
+  "coalitie": [
+   "DDS",
+   "N-VA",
+   "GROEN"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": "De grootste lijst van 2024, Iedereen Diest, zit in de oppositie.",
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Diest",
+   "https://www.vrt.be/vrtnws/nl/2024/10/29/diest-christophe-de-graef-lijst-burgemeester-coalitie/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "dilbeek": {
+  "fracties": {
+   "N-VA LvBurgemeester": {
+    "lijst": "N-VA - Lijst van de Burgemeester",
+    "partij": "nva"
+   },
+   "Blauw Dilbeek": {
+    "lijst": "Blauw Dilbeek (Open Vld)",
+    "partij": "openvld"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "DENK DILBEEK": {
+    "lijst": "Denk Dilbeek (CD&V + Groen + DNA)",
+    "partij": "lokaal"
+   },
+   "Onafhankelijk": {
+    "lijst": "Onafhankelijk",
+    "partij": "lokaal"
+   },
+   "PVDA": {
+    "lijst": "PVDA",
+    "partij": "pvda"
+   },
+   "Union Francophone": {
+    "lijst": "Union Francophone (UF)",
+    "partij": "teamfr"
+   },
+   "Vooruit": {
+    "lijst": "Vooruit",
+    "partij": "vooruit"
+   }
+  },
+  "coalitie": [
+   "N-VA LvBurgemeester",
+   "Blauw Dilbeek"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": "Stijn Quaghebeur volgde Willy Segers op 1 september 2025 op als burgemeester.",
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Dilbeek",
+   "https://www.vrt.be/vrtnws/nl/2024/10/23/grootste-partij-in-dilbeek-buitenspel-gezet-in-coalitievorming/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "drogenbos": {
+  "fracties": {
+   "LB DROGENBOS +": {
+    "lijst": "LB Drogenbos+ (tweetalige lijst)",
+    "partij": "lokaal"
+   },
+   "Onafhankelijk": {
+    "lijst": "Onafhankelijk",
+    "partij": "lokaal"
+   },
+   "go1620": {
+    "lijst": "go1620",
+    "partij": "lokaal"
+   },
+   "Union Francophone": {
+    "lijst": "Union Francophone (UF)",
+    "partij": "teamfr"
+   },
+   "ALLIANCE FRANCOPHONE": {
+    "lijst": "Alliance Francophone (PS + Ecolo)",
+    "partij": "teamfr"
+   }
+  },
+  "coalitie": [
+   "LB DROGENBOS +"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": "Faciliteitengemeente. LB Drogenbos+ is een tweetalige lijst.",
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Drogenbos",
+   "https://nl.wikipedia.org/wiki/Belgische_lokale_verkiezingen_2018",
+   "https://www.dhnet.be/regions/bruxelles/2024/10/02/le-conflit-communautaire-sinvite-a-nouveau-dans-la-campagne-de-la-peripherie-bruxelloise-le-point-sur-les-communes-a-facilites-G5EV5W3P6BGKZLD65Z3HAH6AOU/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "geetbets": {
+  "fracties": {
+   "Open Dorp": {
+    "lijst": "Open Dorp (Open Vld)",
+    "partij": "openvld"
+   },
+   "Vooruit Geetbets": {
+    "lijst": "Vooruit Geetbets",
+    "partij": "vooruit"
+   },
+   "cd&v PLUS": {
+    "lijst": "CD&V Plus",
+    "partij": "cdv"
+   },
+   "Onafhankelijk": {
+    "lijst": "Onafhankelijk",
+    "partij": "lokaal"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   }
+  },
+  "coalitie": [
+   "Open Dorp"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Geetbets"
+  ],
+  "zekerheid": "hoog"
+ },
+ "glabbeek": {
+  "fracties": {
+   "Dorpspartij": {
+    "lijst": "Dorpspartij",
+    "partij": "lokaal"
+   },
+   "INSPRAAK": {
+    "lijst": "Inspraak (CD&V + SamenGroen + Vooruit)",
+    "partij": "lokaal"
+   }
+  },
+  "coalitie": [
+   "Dorpspartij"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Glabbeek_(Vlaams-Brabant)",
+   "https://www.vrt.be/vrtnws/nl/2024/08/16/11-lokale-partijen-in-de-regio-bundelen-hun-krachten-in-lokale-p/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "grimbergen": {
+  "fracties": {
+   "Vernieuwing": {
+    "lijst": "Vernieuwing",
+    "partij": "lokaal"
+   },
+   "cd&v MAX": {
+    "lijst": "CD&V MAX",
+    "partij": "cdv"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "SamenGrootGrimbergen": {
+    "lijst": "Samen Groot-Grimbergen (afsplitsing van Open Vld)",
+    "partij": "lokaal"
+   },
+   "Groen+Vooruit": {
+    "lijst": "Groen+Vooruit",
+    "partij": "vooruit"
+   },
+   "Open Vld": {
+    "lijst": "Open Vld",
+    "partij": "openvld"
+   }
+  },
+  "coalitie": [
+   "Vernieuwing",
+   "cd&v MAX",
+   "N-VA"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": "Vernieuwing is een lokale partij; Wikipedia zet ze in de uitslagentabel als opvolger van de lijst van Vlaams Belang.",
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Grimbergen",
+   "https://www.vrt.be/vrtnws/nl/2024/06/18/grimbergen-hierover-gaan-de-verkiezingen/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "haacht": {
+  "fracties": {
+   "Team 3150": {
+    "lijst": "Team 3150 (Open Vld)",
+    "partij": "openvld"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "Vooruit": {
+    "lijst": "Vooruit",
+    "partij": "vooruit"
+   },
+   "GROEN-CD&V": {
+    "lijst": "Groen-CD&V",
+    "partij": "lokaal"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "Onafhankelijk": {
+    "lijst": "Onafhankelijk",
+    "partij": "lokaal"
+   }
+  },
+  "coalitie": [
+   "Team 3150",
+   "N-VA",
+   "Vooruit"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Haacht",
+   "https://www.vrt.be/vrtnws/nl/2023/05/06/open-vld-haacht-wordt-team-3150-het-is-een-liberaal-project-m/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "halle": {
+  "fracties": {
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "cd&v": {
+    "lijst": "CD&V",
+    "partij": "cdv"
+   },
+   "Vooruit": {
+    "lijst": "Vooruit",
+    "partij": "vooruit"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "Visie Halle": {
+    "lijst": "Visie Halle (verkozen als Open Halle: Open Vld + Halle2019)",
+    "partij": "lokaal"
+   },
+   "PVDA": {
+    "lijst": "PVDA",
+    "partij": "pvda"
+   },
+   "GROEN": {
+    "lijst": "Groen",
+    "partij": "groen"
+   }
+  },
+  "coalitie": [
+   "N-VA",
+   "cd&v"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Halle_(Vlaams-Brabant)",
+   "https://www.vrt.be/vrtnws/nl/2024/10/14/eva-demesmaeker-28-eerste-vrouwelijke-burgemeester-van-halle/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "herent": {
+  "fracties": {
+   "PACT3020": {
+    "lijst": "PACT3020 (Vooruit + Groen)",
+    "partij": "vooruit"
+   },
+   "cd&v+": {
+    "lijst": "CD&V+",
+    "partij": "cdv"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "Open Vld": {
+    "lijst": "Open Vld",
+    "partij": "openvld"
+   }
+  },
+  "coalitie": [
+   "PACT3020",
+   "cd&v+"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Herent_(Vlaams-Brabant)",
+   "https://www.vrt.be/vrtnws/nl/2024/10/18/pact3020-en-cd-v-gaan-herent-samen-besturen-luk-draye-geeft-s/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "hoegaarden": {
+  "fracties": {
+   "cd&v": {
+    "lijst": "CD&V",
+    "partij": "cdv"
+   },
+   "DurvenAanpakkenSamen": {
+    "lijst": "Durven Aanpakken Samen (Vooruit + Gewoon WIT + N-VA)",
+    "partij": "lokaal"
+   }
+  },
+  "coalitie": [
+   "cd&v"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Hoegaarden_(gemeente)"
+  ],
+  "zekerheid": "hoog"
+ },
+ "hoeilaart": {
+  "fracties": {
+   "Team 1560": {
+    "lijst": "Team 1560 (Open Vld)",
+    "partij": "openvld"
+   },
+   "Heel Hoeilaart": {
+    "lijst": "Heel Hoeilaart (CD&V)",
+    "partij": "cdv"
+   },
+   "PRO Hoeilaart": {
+    "lijst": "PRO Hoeilaart",
+    "partij": "lokaal"
+   }
+  },
+  "coalitie": [
+   "Team 1560",
+   "Heel Hoeilaart"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Hoeilaart",
+   "https://nl.wikipedia.org/wiki/Belgische_lokale_verkiezingen_2018"
+  ],
+  "zekerheid": "hoog"
+ },
+ "holsbeek": {
+  "fracties": {
+   "Team Holsbeek": {
+    "lijst": "Team Holsbeek (CD&V + Open Vld)",
+    "partij": "cdv"
+   },
+   "Holsbeek Beweegt": {
+    "lijst": "Holsbeek Beweegt",
+    "partij": "lokaal"
+   },
+   "GROEN Holsbeek": {
+    "lijst": "Groen Holsbeek",
+    "partij": "groen"
+   },
+   "Onafhankelijk": {
+    "lijst": "Onafhankelijk",
+    "partij": "lokaal"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   }
+  },
+  "coalitie": [
+   "Team Holsbeek"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Holsbeek",
+   "https://www.vrt.be/vrtnws/nl/2024/08/16/11-lokale-partijen-in-de-regio-bundelen-hun-krachten-in-lokale-p/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "huldenberg": {
+  "fracties": {
+   "Anders.": {
+    "lijst": "Anders. (Open Vld)",
+    "partij": "openvld"
+   },
+   "cd&v": {
+    "lijst": "CD&V",
+    "partij": "cdv"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "GROEN": {
+    "lijst": "Groen",
+    "partij": "groen"
+   }
+  },
+  "coalitie": [
+   "Anders.",
+   "cd&v"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Huldenberg"
+  ],
+  "zekerheid": "hoog"
+ },
+ "kampenhout": {
+  "fracties": {
+   "TEAM BURGEMEESTER": {
+    "lijst": "Team Burgemeester (CD&V)",
+    "partij": "cdv"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "STERK KAMPENHOUT": {
+    "lijst": "SterK Kampenhout (Open Vld)",
+    "partij": "openvld"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   }
+  },
+  "coalitie": [
+   "TEAM BURGEMEESTER"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Kampenhout"
+  ],
+  "zekerheid": "hoog"
+ },
+ "kapelle-op-den-bos": {
+  "fracties": {
+   "cd&v": {
+    "lijst": "CD&V",
+    "partij": "cdv"
+   },
+   "proKA Vooruit": {
+    "lijst": "ProKA Vooruit",
+    "partij": "vooruit"
+   },
+   "GROEN": {
+    "lijst": "Groen",
+    "partij": "groen"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   }
+  },
+  "coalitie": [
+   "cd&v",
+   "proKA Vooruit"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Kapelle-op-den-Bos"
+  ],
+  "zekerheid": "hoog"
+ },
+ "keerbergen": {
+  "fracties": {
+   "Vld Keerbergen": {
+    "lijst": "VLD Keerbergen",
+    "partij": "openvld"
+   },
+   "Keerbergen Voor U": {
+    "lijst": "Keerbergen Voor U",
+    "partij": "onbekend"
+   },
+   "Vooruit": {
+    "lijst": "Vooruit",
+    "partij": "vooruit"
+   },
+   "cd&v": {
+    "lijst": "CD&V",
+    "partij": "cdv"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "Groen Keerbergen": {
+    "lijst": "Groen Keerbergen",
+    "partij": "groen"
+   }
+  },
+  "coalitie": [
+   "Vld Keerbergen",
+   "Keerbergen Voor U",
+   "Vooruit",
+   "cd&v"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": "De grootste partij, N-VA, zit in de oppositie.",
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Keerbergen",
+   "https://www.vrt.be/vrtnws/nl/2024/11/01/nieuwe-coalitie-in-keerbergen/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "kortenaken": {
+  "fracties": {
+   "KORTbij": {
+    "lijst": "KORTbij (bredere lijst van CD&V)",
+    "partij": "cdv"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "WIJkortenaken": {
+    "lijst": "WIJkortenaken (Open Vld)",
+    "partij": "openvld"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   }
+  },
+  "coalitie": [
+   "KORTbij",
+   "N-VA"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Kortenaken"
+  ],
+  "zekerheid": "hoog"
+ },
+ "kortenberg": {
+  "fracties": {
+   "Team Burgemeester": {
+    "lijst": "Team Burgemeester (CD&V)",
+    "partij": "cdv"
+   },
+   "UnieK Kortenberg": {
+    "lijst": "UnieK Kortenberg (Open Vld)",
+    "partij": "openvld"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "Pro Kortenberg": {
+    "lijst": "Pro Kortenberg",
+    "partij": "lokaal"
+   },
+   "GROEN": {
+    "lijst": "Groen",
+    "partij": "groen"
+   }
+  },
+  "coalitie": [
+   "Team Burgemeester",
+   "UnieK Kortenberg"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Kortenberg",
+   "https://www.vrt.be/vrtnws/nl/2024/08/16/11-lokale-partijen-in-de-regio-bundelen-hun-krachten-in-lokale-p/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "kraainem": {
+  "fracties": {
+   "LB KRAAINEM-UNIE": {
+    "lijst": "LB Kraainem-Unie (tweetalige lijst)",
+    "partij": "lokaal"
+   },
+   "MR-DéFi-IND": {
+    "lijst": "MR-DéFI-Ind.",
+    "partij": "teamfr"
+   },
+   "PRO Kraainem": {
+    "lijst": "PRO Kraainem",
+    "partij": "lokaal"
+   }
+  },
+  "coalitie": [
+   "LB KRAAINEM-UNIE"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": "In deze faciliteitengemeente worden de schepenen rechtstreeks verkozen. Zo zetelen twee schepenen van MR-DéFI-Ind. in het college, naast de meerderheid van LB Kraainem-Unie.",
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Kraainem",
+   "https://www.lalibre.be/belgique/2024/10/13/a-rhode-lancienne-premiere-ministre-sophie-wilmes-confirme-son-etat-de-grace-SBBBQABVJVGSZHHO2NU6JVHNKE/",
+   "https://nl.wikipedia.org/wiki/Belgische_lokale_verkiezingen_2018",
+   "https://www.vrt.be/vrtnws/nl/2024/10/18/kraainem-enkel-vrouwelijke-schepenen/"
+  ],
+  "zekerheid": "middel"
+ },
+ "landen": {
+  "fracties": {
+   "Open Landen": {
+    "lijst": "Open Landen (Open Vld)",
+    "partij": "openvld"
+   },
+   "Vooruit": {
+    "lijst": "Vooruit",
+    "partij": "vooruit"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "cd&v": {
+    "lijst": "CD&V",
+    "partij": "cdv"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   }
+  },
+  "coalitie": [
+   "Open Landen",
+   "Vooruit"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Landen_(Belgi%C3%AB)"
+  ],
+  "zekerheid": "hoog"
+ },
+ "lennik": {
+  "fracties": {
+   "Lijst Burgemeester": {
+    "lijst": "Lijst Burgemeester (Open Vld)",
+    "partij": "openvld"
+   },
+   "Team LENNiK": {
+    "lijst": "Team LENNiK (CD&V + Lennik²)",
+    "partij": "lokaal"
+   },
+   "N-VA+Lennik": {
+    "lijst": "N-VA+Lennik",
+    "partij": "nva"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "GROEN LENNIK": {
+    "lijst": "Groen Lennik",
+    "partij": "groen"
+   }
+  },
+  "coalitie": [
+   "Lijst Burgemeester",
+   "Team LENNiK"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Lennik"
+  ],
+  "zekerheid": "hoog"
+ },
+ "leuven": {
+  "fracties": {
+   "Vooruit": {
+    "lijst": "Vooruit",
+    "partij": "vooruit"
+   },
+   "cd&v": {
+    "lijst": "CD&V",
+    "partij": "cdv"
+   },
+   "GROEN": {
+    "lijst": "Groen",
+    "partij": "groen"
+   },
+   "PVDA": {
+    "lijst": "PVDA",
+    "partij": "pvda"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   }
+  },
+  "coalitie": [
+   "Vooruit",
+   "cd&v",
+   "GROEN"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Leuven",
+   "https://www.vrt.be/vrtnws/nl/2024/10/23/coalitie-leuven/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "liedekerke": {
+  "fracties": {
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "Team Liedekerke": {
+    "lijst": "Team Liedekerke (CD&V + Open Vld)",
+    "partij": "lokaal"
+   },
+   "Vooruit": {
+    "lijst": "Vooruit",
+    "partij": "vooruit"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   }
+  },
+  "coalitie": [
+   "N-VA",
+   "Team Liedekerke"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Liedekerke"
+  ],
+  "zekerheid": "hoog"
+ },
+ "linkebeek": {
+  "fracties": {
+   "LB": {
+    "lijst": "LB (Franstalige lijst)",
+    "partij": "teamfr"
+   },
+   "1630LKB": {
+    "lijst": "1630LKB (tweetalige lijst)",
+    "partij": "lokaal"
+   }
+  },
+  "coalitie": [
+   "LB"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": "In deze faciliteitengemeente worden de schepenen rechtstreeks verkozen. Damien Thiéry (1630LKB) is schepen vanuit de oppositie.",
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Linkebeek",
+   "https://www.dhnet.be/regions/bruxelles/2024/10/02/le-conflit-communautaire-sinvite-a-nouveau-dans-la-campagne-de-la-peripherie-bruxelloise-le-point-sur-les-communes-a-facilites-G5EV5W3P6BGKZLD65Z3HAH6AOU/",
+   "https://www.rtbf.be/article/linkebeek-village-apaise-11436769",
+   "https://www.vrt.be/vrtnws/nl/2024/10/25/na-meer-dan-25-jaar-opnieuw-vlaamse-schepen-in-linkebeek/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "linter": {
+  "fracties": {
+   "TEAM BURGEMEESTER": {
+    "lijst": "Team Burgemeester (CD&V)",
+    "partij": "cdv"
+   },
+   "PRO Linter": {
+    "lijst": "PRO Linter (partijoverschrijdende lijst)",
+    "partij": "lokaal"
+   }
+  },
+  "coalitie": [
+   "TEAM BURGEMEESTER"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Linter",
+   "https://www.vrt.be/vrtnws/nl/2023/10/06/ex-burgemeester-linter-start-nieuw-partij/",
+   "https://www.vrt.be/vrtnws/nl/2026/01/19/pro-linter-filmt-zichzelf/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "londerzeel": {
+  "fracties": {
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "Team De Borger": {
+    "lijst": "Team De Borger",
+    "partij": "lokaal"
+   },
+   "LWD": {
+    "lijst": "LWD - Londerzeel Warm en Dynamisch",
+    "partij": "lokaal"
+   },
+   "Pro1840-GROEN": {
+    "lijst": "Pro1840-Groen (socialistisch-groen kartel)",
+    "partij": "lokaal"
+   },
+   "cd&v-plus": {
+    "lijst": "CD&V Plus",
+    "partij": "cdv"
+   }
+  },
+  "coalitie": [
+   "N-VA",
+   "Pro1840-GROEN"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": "Pro1840-Groen maakt deel uit van de meerderheid, maar levert geen schepen.",
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Londerzeel",
+   "https://www.vrt.be/vrtnws/nl/2024/10/24/n-va-en-pro1840-vormen-nieuwe-meerderheid-met-een-schepen-minder/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "lubbeek": {
+  "fracties": {
+   "N-VA plus": {
+    "lijst": "N-VA Plus (N-VA + Open Vld)",
+    "partij": "nva"
+   },
+   "Lubbeek Leeft": {
+    "lijst": "Lubbeek Leeft",
+    "partij": "lokaal"
+   },
+   "cd&v": {
+    "lijst": "CD&V",
+    "partij": "cdv"
+   },
+   "GROEN": {
+    "lijst": "Groen",
+    "partij": "groen"
+   }
+  },
+  "coalitie": [
+   "N-VA plus",
+   "Lubbeek Leeft"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": "Theo Francken (N-VA) is titelvoerend burgemeester. Omdat hij federaal minister is, neemt partijgenoot Davy Suffeleers het ambt waar sinds februari 2025.",
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Lubbeek",
+   "https://www.vrt.be/vrtnws/nl/2024/08/16/11-lokale-partijen-in-de-regio-bundelen-hun-krachten-in-lokale-p/",
+   "https://www.vrt.be/vrtnws/nl/2024/01/02/n-va-en-open-vld-trekken-samen-naar-kiezer-in-lubbeek/",
+   "https://www.vrt.be/vrtnws/nl/2024/10/23/theo-francken-blijft-burgemeester-cd-v-verhuist-naar-oppositie/",
+   "https://www.vrt.be/vrtnws/nl/2025/02/02/davy-suffeleers-lubbeek-burgemeester-theo-francken-minister/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "machelen": {
+  "fracties": {
+   "Samen Vooruit": {
+    "lijst": "Samen Vooruit (Vooruit + Groen)",
+    "partij": "vooruit"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "1830-31": {
+    "lijst": "1830-31",
+    "partij": "onbekend"
+   },
+   "OpenVLD": {
+    "lijst": "Open Vld",
+    "partij": "openvld"
+   },
+   "cd&v": {
+    "lijst": "CD&V",
+    "partij": "cdv"
+   }
+  },
+  "coalitie": [
+   "Samen Vooruit",
+   "N-VA"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Machelen_(Vlaams-Brabant)",
+   "https://www.vrt.be/vrtnws/nl/2024/10/14/jean-pierre-de-groef-blijft-burgemeester-in-machelen-en-zet-coal/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "meise": {
+  "fracties": {
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "LB+": {
+    "lijst": "LB+ (Open Vld)",
+    "partij": "openvld"
+   },
+   "cd&v+": {
+    "lijst": "CD&V+",
+    "partij": "cdv"
+   },
+   "Samen Anders": {
+    "lijst": "Samen Anders (Vooruit)",
+    "partij": "vooruit"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "GROEN": {
+    "lijst": "Groen",
+    "partij": "groen"
+   }
+  },
+  "coalitie": [
+   "N-VA",
+   "LB+",
+   "cd&v+"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Meise",
+   "https://www.vrt.be/vrtnws/nl/2024/10/29/schepencollege-meise-coalitie-net-rond-gerda-van-den-brande/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "merchtem": {
+  "fracties": {
+   "Lijst Burgemeester": {
+    "lijst": "Lijst van de Burgemeester (liberaal)",
+    "partij": "openvld"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "PRO MERCHTEM": {
+    "lijst": "PRO Merchtem",
+    "partij": "lokaal"
+   },
+   "cd&vplus": {
+    "lijst": "CD&V Plus",
+    "partij": "cdv"
+   }
+  },
+  "coalitie": [
+   "Lijst Burgemeester",
+   "N-VA"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Merchtem",
+   "https://nl.wikipedia.org/wiki/Belgische_lokale_verkiezingen_2018"
+  ],
+  "zekerheid": "hoog"
+ },
+ "opwijk": {
+  "fracties": {
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "VIVO": {
+    "lijst": "VIVO (Open Vld)",
+    "partij": "openvld"
+   },
+   "samen1745": {
+    "lijst": "samen1745 (CD&V + Inzet)",
+    "partij": "lokaal"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   }
+  },
+  "coalitie": [
+   "N-VA",
+   "VIVO"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Opwijk"
+  ],
+  "zekerheid": "hoog"
+ },
+ "oud-heverlee": {
+  "fracties": {
+   "CLUB CD&V": {
+    "lijst": "CLUB CD&V",
+    "partij": "cdv"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "PRO OH": {
+    "lijst": "PRO OH (Open Vld + onafhankelijken)",
+    "partij": "openvld"
+   },
+   "SAMEN(GroenVooruit+)": {
+    "lijst": "SAMEN (Groen + Vooruit + onafhankelijken)",
+    "partij": "lokaal"
+   },
+   "RED OUD-HEVERLEE": {
+    "lijst": "RED Oud-Heverlee",
+    "partij": "onbekend"
+   },
+   "Onafhankelijk": {
+    "lijst": "Onafhankelijk",
+    "partij": "lokaal"
+   }
+  },
+  "coalitie": [
+   "CLUB CD&V",
+   "N-VA",
+   "PRO OH"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": "De grootste lijst van 2024, SAMEN, zit in de oppositie.",
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Oud-Heverlee",
+   "https://www.vrt.be/vrtnws/nl/2025/09/16/beleidsnota-oud-heverlee/",
+   "https://www.vrt.be/vrtnws/nl/2024/10/26/samen-geeft-initiatiefrecht-door-in-oud-heverlee/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "overijse": {
+  "fracties": {
+   "OV2002-N-VA-CD&V": {
+    "lijst": "OV2002-N-VA-CD&V",
+    "partij": "nva"
+   },
+   "DynamiekVoorOverijse": {
+    "lijst": "Dynamiek Voor Overijse",
+    "partij": "onbekend"
+   },
+   "TEAM 3090": {
+    "lijst": "Team 3090 (Open Vld + Groen)",
+    "partij": "lokaal"
+   },
+   "FEL OVERIJSE": {
+    "lijst": "FEL Overijse",
+    "partij": "onbekend"
+   },
+   "Leefbaar Overijse": {
+    "lijst": "Leefbaar Overijse (Vlaams Belang)",
+    "partij": "vb"
+   }
+  },
+  "coalitie": [
+   "OV2002-N-VA-CD&V",
+   "DynamiekVoorOverijse"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Overijse",
+   "https://www.vrt.be/vrtnws/nl/2025/12/03/onveiligheid-meerjarenplan-overijse/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "pajottegem": {
+  "fracties": {
+   "cd&v": {
+    "lijst": "CD&V",
+    "partij": "cdv"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   }
+  },
+  "coalitie": [
+   "cd&v"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": "Fusiegemeente sinds 1 januari 2025 (Galmaarden, Gooik en Herne).",
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Pajottegem"
+  ],
+  "zekerheid": "hoog"
+ },
+ "pepingen": {
+  "fracties": {
+   "TEAM Pepingen": {
+    "lijst": "TEAM Pepingen (CD&V + N-VA + DVP)",
+    "partij": "cdv"
+   },
+   "Lijst van de Burger": {
+    "lijst": "LVB - Lijst van de Burger",
+    "partij": "lokaal"
+   }
+  },
+  "coalitie": [
+   "TEAM Pepingen"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Pepingen_(Vlaams-Brabant)",
+   "https://nl.wikipedia.org/wiki/Belgische_lokale_verkiezingen_2018",
+   "https://www.vrt.be/vrtnws/nl/2024/12/19/klacht-ongegrond-verkiezingen-team-pepingen-10-stemmen-verschil/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "roosdaal": {
+  "fracties": {
+   "cd&v-Roosdaal": {
+    "lijst": "CD&V Roosdaal",
+    "partij": "cdv"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "ANDERS": {
+    "lijst": "SAMEN-Anders",
+    "partij": "lokaal"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "GROEN+": {
+    "lijst": "Groen+",
+    "partij": "groen"
+   }
+  },
+  "coalitie": [
+   "cd&v-Roosdaal"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Roosdaal",
+   "https://nl.wikipedia.org/wiki/Belgische_lokale_verkiezingen_2018"
+  ],
+  "zekerheid": "hoog"
+ },
+ "rotselaar": {
+  "fracties": {
+   "ROX": {
+    "lijst": "ROX (CD&V)",
+    "partij": "cdv"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "Nova-Rock": {
+    "lijst": "Nova-Rock (Open Vld + Vooruit + onafhankelijken)",
+    "partij": "lokaal"
+   },
+   "anders": {
+    "lijst": "anders (lokaal burgercollectief)",
+    "partij": "lokaal"
+   },
+   "GROEN": {
+    "lijst": "Groen",
+    "partij": "groen"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   }
+  },
+  "coalitie": [
+   "ROX",
+   "N-VA"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": "ROX heeft alleen al een volstrekte meerderheid (13 van 25 zetels). De lokale lijst anders staat los van de liberale partij Anders.",
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Rotselaar",
+   "https://www.vrt.be/vrtnws/nl/2024/10/21/nipte-absolute-meerderheid-maar-rox-zet-toch-coalitie-met-n-va/",
+   "https://www.vrt.be/vrtnws/nl/2026/01/19/rotselaar-open-vld-anders-naam-verandering-liberalen-oplossing/",
+   "https://www.vrt.be/vrtnws/nl/2023/01/27/nieuwe-politieke-partij-nova-rock-opgericht-in-rotselaar-naam/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "scherpenheuvel-zichem": {
+  "fracties": {
+   "BLAUW SZ": {
+    "lijst": "Blauw SZ (Open Vld)",
+    "partij": "openvld"
+   },
+   "cd&v": {
+    "lijst": "CD&V",
+    "partij": "cdv"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "Onafhankelijk": {
+    "lijst": "Onafhankelijk",
+    "partij": "lokaal"
+   },
+   "stadSZteam": {
+    "lijst": "stadSZteam",
+    "partij": "lokaal"
+   },
+   "Vooruit": {
+    "lijst": "Vooruit",
+    "partij": "vooruit"
+   }
+  },
+  "coalitie": [
+   "BLAUW SZ",
+   "cd&v"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Scherpenheuvel-Zichem",
+   "https://www.vrt.be/vrtnws/nl/2024/08/16/11-lokale-partijen-in-de-regio-bundelen-hun-krachten-in-lokale-p/",
+   "https://www.vrt.be/vrtnws/nl/2024/12/25/raad-voor-verkiezingsbetwistingen-verwerpt-deels-bewaar-tegen-ve/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "sint-genesius-rode": {
+  "fracties": {
+   "L.BOURGMESTRE/BURGEM": {
+    "lijst": "Liste du Bourgmestre / Lijst Burgemeester (Franstalige eenheidslijst)",
+    "partij": "teamfr"
+   },
+   "Accent 1640": {
+    "lijst": "Accent 1640 (tweetalige lijst)",
+    "partij": "lokaal"
+   },
+   "VOOR RODE": {
+    "lijst": "Voor Rode (opgericht door N-VA)",
+    "partij": "nva"
+   }
+  },
+  "coalitie": [
+   "L.BOURGMESTRE/BURGEM"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": "Faciliteitengemeente met rechtstreeks verkozen schepenen. Sinds 2024 telt het college geen Nederlandstalige schepen meer.",
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Sint-Genesius-Rode",
+   "https://www.lalibre.be/belgique/2024/10/13/a-rhode-lancienne-premiere-ministre-sophie-wilmes-confirme-son-etat-de-grace-SBBBQABVJVGSZHHO2NU6JVHNKE/",
+   "https://www.vrt.be/vrtnws/nl/2024/06/25/nederlandstalen-franstaligen-samen-op-lijst-in-sint-genesius-rod/",
+   "https://www.vrt.be/vrtnws/nl/2024/10/14/voor-het-eerst-geen-nederlandstalige-schepen-meer-in-sint-genesi/",
+   "https://bx1.be/categories/news/rhode-saint-genese-francophones-seront-a-nouveau-unis-prochaines-elections/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "sint-pieters-leeuw": {
+  "fracties": {
+   "N-VA LvBurgemeester": {
+    "lijst": "N-VA - Lijst van de Burgemeester",
+    "partij": "nva"
+   },
+   "SAM&N": {
+    "lijst": "SAM&N (CD&V + Open Vld + Vooruit)",
+    "partij": "lokaal"
+   },
+   "PF +": {
+    "lijst": "PF+ (Présence Francophone, vroeger UF)",
+    "partij": "teamfr"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "GROEN": {
+    "lijst": "Groen",
+    "partij": "groen"
+   }
+  },
+  "coalitie": [
+   "N-VA LvBurgemeester",
+   "SAM&N"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Sint-Pieters-Leeuw"
+  ],
+  "zekerheid": "hoog"
+ },
+ "steenokkerzeel": {
+  "fracties": {
+   "KLAVER-N-VA": {
+    "lijst": "Klaver-N-VA",
+    "partij": "nva"
+   },
+   "Anders.": {
+    "lijst": "Anders. (verkozen als VLAM 1820, liberaal)",
+    "partij": "openvld"
+   },
+   "cd&v": {
+    "lijst": "CD&V",
+    "partij": "cdv"
+   },
+   "Vooruit": {
+    "lijst": "Vooruit",
+    "partij": "vooruit"
+   }
+  },
+  "coalitie": [
+   "KLAVER-N-VA"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Steenokkerzeel"
+  ],
+  "zekerheid": "hoog"
+ },
+ "ternat": {
+  "fracties": {
+   "VOOR TERNAT": {
+    "lijst": "Voor Ternat",
+    "partij": "lokaal"
+   },
+   "VooruitGroenXL": {
+    "lijst": "VooruitGroenXL",
+    "partij": "lokaal"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "N-VA Blauw": {
+    "lijst": "N-VA Blauw (N-VA + Open Vld)",
+    "partij": "nva"
+   },
+   "volks": {
+    "lijst": "volks (CD&V)",
+    "partij": "cdv"
+   }
+  },
+  "coalitie": [
+   "VOOR TERNAT",
+   "VooruitGroenXL"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Ternat_(Belgi%C3%AB)",
+   "https://nl.wikipedia.org/wiki/Belgische_lokale_verkiezingen_2018",
+   "https://www.vrt.be/vrtnws/nl/2025/12/19/ternat-trajectcontroles-bouwbelasting-meerjarenplanning/"
+  ],
+  "zekerheid": "middel"
+ },
+ "tervuren": {
+  "fracties": {
+   "Voor Tervuren": {
+    "lijst": "Voor Tervuren (Democraten Tervuren/Open Vld + CD&V)",
+    "partij": "openvld"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "Groen+Vooruit": {
+    "lijst": "Groen+Vooruit",
+    "partij": "lokaal"
+   },
+   "Tervuren Unie + Volt": {
+    "lijst": "Tervuren Unie + Volt",
+    "partij": "lokaal"
+   }
+  },
+  "coalitie": [
+   "Voor Tervuren",
+   "N-VA"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Tervuren",
+   "https://voltbelgium.org/tervuren/news/volt-tervuren-and-tervuren-unies-joint-list"
+  ],
+  "zekerheid": "hoog"
+ },
+ "tielt-winge": {
+  "fracties": {
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "cd&v + Groen": {
+    "lijst": "CD&V + Groen",
+    "partij": "lokaal"
+   },
+   "Vooruit": {
+    "lijst": "Vooruit",
+    "partij": "vooruit"
+   },
+   "Wij Tielt-Winge": {
+    "lijst": "Wij Tielt-Winge (Open Vld)",
+    "partij": "openvld"
+   },
+   "Onafhankelijk": {
+    "lijst": "Onafhankelijk",
+    "partij": "lokaal"
+   }
+  },
+  "coalitie": [
+   "N-VA",
+   "cd&v + Groen",
+   "Vooruit"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Tielt-Winge",
+   "https://www.vrt.be/vrtnws/nl/2024/11/05/n-va-cd-v-groen-en-vooruit-vormen-coalitie-in-tielt-winge/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "tienen": {
+  "fracties": {
+   "Durf": {
+    "lijst": "Durf",
+    "partij": "lokaal"
+   },
+   "Tienen Anders": {
+    "lijst": "Tienen Anders (Vooruit en anderen)",
+    "partij": "vooruit"
+   },
+   "N-VA Plus": {
+    "lijst": "N-VA Plus",
+    "partij": "nva"
+   },
+   "CD&V/Tienen VRT!": {
+    "lijst": "TeamTienen (CD&V + Tienen Vooruit!)",
+    "partij": "cdv"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "Open Vld Tienen": {
+    "lijst": "Open Vld Tienen",
+    "partij": "openvld"
+   }
+  },
+  "coalitie": [
+   "Durf",
+   "Tienen Anders",
+   "N-VA Plus"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": "Tienen Vooruit! is een lokale groep en staat los van de partij Vooruit. Tienen Anders bundelt socialisten, christendemocraten, liberalen en onafhankelijken.",
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Tienen",
+   "https://www.vrt.be/vrtnws/nl/2024/08/16/11-lokale-partijen-in-de-regio-bundelen-hun-krachten-in-lokale-p/",
+   "https://www.vrt.be/vrtnws/nl/2024/10/19/jonathan-holslag-vormt-in-tienen-meerderheid-met/",
+   "https://www.vrt.be/vrtnws/nl/2024/10/13/tienen-durf-grootste-partij/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "tremelo": {
+  "fracties": {
+   "cd&v": {
+    "lijst": "CD&V",
+    "partij": "cdv"
+   },
+   "MGB": {
+    "lijst": "MGB",
+    "partij": "lokaal"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "TremeloBaal.nU": {
+    "lijst": "TremeloBaal.nu (Open Vld)",
+    "partij": "openvld"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "Vooruit": {
+    "lijst": "Vooruit",
+    "partij": "vooruit"
+   },
+   "GROEN": {
+    "lijst": "Groen",
+    "partij": "groen"
+   }
+  },
+  "coalitie": [
+   "cd&v",
+   "MGB"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Tremelo"
+  ],
+  "zekerheid": "hoog"
+ },
+ "vilvoorde": {
+  "fracties": {
+   "Open Vld cd&v": {
+    "lijst": "Open Vld-CD&V",
+    "partij": "openvld"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "GROEN": {
+    "lijst": "Groen",
+    "partij": "groen"
+   },
+   "Vooruit": {
+    "lijst": "Vooruit",
+    "partij": "vooruit"
+   },
+   "TeamFouadAhidar+1800": {
+    "lijst": "Team Fouad Ahidar+1800",
+    "partij": "lokaal"
+   },
+   "PVDA": {
+    "lijst": "PVDA",
+    "partij": "pvda"
+   },
+   "MR": {
+    "lijst": "MR",
+    "partij": "teamfr"
+   }
+  },
+  "coalitie": [
+   "Open Vld cd&v",
+   "N-VA"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Vilvoorde",
+   "https://www.vrt.be/vrtnws/nl/2024/10/25/coalitie-in-vilvoorde-tussen-open-vld-cd-v-en-n-va-vooruit-van/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "wemmel": {
+  "fracties": {
+   "LB Wemmel": {
+    "lijst": "LB Wemmel (Vlaamse eenheidslijst)",
+    "partij": "lokaal"
+   },
+   "IC-GB": {
+    "lijst": "IC-GB - Intérêts Communaux-Gemeentebelangen (Franstalige lijst)",
+    "partij": "teamfr"
+   },
+   "WEMMEL PLUS!": {
+    "lijst": "Wemmel Plus! (tweetalige burgerlijst)",
+    "partij": "lokaal"
+   }
+  },
+  "coalitie": [
+   "LB Wemmel",
+   "IC-GB"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": "In deze faciliteitengemeente worden de schepenen rechtstreeks verkozen. Wemmel Plus! heeft zo een schepen vanuit de oppositie. Volgens het akkoord draagt Walter Vansteenkiste de sjerp eind 2026 over aan Erwin Ollivier.",
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Wemmel",
+   "https://www.vrt.be/vrtnws/fr/2024/11/18/wemmel-derniere-commune-du-brabant-flamand-a-avoir-une-coalitio/",
+   "https://www.rtbf.be/article/elections-communales-a-wemmel-le-meme-trio-de-listes-pret-a-s-affronter-a-nouveau-11436298",
+   "https://bx1.be/communes/wemmel/accord-de-coalition-conclu-a-wemmel/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "wezembeek-oppem": {
+  "fracties": {
+   "Horizon": {
+    "lijst": "Horizon (burgerbeweging met Les Engagés, Open Vld en ecologisten)",
+    "partij": "lokaal"
+   },
+   "LB Wezembeek-Oppem": {
+    "lijst": "LB Wezembeek-Oppem (vroeger LB-Union, Franstalig)",
+    "partij": "teamfr"
+   },
+   "WOplus": {
+    "lijst": "WO+ (Nederlandstalige lijst)",
+    "partij": "lokaal"
+   }
+  },
+  "coalitie": [
+   "Horizon"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": "In deze faciliteitengemeente worden de schepenen rechtstreeks verkozen. LB Wezembeek-Oppem heeft zo twee schepenen vanuit de oppositie.",
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Wezembeek-Oppem",
+   "https://bx1.be/dossiers/communales-2024/wezembeek-oppem-la-liste-horizon-prend-le-dessus-sur-la-liste-du-bourgmestre/",
+   "https://www.lalibre.be/belgique/2024/10/13/a-rhode-lancienne-premiere-ministre-sophie-wilmes-confirme-son-etat-de-grace-SBBBQABVJVGSZHHO2NU6JVHNKE/"
+  ],
+  "zekerheid": "middel"
+ },
+ "zaventem": {
+  "fracties": {
+   "Open Vld": {
+    "lijst": "Open Vld",
+    "partij": "openvld"
+   },
+   "cd&v team Bart": {
+    "lijst": "CD&V team Bart",
+    "partij": "cdv"
+   },
+   "Union Francophone": {
+    "lijst": "Union Francophone (UF)",
+    "partij": "teamfr"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "Vooruit": {
+    "lijst": "Vooruit",
+    "partij": "vooruit"
+   },
+   "STOP BETON": {
+    "lijst": "Stop Beton",
+    "partij": "lokaal"
+   }
+  },
+  "coalitie": [
+   "Open Vld",
+   "cd&v team Bart"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Zaventem_(gemeente)",
+   "https://www.vrt.be/vrtnws/nl/2024/10/18/groot-logistiek-centrum-in-sint-stevens-woluwe/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "zemst": {
+  "fracties": {
+   "iedereen zemst.": {
+    "lijst": "Iedereen Zemst (CD&V + Open Vld + onafhankelijken)",
+    "partij": "cdv"
+   },
+   "GROEN": {
+    "lijst": "Groen",
+    "partij": "groen"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "Team Burgemeester": {
+    "lijst": "Team Burgemeester (N-VA + VLAM + Vooruit)",
+    "partij": "nva"
+   }
+  },
+  "coalitie": [
+   "iedereen zemst.",
+   "GROEN"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": "Team Burgemeester is de lijst van de vorige burgemeester en zit in de oppositie.",
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Zemst"
+  ],
+  "zekerheid": "hoog"
+ },
+ "zoutleeuw": {
+  "fracties": {
+   "cd&v": {
+    "lijst": "CD&V",
+    "partij": "cdv"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "B PLUS": {
+    "lijst": "B Plus",
+    "partij": "onbekend"
+   }
+  },
+  "coalitie": [
+   "cd&v"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Zoutleeuw"
+  ],
+  "zekerheid": "hoog"
+ }
+}

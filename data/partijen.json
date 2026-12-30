@@ -1,0 +1,13 @@
+{
+  "cdv": { "naam": "cd&v", "kort": "cd&v", "kleur": "#F5821F", "tekst": "#1A1206" },
+  "nva": { "naam": "N-VA", "kort": "N-VA", "kleur": "#FFD200", "tekst": "#1A1600" },
+  "openvld": { "naam": "Anders (tot 2026 Open Vld)", "kort": "Anders", "kleur": "#0F62C9", "tekst": "#FFFFFF" },
+  "vooruit": { "naam": "Vooruit", "kort": "Vooruit", "kleur": "#E5162B", "tekst": "#FFFFFF" },
+  "groen": { "naam": "Groen", "kort": "Groen", "kleur": "#1B863A", "tekst": "#FFFFFF" },
+  "vb": { "naam": "Vlaams Belang", "kort": "VB", "kleur": "#5E4B00", "tekst": "#FFE500" },
+  "pvda": { "naam": "PVDA", "kort": "PVDA", "kleur": "#7D0C22", "tekst": "#FFFFFF" },
+  "volt": { "naam": "Volt", "kort": "Volt", "kleur": "#5A2A82", "tekst": "#FFFFFF" },
+  "teamfr": { "naam": "Franstalige lijsten", "kort": "FR", "kleur": "#E89AC7", "tekst": "#2B0A1D" },
+  "lokaal": { "naam": "Lokale lijst", "kort": "Lokaal", "kleur": "#8A95A3", "tekst": "#10161C" },
+  "onbekend": { "naam": "Niet bekend", "kort": "?", "kleur": "#DDE2E6", "tekst": "#1F2933" }
+}

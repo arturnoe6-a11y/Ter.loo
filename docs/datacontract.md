@@ -1,0 +1,38 @@
+# Kaart van Vlaanderen: opzet en datacontract
+
+Statische webapp zonder buildstap: `index.html`, `app.js`, `style.css`, `vendor/`, `data/`.
+Alle interfacetekst in het Nederlands. Toestand: bestuursperiode 2025-2030, 285 Vlaamse gemeenten.
+
+Aanpak: d3 (lokaal in `vendor/`) met TopoJSON. Overwogen en afgewezen: Leaflet met
+tegels (externe tegelserver nodig) en een grote framework-app (buildstap zonder meerwaarde).
+
+`slug` = naam in kleine letters, zonder accenten, niet-alfanumeriek wordt `-`
+(`Beveren-Kruibeke-Zwijndrecht` -> `beveren-kruibeke-zwijndrecht`). Slug is overal de sleutel.
+
+## data/geo.json (TopoJSON, WGS84)
+- object `gemeenten`: id = slug; properties `naam, provincie, arrondissement, wikidata, inwoners|null`
+- object `deelgemeenten`: id = `<gemeenteslug>/<slug>`; properties `naam, gemeente` (slug)
+- object `provincies`: id = slug; properties `naam`
+- object `brussel`: het Brussels gewest, enkel als context
+
+## data/partijen.json
+`{ "<partijcode>": { "naam", "kort", "kleur": "#hex", "tekst": "#hex" } }`
+codes: cdv, nva, openvld, vooruit, groen, vb, pvda, volt, teamfr (Franstalige lijsten), lokaal, onbekend
+
+## data/politiek.json
+```
+{ "meta": {"bijgewerkt": "JJJJ-MM-DD"},
+  "gemeenten": { "<slug>": {
+    "burgemeester": {"naam", "partij": code|null, "lijst": string|null} | null,
+    "schepenen": [{"naam", "partij": code|null, "lijst": string|null, "bevoegdheden": string|null}],
+    "coalitie": [{"lijst", "partij": code, "partners"?: [code]}],   // partners: enkel bij kartels
+    "raad": {"totaal": int|null,
+             "zetels": [{"lijst", "partij": code, "zetels": int, "inCoalitie": bool|null}],
+             "leden": [{"naam", "lijst": string|null, "partij": code|null}] },
+    "bronnen": [url], "opmerking": string|null } } }
+```
+Regel: nooit gokken. Wat niet in een geraadpleegde bron staat, is `null` of `[]`; de app toont dan "niet bekend".
+
+## data/intercommunales.json
+`[{ "id", "naam", "categorie": "afval|energie|water|streekontwikkeling|zorg|crematoria|andere",
+   "omschrijving", "website"|null, "leden": [slug], "volledig": bool, "bronnen": [url] }]`

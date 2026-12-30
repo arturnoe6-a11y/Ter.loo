@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kaart van Vlaanderen: gemeenten en hun besturen</title>
+<meta name="claude:search" content="Interactieve kaart van Vlaanderen met alle 285 gemeenten en hun deelgemeenten. Klik op een gemeente voor burgemeester, schepencollege, coalitie en gemeenteraad in partijkleuren, of kleur de kaart volgens burgemeesterspartij, coalitie, grootste partij, provincie of intercommunale. Politieke atlas, verkiezingskaart, bestuurskaart.">
+<meta name="description" content="Interactieve kaart van de Vlaamse gemeenten en deelgemeenten, met burgemeesters, coalities, gemeenteraden en intercommunales.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script>try{var t=localStorage.getItem('thema');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<aside class="zij" aria-label="Kaartinstellingen">
+  <header class="kop">
+    <h1>Kaart van Vlaanderen</h1>
+    <p class="kop-sub">Gemeentebesturen 2025-2030</p>
+    <div class="zoek" role="search">
+      <label class="vh" for="zoek">Zoek een gemeente, deelgemeente of burgemeester</label>
+      <input id="zoek" type="text" inputmode="search" enterkeyhint="search" placeholder="Zoek gemeente of burgemeester" autocomplete="off" spellcheck="false"
+        role="combobox" aria-expanded="false" aria-controls="zoek-lijst" aria-autocomplete="list">
+      <button type="button" id="zoek-wis" class="kruis" aria-label="Zoekveld leegmaken" hidden>&times;</button>
+      <ul id="zoek-lijst" role="listbox" aria-label="Zoekresultaten" hidden></ul>
+    </div>
+  </header>
+  <fieldset class="modi" id="modi"><legend>Kleur de kaart volgens</legend></fieldset>
+  <section class="legende" id="legende" aria-labelledby="legende-kop">
+    <button type="button" id="legende-greep" class="legende-greep" aria-expanded="false" aria-controls="legende-inhoud"><span id="legende-greep-tekst">Legende</span></button>
+    <h2 id="legende-kop" class="vh">Legende</h2>
+    <div id="legende-inhoud"></div>
+  </section>
+  <footer class="voet">
+    <button type="button" id="knop-tabel">Tabel</button>
+    <button type="button" id="knop-info">Over de kaart</button>
+    <button type="button" id="knop-thema">Donker</button>
+  </footer>
+</aside>
+
+<main class="kaart" id="kaart">
+  <svg id="svg" tabindex="0" role="application" aria-label="Kaart van de Vlaamse gemeenten. Pijltjes verschuiven, plus en min zoomen, 0 toont heel Vlaanderen. Gebruik het zoekveld of de tabel om een gemeente te kiezen."></svg>
+  <canvas id="lijnen" aria-hidden="true"></canvas>
+  <svg id="mark" aria-hidden="true"></svg>
+  <canvas id="labels" aria-hidden="true"></canvas>
+  <div class="knoppen" role="group" aria-label="Kaartbediening">
+    <button type="button" id="deel-knop" class="deel-knop" aria-pressed="false" title="Deelgemeentegrenzen altijd tonen">Deelgemeenten</button>
+    <button type="button" id="zoom-in" aria-label="Inzoomen">+</button>
+    <button type="button" id="zoom-uit" aria-label="Uitzoomen">&minus;</button>
+    <button type="button" id="zoom-reset" aria-label="Heel Vlaanderen tonen" title="Heel Vlaanderen tonen"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M3 7V3h4M13 3h4v4M17 13v4h-4M7 17H3v-4" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+  </div>
+  <p class="bron-regel">Grenzen &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap-bijdragers</a> via Overture Maps</p>
+  <div id="melding" class="melding" role="status">Kaart laden&hellip;</div>
+</main>
+
+<section id="detail" class="detail" aria-label="Gegevens van de gekozen gemeente" hidden>
+  <button type="button" id="greep" class="greep" aria-label="Paneel groter of kleiner maken"><span></span></button>
+  <div id="detail-inhoud" class="detail-inhoud" tabindex="-1"></div>
+</section>
+
+<div id="tip" class="tip" hidden></div>
+<div id="aankondiging" class="vh" aria-live="polite"></div>
+
+<dialog id="dlg-tabel" class="dlg dlg-breed" aria-labelledby="tabel-kop">
+  <div class="dlg-kop"><h2 id="tabel-kop">Alle gemeenten</h2><button type="button" class="kruis" data-sluit aria-label="Sluiten">&times;</button></div>
+  <div class="tabel-rol" id="tabel-rol" tabindex="0"></div>
+</dialog>
+<dialog id="dlg-info" class="dlg" aria-labelledby="info-kop">
+  <div class="dlg-kop"><h2 id="info-kop">Over de kaart</h2><button type="button" class="kruis" data-sluit aria-label="Sluiten">&times;</button></div>
+  <div class="info" id="info"></div>
+</dialog>
+
+<script src="vendor/d3.min.js"></script>
+<script src="vendor/topojson-client.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
