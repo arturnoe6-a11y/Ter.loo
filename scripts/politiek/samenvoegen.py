@@ -29,7 +29,7 @@ def wissel(slug, w, b, schep, leden, opm):
               else f"- NAKIJKEN: {w['weg']} en {w['erbij']} niet gevonden als {w['functie']}")
         return b
     if not w['erbij']:  # vertrek zonder bekende opvolger: blijft een aankondiging
-        opm.append(f"{w['weg']} stopt op {dagtekst(w['vanaf'])} als {rol}; de opvolger is niet bekend.")
+        opm.append(f"{w['weg']} stopt {'op' if len(w['vanaf']) == 10 else 'in'} {dagtekst(w['vanaf'])} als {rol}; de opvolger is niet bekend.")
         if w['vanaf'] <= PEIL: print('WISSEL', slug, w['weg'], '- NAKIJKEN: opvolger ontbreekt')
         return b
     if len(w['vanaf']) < 10 or w['vanaf'] > PEIL:  # zonder exacte dag blijft het een aankondiging
