@@ -46,5 +46,5 @@ Indelingen waarbij elke gemeente (normaal) in precies één zone per type zit.
               "leden": [slug], "volledig": bool, "bronnen": [url] }] }
 ```
 types, in deze volgorde: `politie`, `hulpverlening`, `vervoer`, `eerstelijn`, `referentie`, `gerecht`, `wonen`.
-Een gemeente mag in meer dan één zone van een type zitten als dat echt zo is (bv. Antwerpen en
+Een gemeente mag in meer dan één zone van een type zitten als dat echt zo is (bv.
 Antwerpen bij de eerstelijnszones); dat staat dan in de omschrijving.
