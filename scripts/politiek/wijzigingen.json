@@ -14,5 +14,9 @@
  {"gemeente": "kortrijk", "functie": "schepen", "weg": "Wout Maddens", "erbij": "Vincent Van Quickenborne", "vanaf": "2027-01-18",
   "bron": "https://kw.be/l/kortrijk/"},
  {"gemeente": "peer", "functie": "burgemeester", "weg": "Steven Matheï", "erbij": "Raf Nelis", "vanaf": "2027-03",
-  "bron": "https://www.vrt.be/vrtnws/nl/2026/12/24/raf-nelis-volgt-steven-mathei-op-als-burgemeester-van-peer"}
+  "bron": "https://www.vrt.be/vrtnws/nl/2026/12/24/raf-nelis-volgt-steven-mathei-op-als-burgemeester-van-peer"},
+ {"gemeente": "de-haan", "functie": "raadslid", "weg": "Isabelle Van Hecke", "erbij": "David Demoor", "vanaf": "2027-01-28",
+  "bron": "https://www.dehaan.be/nieuws/david-de-moor-volgt-isabelle-van-hecke-op-als-gemeenteraadslid"},
+ {"gemeente": "dilbeek", "functie": "raadslid", "weg": "Goedele Liekens", "erbij": null, "vanaf": "2027-01-01",
+  "bron": "https://www.ringtv.be/politiek/tinneke-deleu-volgende-week-voorgedragen-als-nieuwe-schepen-dilbeek"}
 ]

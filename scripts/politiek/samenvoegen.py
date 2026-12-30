@@ -20,24 +20,36 @@ def dagtekst(d):
     return ' '.join(([str(int(d[2]))] if len(d) > 2 else []) + [MAANDEN[int(d[1]) - 1], d[0]])
 def wissel(slug, w, b, schep, leden, opm):
     """Past een wissel toe als hij is ingegaan; geeft de nieuwe burgemeester terug (schep wijzigt ter plaatse)."""
-    burg = w['functie'] == 'burgemeester'
+    burg, rol = w['functie'] == 'burgemeester', w['functie'].replace('raadslid', 'gemeenteraadslid')
+    if w['functie'] == 'raadslid': schep = leden  # zelfde werkwijze, andere rij
     oud = b if burg else next((s for s in schep if s['naam'] == w['weg']), None)
     if not oud or oud['naam'] != w['weg']:
-        klaar = (b and b['naam'] == w['erbij']) if burg else any(s['naam'] == w['erbij'] for s in schep)
-        print('WISSEL', slug, w['erbij'], '- staat in de databank, mag uit wijzigingen.json' if klaar
+        klaar = (b and b['naam'] == w['erbij']) if burg else not w['erbij'] or any(s['naam'] == w['erbij'] for s in schep)
+        print('WISSEL', slug, w['erbij'] or w['weg'], '- staat in de databank, mag uit wijzigingen.json' if klaar
               else f"- NAKIJKEN: {w['weg']} en {w['erbij']} niet gevonden als {w['functie']}")
         return b
+    if not w['erbij']:  # vertrek zonder bekende opvolger: blijft een aankondiging
+        opm.append(f"{w['weg']} stopt op {dagtekst(w['vanaf'])} als {rol}; de opvolger is niet bekend.")
+        if w['vanaf'] <= PEIL: print('WISSEL', slug, w['weg'], '- NAKIJKEN: opvolger ontbreekt')
+        return b
     if len(w['vanaf']) < 10 or w['vanaf'] > PEIL:  # zonder exacte dag blijft het een aankondiging
-        opm.append(f"{w['erbij']} volgt vanaf {dagtekst(w['vanaf'])} {w['weg']} op als {w['functie']}.")
+        opm.append(f"{w['erbij']} volgt vanaf {dagtekst(w['vanaf'])} {w['weg']} op als {rol}.")
         if w['vanaf'] <= PEIL[:len(w['vanaf'])]: print('WISSEL', slug, w['erbij'], '- NAKIJKEN: exacte dag ontbreekt')
         return b
     # Lijst en partij: die van het raadslid zelf, anders die van de voorganger.
     lid = next((l for l in leden if l['naam'] == w['erbij']), oud)
     nieuw = {'naam': w['erbij'], 'partij': lid['partij'], 'lijst': lid['lijst']}
     print('WISSEL', slug, w['weg'], '->', w['erbij'], '- toegepast, databank loopt achter')
+    if schep is leden and any(l['naam'] == w['erbij'] for l in leden):
+        leden.remove(oud)
+        return b
     if burg:
         schep[:] = [s for s in schep if s['naam'] != w['erbij']]
         return nieuw
+    if schep is leden:
+        leden[leden.index(oud)] = nieuw
+        leden.sort(key=lambda p: p['naam'])
+        return b
     bv = w.get('bevoegdheden')
     nieuw['bevoegdheden'] = oud['bevoegdheden'] if bv == 'zelfde' else bv
     if any(s['naam'] == w['erbij'] for s in schep): schep.remove(oud)
@@ -83,6 +95,8 @@ for slug, m in sorted(mand.items()):
         p['bevoegdheden'] = ', '.join(bv) if bv else None
         schep.append(p)
     leden = sorted((persoon(r) for r in m['raadsleden']), key=lambda p: p['naam'])
+    aank = []  # raadsleden eerst: de zetels en de lijst van nieuwe schepenen hangen ervan af
+    for x in sorted(wissels[slug], key=lambda x: x['functie'] != 'raadslid'): b = wissel(slug, x, b, schep, leden, aank)
     tel = collections.Counter(p['lijst'] for p in leden)
     code = {p['lijst']: p['partij'] for p in leden}
     zetels = [{'lijst': l, 'partij': code[l], 'zetels': n, 'inCoalitie': (l in coal) if coal else None}
@@ -95,7 +109,7 @@ for slug, m in sorted(mand.items()):
     opm = []
     w = m.get('waarnemend_burgemeester')
     if w: opm.append(f"Waarnemend burgemeester: {w['naam'] if isinstance(w, dict) else w}.")
-    for x in wissels[slug]: b = wissel(slug, x, b, schep, leden, opm)
+    opm += aank
     if k.get('opmerking'): opm.append(k['opmerking'].strip())
     if onvolledig:
         opm.append(f'De mandatendatabank telt {n} raadsleden voor {voorzien} zetels.')

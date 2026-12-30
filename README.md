@@ -32,7 +32,7 @@ Wat niet in een bron staat, toont de kaart als "niet bekend". De partijtinten zi
     python3 scripts/politiek/samenvoegen.py mandaten.json
 
 Nieuwe lijstnamen of een coalitiewissel pas je aan in `scripts/politiek/koppeling/<provincie>.json`.
-Wissels die de mandatendatabank nog niet kent (ze loopt soms achter), staan met bron en ingangsdatum in `scripts/politiek/wijzigingen.json`:
+Wissels van burgemeesters, schepenen en raadsleden die de mandatendatabank nog niet kent (ze loopt soms achter), staan met bron en ingangsdatum in `scripts/politiek/wijzigingen.json`:
 eerst als aankondiging bij de gemeente, vanaf de ingangsdatum toegepast. `samenvoegen.py` meldt wanneer een regel weg mag of nagekeken moet worden.
 `python3 scripts/politiek/verschil.py` toont welke mandaten er tegenover de laatste commit veranderd zijn.
 Intercommunales en zones pas je rechtstreeks aan in `data/`.
