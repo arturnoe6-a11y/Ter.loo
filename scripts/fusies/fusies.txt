@@ -1,0 +1,144 @@
+# Fusies van Vlaamse gemeenten sinds 1961, afgeleid uit de nl.wikipedia-artikels van de deelgemeenten.
+# Elke regel is getoetst aan het infoboxveld 'fusie' en aan de inwonersgrafiek van die artikels.
+# Twijfel: Henis (volgens de tekst eerst een jaar bij Hoeselt), Beek (infobox zegt 1977, tekst en grafiek 1971),
+# Berg bij Tongeren (infobox 1977, artikel Tongeren en grafiek 1972).
+# jaar | gemeente (huidige slug) | naam na fusie | deelgemeenten (slug), kern eerst; '=' ervoor: uit andere huidige gemeente
+1965 | berlaar | Berlaar | berlaar gestel
+1965 | boutersem | Honsem | willebringen neervelp =bierbeek/opvelp =hoegaarden/meldert
+1965 | boutersem | Boutersem | boutersem vertrijk
+1965 | bree | Bree | bree gerdingen
+1965 | buggenhout | Buggenhout | buggenhout opdorp
+1965 | diksmuide | Diksmuide | diksmuide esen kaaskerke
+1965 | evergem | Ertvelde | ertvelde kluizen
+1965 | gent | Gent | gent desteldonk mendonk sint-kruis-winkel
+1965 | halen | Halen | halen loksbergen
+1965 | izegem | Izegem | izegem emelgem
+1965 | landen | Walshoutem | walshoutem waasmont walsbets wezeren
+1965 | merelbeke-melle | Merelbeke | merelbeke lemberge
+1965 | oudenaarde | Oudenaarde | oudenaarde eine bevere ename nederename edelare leupegem volkegem
+1965 | roeselare | Roeselare | roeselare beveren
+1965 | roosdaal | Roosdaal | pamel onze-lieve-vrouw-lombeek strijtem
+1971 | alveringem | Alveringem | alveringem oeren sint-rijkers hoogstade
+1971 | alveringem | Leisele | leisele izenberge gijverinkhove
+1971 | alveringem | Stavele | stavele beveren-aan-de-ijzer
+1971 | anzegem | Anzegem | anzegem gijzelbrechtegem
+1971 | as | As | as niel-bij-as
+1971 | bilzen-hoeselt | Hoeselt | hoeselt werm romershoven
+1971 | bilzen-hoeselt | Spouwen | grote-spouwen kleine-spouwen rijkhoven
+1971 | bilzen-hoeselt | Mopertingen | mopertingen hees rosmeer
+1971 | blankenberge | Blankenberge | blankenberge uitkerke
+1971 | bocholt | Bocholt | bocholt reppel
+1971 | boutersem | Boutersem | boutersem roosbeek kerkom
+1971 | brakel | Brakel | nederbrakel opbrakel michelbeke elst zegelsem
+1971 | bree | Bree | bree beek
+1971 | bree | Opitter | opitter tongerlo
+1971 | brugge | Brugge | brugge assebroek dudzele koolkerke lissewege sint-andries sint-kruis sint-michiels
+1971 | damme | Moerkerke | moerkerke lapscheure hoeke
+1971 | deinze | Deinze | deinze astene petegem-aan-de-leie zeveren
+1971 | dendermonde | Dendermonde | dendermonde appels sint-gillis-bij-dendermonde
+1971 | diest | Diest | diest webbekom
+1971 | diksmuide | Pervijze | pervijze oostkerke lampernisse stuivekenskerke
+1971 | diksmuide | Keiem | keiem beerst
+1971 | diksmuide | Driekapellen | oudekapelle nieuwkapelle sint-jacobskapelle
+1971 | dilsen-stokkem | Dilsen | dilsen elen lanklaar rotem stokkem
+1971 | geetbets | Rummen | rummen grazen
+1971 | geraardsbergen | Geraardsbergen | geraardsbergen goeferdinge nederboelare onkerzele overboelare
+1971 | gingelom | Montenaken | montenaken kortijs vorsen
+1971 | gingelom | Gingelom | gingelom niel-bij-sint-truiden
+1971 | gingelom | Borlo | borlo buvingen muizen mielen-boven-aalst =sint-truiden/kerkom-bij-sint-truiden
+1971 | gingelom | Jeuk | jeuk boekhout
+1971 | gistel | Gistel | gistel moere zevekote
+1971 | hasselt | Kuringen | kuringen stokrooie
+1971 | hasselt | Kermt | kermt spalbeek
+1971 | heers | Bovelingen | mechelen-bovelingen rukkelingen-loon
+1971 | heers | Heers | heers batsheers gutschoven mettekoven opheers veulen
+1971 | heers | Heks | heks horpmaal vechmaal
+1971 | herk-de-stad | Schulen | schulen berbroek
+1971 | herk-de-stad | Herk-de-Stad | herk-de-stad donk
+1971 | ieper | Ieper | ieper brielen sint-jan
+1971 | ieper | Boezinge | boezinge zuidschote
+1971 | ieper | Zillebeke | zillebeke hollebeke voormezele
+1971 | kinrooi | Kinrooi | kinrooi kessenich molenbeersel ophoven
+1971 | kluisbergen | Kluisbergen | berchem kwaremont ruien zulzeke
+1971 | knokke-heist | Knokke-Heist | knokke heist ramskapelle westkapelle
+1971 | koekelare | Koekelare | koekelare bovekerke zande
+1971 | koksijde | Oostduinkerke | oostduinkerke wulpen
+1971 | kortemark | Zarren-Werken | zarren werken
+1971 | laakdal | Veerle | veerle varendonk
+1971 | landen | Neerwinden | neerwinden eliksem ezemaal laar overwinden wange
+1971 | landen | Landen | landen rumsdorp
+1971 | landen | Attenhoven | attenhoven neerlanden
+1971 | langemark-poelkapelle | Langemark | langemark bikschote
+1971 | linter | Orsmaal | orsmaal-gussenhoven melkwezer neerhespen overhespen
+1971 | linter | Linter | neerlinter drieslinter
+1971 | lo-reninge | Reninge | reninge noordschote
+1971 | lo-reninge | Lo | lo pollinkhove
+1971 | maasmechelen | Leut | leut meeswijk
+1971 | maasmechelen | Maasmechelen | mechelen-aan-de-maas eisden opgrimbie vucht
+1971 | middelkerke | Spermalie | slijpe mannekensvere schore sint-pieters-kapelle
+1971 | middelkerke | Westende | westende lombardsijde
+1971 | nieuwerkerken | Nieuwerkerken | nieuwerkerken binderveld
+1971 | nieuwerkerken | Kozen | kozen wijer
+1971 | nieuwpoort | Nieuwpoort | nieuwpoort ramskapelle sint-joris
+1971 | oostende | Oostende | oostende stene zandvoorde
+1971 | oudenaarde | Oudenaarde | oudenaarde heurne mater melden welden
+1971 | oudsbergen | Gruitrode | gruitrode neerglabbeek
+1971 | oudsbergen | Meeuwen | meeuwen ellikom wijshagen
+1971 | peer | Peer | peer kleine-brogel
+1971 | poperinge | Proven | proven krombeke
+1971 | riemst | Elderen | genoelselderen membruggen =tongeren-borgloon/s-herenelderen
+1971 | sint-truiden | Brustem | brustem aalst ordingen
+1971 | sint-truiden | Sint-Truiden | sint-truiden halmaal
+1971 | sint-truiden | Duras | duras gorsem runkelen wilderen
+1971 | sint-truiden | Gelmen | gelinden engelmanshoven groot-gelmen =heers/klein-gelmen
+1971 | tienen | Tienen | tienen bost oorbeek
+1971 | tienen | Kumtich | kumtich vissenaken
+1971 | tongeren-borgloon | Haren | bommershoven piringen widooie
+1971 | tongeren-borgloon | Vreren | vreren diets-heur
+1971 | tongeren-borgloon | Kolmont | overrepen jesseren
+1971 | veurne | Veurne | veurne avekapelle booitshoeke bulskamp eggewaartskapelle steenkerke zoutenaaie
+1971 | veurne | Beauvoorde | wulveringem vinkem
+1971 | veurne | Houtem | houtem de-moeren
+1971 | westerlo | Westerlo | westerlo tongerlo zoerle-parwijs
+1971 | wortegem-petegem | Wortegem-Petegem | wortegem elsegem moregem petegem-aan-de-schelde
+1971 | zonnebeke | Geluveld | geluveld zandvoorde
+1971 | zottegem | Zottegem | zottegem elene erwetegem godveerdegem grotenberge leeuwergem sint-goriks-oudenhove strijpen velzeke-ruddershove
+1971 | zoutleeuw | Halle-Booienhoven | halle-booienhoven dormaal
+1971 | zoutleeuw | Zoutleeuw | zoutleeuw helen-bos
+1971 | zwalm | Munkzwalm | munkzwalm beerlegem dikkele hundelgem meilegem paulatem roborst rozebeke sint-blasius-boekel sint-denijs-boekel sint-maria-latem
+1972 | tongeren-borgloon | Tongeren | tongeren berg henis koninksem neerrepen riksingen
+# 1977: enkel de gemeenten die later opnieuw fuseerden; voor alle andere is de gemeente van 1977 de huidige.
+1977 | aalter | Knesselare | knesselare ursel
+1977 | aalter | Aalter | aalter bellem lotenhulle poeke
+1977 | deinze | Nevele | nevele hansbeke landegem merendree poesele vosselare
+1977 | deinze | Deinze | deinze astene petegem-aan-de-leie zeveren bachte-maria-leerne gottem grammene meigem sint-martens-leerne vinkt wontergem
+1977 | kruisem | Kruishoutem | kruishoutem nokere wannegem-lede
+1977 | kruisem | Zingem | zingem huise ouwegem
+1977 | lievegem | Lovendegem | lovendegem vinderhoute
+1977 | lievegem | Zomergem | zomergem oostwinkel ronsele
+1977 | oudsbergen | Meeuwen-Gruitrode | meeuwen gruitrode ellikom neerglabbeek wijshagen
+1977 | pelt | Neerpelt | neerpelt sint-huibrechts-lille
+1977 | puurs-sint-amands | Puurs | puurs breendonk liezele ruisbroek
+1977 | puurs-sint-amands | Sint-Amands | sint-amands lippelo oppuurs
+1977 | beveren-kruibeke-zwijndrecht | Beveren | beveren doel haasdonk kallo kieldrecht melsele verrebroek vrasene
+1977 | beveren-kruibeke-zwijndrecht | Kruibeke | kruibeke bazel rupelmonde
+1977 | beveren-kruibeke-zwijndrecht | Zwijndrecht | zwijndrecht burcht
+1977 | bilzen-hoeselt | Bilzen | bilzen beverst eigenbilzen grote-spouwen hees hoelbeek kleine-spouwen martenslinde mopertingen munsterbilzen rijkhoven rosmeer waltwilder
+1977 | bilzen-hoeselt | Hoeselt | hoeselt romershoven werm schalkhoven sint-huibrechts-hern
+1977 | hasselt | Hasselt | hasselt kermt kuringen sint-lambrechts-herk spalbeek stevoort stokrooie wimmertingen
+1977 | hasselt | Kortessem | kortessem guigoven vliermaal vliermaalroot wintershoven
+1977 | lochristi | Lochristi | lochristi beervelde zaffelare zeveneken
+1977 | lokeren | Lokeren | lokeren daknam eksaarde
+1977 | merelbeke-melle | Merelbeke | merelbeke lemberge bottelare melsen munte schelderode
+1977 | merelbeke-melle | Melle | melle gontrode
+1977 | nazareth-de-pinte | Nazareth | nazareth eke
+1977 | nazareth-de-pinte | De Pinte | de-pinte zevergem
+1977 | pajottegem | Galmaarden | galmaarden tollembeek vollezele
+1977 | pajottegem | Gooik | gooik kester leerbeek oetingen
+1977 | pajottegem | Herne | herne herfelingen sint-pieters-kapelle
+1977 | tessenderlo-ham | Ham | oostham kwaadmechelen
+1977 | tielt | Tielt | tielt aarsele kanegem schuiferskapelle
+1977 | tongeren-borgloon | Borgloon | borgloon bommershoven broekom gors-opleeuw gotem groot-loon hendrieken hoepertingen jesseren kerniel kuttekoven rijkel voort
+1977 | tongeren-borgloon | Tongeren | tongeren berg diets-heur henis koninksem lauw mal neerrepen nerem overrepen piringen riksingen rutten s-herenelderen sluizen vreren widooie
+1977 | wingene | Wingene | wingene zwevezele
+1983 | antwerpen | Antwerpen | antwerpen berendrecht-zandvliet-lillo berchem borgerhout deurne ekeren hoboken merksem wilrijk

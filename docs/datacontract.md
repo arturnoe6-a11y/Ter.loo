@@ -48,3 +48,12 @@ Indelingen waarbij elke gemeente (normaal) in precies één zone per type zit.
 types, in deze volgorde: `politie`, `hulpverlening`, `vervoer`, `eerstelijn`, `referentie`, `gerecht`, `wonen`.
 Een gemeente mag in meer dan één zone van een type zitten als dat echt zo is (bv.
 Antwerpen bij de eerstelijnszones); dat staat dan in de omschrijving.
+
+## data/fusies.json
+Gemaakt door `scripts/fusies/maak.py`, gebruikt door `fusies.html`.
+```
+{ "telling": { "<jaar>": aantal gemeenten },
+  "stappen": { "<deelgemeente-id>": [[jaar, kern-id, naam van de gemeente], ...] } }
+```
+De eerste stap is altijd 1961; een stap geldt tot de volgende. Deelgemeenten met dezelfde kern-id vormen in die periode één gemeente.
+Gemeenten zonder deelgemeenten staan er niet in: die zijn sinds 1961 nooit gefuseerd.

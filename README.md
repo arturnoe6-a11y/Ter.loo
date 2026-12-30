@@ -9,6 +9,7 @@ referentieregio, gerecht en woonmaatschappij.
     python3 -m http.server 8000
 
 Open daarna http://localhost:8000. Rechtstreeks dubbelklikken op `index.html` werkt niet: de browser laadt de data dan niet.
+De tijdlijn van de gemeentefusies (1961-2025) staat op http://localhost:8000/fusies.html.
 Er is geen buildstap; elke statische hosting volstaat.
 
 ## Bronnen
@@ -21,6 +22,7 @@ Er is geen buildstap; elke statische hosting volstaat.
 | Coalitie en partij per lijst | nl.wikipedia en nieuwsberichten (via zoekresultaten), getoetst aan de fracties van de schepenen |
 | Intercommunales | statuten, jaarverslagen en eigen websites; zie `bronnen` per item. Onvolledige lijsten staan zo gemarkeerd |
 | Zones | nl.wikipedia, Wikidata en officiële overzichten (via zoekresultaten); zie `bronnen` per zone en `bijgewerkt` per soort |
+| Fusies sinds 1961 | nl.wikipedia, artikels van de deelgemeenten; totalen nagerekend per provincie (eind 1976, behalve Vlaams-Brabant) en voor Vlaanderen (vanaf 1977) |
 
 Wat niet in een bron staat, toont de kaart als "niet bekend". De partijtinten zijn benaderingen van de huiskleuren.
 
@@ -33,9 +35,12 @@ Nieuwe lijstnamen of een coalitiewissel pas je aan in `scripts/politiek/koppelin
 Zet dan ook `PEIL` in `samenvoegen.py` op de nieuwe datum.
 Intercommunales en zones pas je rechtstreeks aan in `data/`.
 Op 1 januari 2027 fuseren de politiezones RIHO en MIDOW tot PZ Mandel; dat moet dan in `data/zones.json`.
+Fusies pas je aan in `scripts/fusies/fusies.txt`; daarna `python3 scripts/fusies/maak.py`. De grenzen per jaar zijn samengesteld uit de
+deelgemeenten van vandaag, dus kleine grenscorrecties en gesplitste dorpen ontbreken. Twijfelgevallen staan bovenaan in dat bestand.
 Grenzen: zie `scripts/geo/`. De opbouw van alle bestanden staat in `docs/datacontract.md`.
 
 ## Controleren
 
     node scripts/check-geo.mjs && node scripts/check-politiek.mjs && node scripts/check-intercommunales.mjs && node scripts/check-zones.mjs
     node scripts/test-ui.mjs
+    node scripts/test-fusies.mjs
