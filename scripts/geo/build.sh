@@ -17,8 +17,8 @@ mapshaper "$tmp/vlakken.geojson" name=vlakken -require "$tmp/provslug.js" alias=
   -simplify weighted keep-shapes interval="${INTERVAL:-10}" stats \
   -clean \
   -filter 'g_id !== null' + name=basis \
-  -dissolve g_id + name=gemeenten target=basis copy-fields=g_naam,provincie,arrondissement,wikidata,inwoners \
-  -each 'id = g_id, naam = g_naam' -filter-fields id,naam,provincie,arrondissement,wikidata,inwoners \
+  -dissolve g_id + name=gemeenten target=basis copy-fields=g_naam,provincie,arrondissement,wikidata,inwoners,nieuweNaam,nieuweNaamVanaf \
+  -each 'id = g_id, naam = g_naam' -filter-fields id,naam,provincie,arrondissement,wikidata,inwoners,nieuweNaam,nieuweNaamVanaf \
   -dissolve provincie + name=provincies target=basis \
   -each 'naam = provincie, id = h.slug(provincie)' -filter-fields id,naam \
   -filter 'id !== null' + name=deelgemeenten target=basis \

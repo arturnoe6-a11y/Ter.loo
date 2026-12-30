@@ -48,6 +48,8 @@ EXTRA = {
 }
 NAAM = {"Sint-Genesius-Rode - Rhode-Saint-Genèse": "Sint-Genesius-Rode",
         "'s Herenelderen": "'s-Herenelderen"}
+# Goedgekeurde naamswijzigingen; de kaarten schakelen op die datum vanzelf over (slug blijft gelijk)
+NIEUWE_NAMEN = {"Beveren-Kruibeke-Zwijndrecht": ("Terwaas", "2027-04-15")}
 INWONERS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "inwoners.json")
 SLIVER = 1e-3  # restgebied kleiner dan 0,1% van de gemeente is ruis
 
@@ -110,6 +112,8 @@ def main():
         basis = {"g_id": slug(gnaam), "g_naam": gnaam, "provincie": omvat("county", geom),
                  "arrondissement": omvat("localadmin", geom), "wikidata": d["wikidata"],
                  "inwoners": inwoners[slug(gnaam)]}
+        if gnaam in NIEUWE_NAMEN:
+            basis["nieuweNaam"], basis["nieuweNaamVanaf"] = NIEUWE_NAMEN[gnaam]
         delen = {naam_van(k): k["g"] for k in kinderen[i] if (gnaam, naam_van(k)) not in GEEN_DEELGEMEENTE}
         for naam, soort in EXTRA.get(gnaam, {}).items():
             treffers = [x["g"] for x in laag[soort] if naam_van(x) == naam and x["g"].intersects(geom)]

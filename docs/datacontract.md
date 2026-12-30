@@ -10,7 +10,8 @@ tegels (externe tegelserver nodig) en een grote framework-app (buildstap zonder 
 (`Beveren-Kruibeke-Zwijndrecht` -> `beveren-kruibeke-zwijndrecht`). Slug is overal de sleutel.
 
 ## data/geo.json (TopoJSON, WGS84)
-- object `gemeenten`: id = slug; properties `naam, provincie, arrondissement, wikidata, inwoners|null`
+- object `gemeenten`: id = slug; properties `naam, provincie, arrondissement, wikidata, inwoners|null`;
+  bij een goedgekeurde naamswijziging ook `nieuweNaam` en `nieuweNaamVanaf` (JJJJ-MM-DD). De slug blijft dan gelijk
 - object `deelgemeenten`: id = `<gemeenteslug>/<slug>`; properties `naam, gemeente` (slug)
 - object `provincies`: id = slug; properties `naam`
 - object `brussel`: het Brussels gewest, enkel als context

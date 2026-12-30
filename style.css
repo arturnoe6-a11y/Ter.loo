@@ -137,7 +137,7 @@ a { color: inherit; text-underline-offset: 2px; }
 .bord-rij { display: flex; align-items: flex-start; gap: 10px; }
 .bord { flex: 1; min-width: 0; background: #fff; color: #0c0c0c; border-radius: 12px; border: 2px solid #fff; box-shadow: inset 0 0 0 4px #0c0c0c, 0 0 0 1px var(--lijn); padding: 17px 16px 11px; text-align: center; }
 .bord h2 { font-size: 29px; line-height: 1.08; font-weight: 800; letter-spacing: -.01em; overflow-wrap: break-word; hyphens: manual; } .bord p { font-size: 17px; font-weight: 600; margin-top: 2px; }
-.bord-rij + .regel { margin-top: 10px; }
+.bord-rij + .regel, .naamregel { margin-top: 10px; }
 .feiten { display: grid; grid-template-columns: auto auto auto; justify-content: space-between; gap: 6px 12px; margin-top: 14px; }
 .feiten dt { font-size: 13px; color: var(--zacht); } .feiten dd { font-weight: 600; line-height: 1.25; }
 .detail section { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--lijn); }

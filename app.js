@@ -12,6 +12,8 @@ const lijst = x => Array.isArray(x) ? x : [];
 const veiligeUrl = u => { try { const x = new URL(u); return /^https?:$/.test(x.protocol) ? x.href : null; } catch { return null; } };
 const rustig = matchMedia('(prefers-reduced-motion: reduce)');
 const smal = matchMedia('(max-width: 760px)');
+// Goedgekeurde naamswijziging: vanaf de ingangsdatum (lokale dag) geldt de nieuwe naam
+const vandaag = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
 const NB = '<span class="nb">niet bekend</span>';
 
 const MODI = [ // sleutel, naam, korte naam voor kleine schermen
@@ -160,7 +162,8 @@ function bouwKaart(geo) {
   bron.h = (y1 - y0) * sx;
 
   for (const f of G) {
-    const r = ringen(f.geometry);
+    const r = ringen(f.geometry), e = f.properties;
+    if (e.nieuweNaam) { const al = vandaag() >= e.nieuweNaamVanaf; f.properties = { ...e, naam: al ? e.nieuweNaam : e.naam, andereNaam: al ? e.naam : e.nieuweNaam, naamRegel: al ? `Tot ${datum(e.nieuweNaamVanaf)}: ${e.naam}` : `Heet vanaf ${datum(e.nieuweNaamVanaf)} ${e.nieuweNaam}` }; }
     gem.set(f.id, { slug: f.id, ...f.properties, f, r, bb: pad.bounds(f), lp: labelPunt(r), deel: [] });
   }
   for (const f of D) {
@@ -563,6 +566,7 @@ function detail() {
   <div class="bord-rij"><div class="bord"><h2>${esc(anderBord ? d.naam : g.naam)}</h2>${anderBord ? `<p>${esc(g.naam)}</p>` : ''}</div>
     <button type="button" class="kruis" data-actie="sluit" aria-label="Paneel sluiten">&times;</button></div>
   ${anderBord ? `<p class="regel">Deelgemeente van ${esc(g.naam)}. <button type="button" class="tekstknop" data-actie="geheel">Toon heel ${esc(g.naam)}</button></p>` : ''}
+  ${g.naamRegel ? `<p class="regel naamregel">${esc(g.naamRegel)}</p>` : ''}
   <dl class="feiten"><div><dt>Provincie</dt><dd>${g.provincie ? esc(g.provincie) : NB}</dd></div><div><dt>Arrondissement</dt><dd>${g.arrondissement ? esc(g.arrondissement) : NB}</dd></div><div><dt>Inwoners</dt><dd>${g.inwoners ? nl(g.inwoners) : NB}</dd></div></dl>
 
   <section><h3>Burgemeester</h3>${b ? `<p class="burg">${esc(b.naam)}</p><p>${b.partij && partijen[b.partij] ? chip(b.partij, metPartij(b.lijst, b.partij)) : b.lijst ? `${chip('onbekend', b.lijst)} <span class="nb">partij niet bekend</span>` : `Partij ${NB}`}</p>` : `<p>${NB}</p>`}</section>
@@ -602,6 +606,7 @@ function selecteer(slug, { deelId = null, vlieg = false, focus = false } = {}) {
 let index = [], treffers = [], actief = -1;
 function bouwIndex() {
   for (const g of gem.values()) index.push({ t: 0, label: g.naam, sub: 'gemeente', slug: g.slug });
+  for (const g of gem.values()) if (g.andereNaam) index.push({ t: 0, label: g.andereNaam, sub: `andere naam van ${g.naam}`, slug: g.slug });
   for (const d of deel.values()) { const g = gem.get(d.gemeente); if (d.naam !== g.naam) index.push({ t: 1, label: d.naam, sub: `deelgemeente van ${g.naam}`, slug: g.slug, deel: d.id }); }
   for (const g of gem.values()) { const b = pol(g.slug)?.burgemeester; if (b?.naam) index.push({ t: 2, label: b.naam, sub: `burgemeester van ${g.naam}`, slug: g.slug }); }
   for (const i of ics) index.push({ t: 3, label: i.naam, sub: `intercommunale, ${CATS[i.categorie].toLowerCase()}`, ic: i.id });

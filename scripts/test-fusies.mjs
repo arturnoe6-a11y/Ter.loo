@@ -26,7 +26,7 @@ const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.
 const server = createServer(async (q, r) => { const p = normalize(join(root, new URL(q.url, 'http://x').pathname)); try { if (!p.startsWith(root)) throw 0; const b = await readFile(p); r.writeHead(200, { 'content-type': MIME[extname(p)] || 'application/octet-stream' }).end(b); } catch { r.writeHead(404).end(); } });
 await new Promise(ok => server.listen(0, '127.0.0.1', ok));
 const url = `http://127.0.0.1:${server.address().port}/fusies.html`, browser = await pw.chromium.launch();
-async function open(o = {}, h = '') { const p = await (await browser.newContext({ viewport: { width: 1360, height: 820 }, reducedMotion: 'reduce', ...o })).newPage(); p.fouten = []; p.on('pageerror', e => p.fouten.push(String(e))); p.on('console', m => m.type() === 'error' && p.fouten.push(m.text())); await p.goto(url + h); await p.waitForSelector('body.klaar', { timeout: 20000 }); return p; }
+async function open(o = {}, h = '', dag) { const p = await (await browser.newContext({ viewport: { width: 1360, height: 820 }, reducedMotion: 'reduce', ...o })).newPage(); p.fouten = []; if (dag) await p.clock.setFixedTime(new Date(dag + 'T12:00:00')); p.on('pageerror', e => p.fouten.push(String(e))); p.on('console', m => m.type() === 'error' && p.fouten.push(m.text())); await p.goto(url + h); await p.waitForSelector('body.klaar', { timeout: 20000 }); return p; }
 try {
   const p = await open({}, '#1971'), kop = () => p.textContent('#inhoud h2');
   check('hash kiest het jaar', await kop() === '1971');
@@ -39,6 +39,7 @@ try {
   await p.click('#speel'); await p.waitForTimeout(2500); check('afspelen loopt', !p.url().endsWith('#1971')); await p.click('#speel');
   await p.click('#knop-info'); check('infovenster', await p.isVisible('#info'));
   check('geen fouten', !p.fouten.length, p.fouten.join());
+  for (const [dag, nu] of [['2027-04-14', 'Beveren-Kruibeke-Zwijndrecht'], ['2027-04-15', 'Terwaas']]) { const w = await open({}, '#2025', dag); await w.fill('#zoek', 'terwaas'); await w.keyboard.press('Enter'); check(`naam op ${dag} is ${nu}`, (await w.textContent('.som')).includes(nu) && (await w.textContent('.weg')).includes('15 april 2027')); if (process.env.SHOT) await w.screenshot({ path: process.env.SHOT + dag + '.png' }); await w.context().close(); }
   const m = await open({ viewport: { width: 360, height: 740 }, isMobile: true, hasTouch: true }); check('gsm: geen horizontale schuif', await m.evaluate(() => document.documentElement.scrollWidth <= 360)); await m.locator('[data-info]').tap(); check('gsm: info bereikbaar', await m.isVisible('#info')); check('gsm: geen fouten', !m.fouten.length);
 } finally { await browser.close(); server.close(); }
 console.log(fout ? `${fout} fout(en)` : 'Alles in orde'); process.exit(fout ? 1 : 0);

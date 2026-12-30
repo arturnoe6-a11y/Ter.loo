@@ -5,6 +5,9 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};
 const norm = s => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 const abc = (a, b) => a.naam.localeCompare(b.naam, 'nl');
 const nl = n => n.toLocaleString('nl-BE');
+// Goedgekeurde naamswijziging: vanaf de ingangsdatum (lokale dag) geldt de nieuwe naam
+const vandaag = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
+const datum = d => new Date(d + 'T12:00').toLocaleDateString('nl-BE', { day: 'numeric', month: 'long', year: 'numeric' });
 const JAREN = [1961, 1965, 1971, 1972, 1977, 1983, 2019, 2025];
 const GOLVEN = JAREN.slice(1);
 const UITLEG = {
@@ -19,6 +22,7 @@ const UITLEG = {
 };
 const plek = new Map();              // id -> {id, naam, gemeente, stappen: [{jaar, kern, naam}]}
 const stand = new Map();             // jaar -> {eenheden: Map(kern -> eenheid), van: Map(plek-id -> eenheid), mesh, oud}
+const nieuw = new Map();              // slug -> {oud, naam, vanaf, al}: naamswijziging na de laatste fusie
 const S = { jaar: 1977, alle: false, plek: null };
 const doek = $('doek'), ctx = doek.getContext('2d');
 let geo, tekenaar, omtrek, brussel, T = d3.zoomIdentity, W = 0, H = 0, basis = 1, gepland = 0, timer = 0, hover = null, telling = {}, index = [];
@@ -114,13 +118,13 @@ const infoKnop = '<button type="button" class="info-mobiel" data-info>Over deze 
 function paneel() {
   const st = nu(), j = S.jaar, el = $('inhoud');
   if (S.plek) {
-    const p = plek.get(S.plek), stap = [];
+    const p = plek.get(S.plek), stap = [], nw = nieuw.get(p.slug);
     for (const jr of JAREN) { const e = bouw(jr).van.get(p.id); if (jr === 1961 || e.delen.length > 1 || e.naam !== stap.at(-1).e.naam) stap.push({ jr, e }); }
     const actief = stap.findLast(s => s.jr <= j);
     el.innerHTML = `<button type="button" class="terug" data-terug>Terug naar ${S.alle ? 'alle jaren' : j}</button><h2 style="font-size:30px">${esc(p.naam)}</h2>
-      <p class="som">${stap.length === 1 ? 'Sinds 1961 nooit gefuseerd.' : `Hoort vandaag bij ${esc(stap.at(-1).e.naam)}.`}</p>
+      <p class="som">${stap.length === 1 ? 'Sinds 1961 nooit gefuseerd.' : `Hoort vandaag bij ${esc(p.gemeente)}.`}</p>
       <ol class="weg">${stap.map(s => `<li class="${s === actief ? 'nu' : ''}" style="--k:var(--${s.jr === 1961 ? 'land' : 'j' + s.jr})"><button type="button" data-jaar="${s.jr}">${s.jr}</button><p><b>${esc(s.e.naam)}</b></p><small>${
-        s.jr === 1961 ? (s.e.kern === p.id || p.los ? 'Zelfstandige gemeente' : `Al deel van ${esc(s.e.naam)}`) : s.e.delen.length > 1 ? `Fusie van ${esc(delen(s.e))}` : 'Overgang naar deze gemeente'}</small></li>`).join('')}</ol>${infoKnop}`;
+        s.jr === 1961 ? (s.e.kern === p.id || p.los ? 'Zelfstandige gemeente' : `Al deel van ${esc(s.e.naam)}`) : s.e.delen.length > 1 ? `Fusie van ${esc(delen(s.e))}` : 'Overgang naar deze gemeente'}</small></li>`).join('')}${nw ? `<li style="--k:var(--j2025)"><p><b>${datum(nw.vanaf)}</b></p><p><b>${esc(nw.naam)}</b></p><small>Nieuwe naam van ${esc(nw.oud)}</small></li>` : ''}</ol>${infoKnop}`;
   } else if (S.alle) {
     const tel = d3.rollup(st.eenheden.values(), v => v.length, e => e.laatste);
     el.innerHTML = `<h2>1961-2025</h2><p class="som">Van ${nl(telling[1961])} naar ${nl(telling[2025])} gemeenten.</p><p class="uitleg">De kleur toont wanneer elke gemeente van vandaag voor het laatst fuseerde. Kies een jaar om de fusies van toen te zien.</p>
@@ -161,6 +165,7 @@ const lees = async n => { const r = await fetch(`data/${n}.json`); if (!r.ok) th
 async function start() {
   let F; [geo, F] = await Promise.all([lees('geo'), lees('fusies')]); telling = F.telling;
   const gem = new Map(geo.objects.gemeenten.geometries.map(g => [g.id, g]));
+  for (const g of gem.values()) { const e = g.properties; if (e.nieuweNaam) nieuw.set(g.id, { oud: e.naam, naam: e.nieuweNaam, vanaf: e.nieuweNaamVanaf, al: vandaag() >= e.nieuweNaamVanaf }); }
   // Gemeenten zonder deelgemeenten als één deel toevoegen, zodat één laag volstaat
   const met = new Set(geo.objects.deelgemeenten.geometries.map(g => g.properties.gemeente));
   for (const g of gem.values()) if (!met.has(g.id)) geo.objects.deelgemeenten.geometries.push({ ...g, properties: { naam: g.properties.naam, gemeente: g.id, los: true } });
@@ -168,11 +173,12 @@ async function start() {
   tekenaar = d3.geoPath(d3.geoMercator().fitSize([1000, 460], geoAlles)); omtrek = new Path2D(tekenaar(geoAlles)); brussel = new Path2D(tekenaar(topojson.feature(geo, geo.objects.brussel)));
   for (const g of geo.objects.deelgemeenten.geometries) {
     const { naam, gemeente, los } = g.properties, s = F.stappen[g.id] || [[1961, g.id, naam]];
-    plek.set(g.id, { id: g.id, naam, los, gemeente: gem.get(gemeente).properties.naam, vormen: [g], stappen: s.map(([jaar, kern, n]) => ({ jaar, kern, naam: n })) });
+    plek.set(g.id, { id: g.id, naam, los, slug: gemeente, gemeente: nieuw.get(gemeente)?.al ? nieuw.get(gemeente).naam : gem.get(gemeente).properties.naam, vormen: [g], stappen: s.map(([jaar, kern, n]) => ({ jaar, kern, naam: n })) });
   }
   for (const p of plek.values()) index.push({ naam: p.naam, n: norm(p.naam), plek: p.id, uitleg: p.gemeente === p.naam ? 'Gemeente' : `Nu in ${p.gemeente}` });
   const bekend = new Set(index.map(x => x.n)); // verdwenen fusienamen zoals Honsem of Spouwen
   for (const p of plek.values()) p.stappen.forEach((s, i) => { const n = norm(s.naam); if (bekend.has(n)) return; bekend.add(n); const eind = p.stappen[i + 1]?.jaar; index.push({ naam: s.naam, n, plek: p.id, jaar: s.jaar, uitleg: eind ? `Gemeente van ${s.jaar} tot ${eind}` : `Gemeente sinds ${s.jaar}` }); });
+  for (const [slug, w] of nieuw) index.push({ naam: w.naam, n: norm(w.naam), plek: [...plek.values()].find(p => p.slug === slug && p.stappen.at(-1).kern === p.id).id, jaar: 2025, uitleg: `Nieuwe naam van ${w.oud} vanaf ${datum(w.vanaf)}` });
   leesKleuren(); tijdlijn();
   d3.select(doek).call(zoom).on('dblclick.zoom', null); new ResizeObserver(maat).observe(doek); maat();
   const uitHash = () => { const h = location.hash.slice(1); if (h === 'alle' || JAREN.includes(+h)) { S.alle = h === 'alle'; S.jaar = S.alle ? 2025 : +h; } };

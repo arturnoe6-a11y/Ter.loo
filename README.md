@@ -37,6 +37,8 @@ Intercommunales en zones pas je rechtstreeks aan in `data/`.
 Op 1 januari 2027 fuseren de politiezones RIHO en MIDOW tot PZ Mandel; dat moet dan in `data/zones.json`.
 Fusies pas je aan in `scripts/fusies/fusies.txt`; daarna `python3 scripts/fusies/maak.py`. De grenzen per jaar zijn samengesteld uit de
 deelgemeenten van vandaag, dus kleine grenscorrecties en gesplitste dorpen ontbreken. Twijfelgevallen staan bovenaan in dat bestand.
+Naamswijzigingen (Beveren-Kruibeke-Zwijndrecht heet vanaf 15 april 2027 Terwaas, [decreet van 17 december 2026](https://www.vrt.be/vrtnws/nl/2026/12/17/groen-licht-terwaas/))
+staan in `NIEUWE_NAMEN` in `scripts/geo/build.py`; de kaarten schakelen op de ingangsdatum vanzelf over.
 Grenzen: zie `scripts/geo/`. De opbouw van alle bestanden staat in `docs/datacontract.md`.
 
 ## Controleren
