@@ -18,7 +18,7 @@ Er is geen buildstap; elke statische hosting volstaat.
 |---|---|
 | Grenzen | © OpenStreetMap-bijdragers, via Overture Maps (ODbL) |
 | Inwoners | nl.wikipedia, toestand 1 januari 2026 |
-| Burgemeester, schepenen, raadsleden | Mandatendatabank van de Vlaamse overheid, peildatum 30 december 2026 |
+| Burgemeester, schepenen, raadsleden | Mandatendatabank van de Vlaamse overheid, aangevuld met aangekondigde wissels uit het nieuws; peildatum onder "Over" op de kaart |
 | Coalitie en partij per lijst | nl.wikipedia en nieuwsberichten (via zoekresultaten), getoetst aan de fracties van de schepenen |
 | Intercommunales | statuten, jaarverslagen en eigen websites; zie `bronnen` per item. Onvolledige lijsten staan zo gemarkeerd |
 | Zones | nl.wikipedia, Wikidata en officiële overzichten (via zoekresultaten); zie `bronnen` per zone en `bijgewerkt` per soort |
@@ -32,7 +32,9 @@ Wat niet in een bron staat, toont de kaart als "niet bekend". De partijtinten zi
     python3 scripts/politiek/samenvoegen.py mandaten.json
 
 Nieuwe lijstnamen of een coalitiewissel pas je aan in `scripts/politiek/koppeling/<provincie>.json`.
-Zet dan ook `PEIL` in `samenvoegen.py` op de nieuwe datum.
+Wissels die de mandatendatabank nog niet kent (ze loopt soms achter), staan met bron en ingangsdatum in `scripts/politiek/wijzigingen.json`:
+eerst als aankondiging bij de gemeente, vanaf de ingangsdatum toegepast. `samenvoegen.py` meldt wanneer een regel weg mag of nagekeken moet worden.
+`python3 scripts/politiek/verschil.py` toont welke mandaten er tegenover de laatste commit veranderd zijn.
 Intercommunales en zones pas je rechtstreeks aan in `data/`.
 Op 1 januari 2027 fuseren de politiezones RIHO en MIDOW tot PZ Mandel; dat moet dan in `data/zones.json`.
 Mogelijke fusies (stap "2031?") staan met bron en datum in `data/fusieplannen.json`.
