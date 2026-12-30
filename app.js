@@ -804,7 +804,7 @@ function laadZones(d) {
 }
 async function start() {
   $('modi').insertAdjacentHTML('beforeend', '<div class="modi-rij">' + MODI.map(([k, n, kort]) => `<label${k === 'zones' ? ' hidden' : ''}><input type="radio" name="modus" value="${k}"><span class="lang">${n}</span><span class="kort">${kort}</span></label>`).join('') + '</div>');
-  const [g, pa, po, ic, zo, fu] = await Promise.allSettled(['geo', 'partijen', 'politiek', 'intercommunales', 'zones', 'fusies'].map(haal));
+  const [g, pa, po, ic, zo, fu, fp] = await Promise.allSettled(['geo', 'partijen', 'politiek', 'intercommunales', 'zones', 'fusies', 'fusieplannen'].map(haal));
   if (g.status === 'rejected' || pa.status === 'rejected') {
     $('melding').textContent = location.protocol === 'file:' ? 'De kaart kan geen gegevens lezen als je het bestand rechtstreeks opent. Start een lokale webserver in deze map.' : 'De kaartgegevens konden niet geladen worden. Vernieuw de pagina om opnieuw te proberen.';
     $('melding').classList.add('fout'); return;
@@ -819,7 +819,7 @@ async function start() {
   }
   if (zo.status === 'fulfilled') laadZones(zo.value);
   if (zTypes.length) document.querySelector('#modi input[value=zones]').parentElement.hidden = false; else MODI.splice(MODI.findIndex(m => m[0] === 'zones'), 1);
-  if (fu.status === 'fulfilled' && fu.value?.stappen && window.Fusies) try { window.Fusies.init(g.value, fu.value, toonBesturen); fusies = true; } catch (e) { console.error(e); }
+  if (fu.status === 'fulfilled' && fu.value?.stappen && window.Fusies) try { window.Fusies.init(g.value, fu.value, toonBesturen, fp.status === 'fulfilled' ? fp.value : null); fusies = true; } catch (e) { console.error(e); }
   document.querySelector('.kop .weergave').hidden = !fusies;
   try { await document.fonts.load('600 12px Overpass'); } catch { /* systeemletter */ }
   themaKlaar(); meet(); koppel(); bouwIndex(); heel(0); leesHash(true);

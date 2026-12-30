@@ -58,3 +58,7 @@ Gemaakt door `scripts/fusies/maak.py`, gebruikt door `fusies.js` (weergave Fusie
 ```
 De eerste stap is altijd 1961; een stap geldt tot de volgende. Deelgemeenten met dezelfde kern-id vormen in die periode één gemeente.
 Gemeenten zonder deelgemeenten staan er niet in: die zijn sinds 1961 nooit gefuseerd.
+
+## data/fusieplannen.json (optioneel, met de hand bijgehouden)
+`{ "bijgewerkt", "plannen": [{ "id", "naam", "stand" (van wanneer), "gemeenten": { "<slug>": "vraagt|open|genoemd|nee" }, "tekst", "bronnen": [url] }] }`
+Mogelijke fusies waarover nog niets beslist is. Een gemeente staat in hoogstens één plan. Een besliste fusie hoort in `scripts/fusies/fusies.txt`.
