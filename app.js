@@ -14,22 +14,24 @@ const rustig = matchMedia('(prefers-reduced-motion: reduce)');
 const smal = matchMedia('(max-width: 760px)');
 const NB = '<span class="nb">niet bekend</span>';
 
-const MODI = [
-  ['burgemeester', 'Partij van de burgemeester'],
-  ['coalitie', 'Coalitie'],
-  ['grootste', 'Grootste partij in de raad'],
-  ['provincie', 'Provincie'],
-  ['intercommunale', 'Intercommunale'],
+const MODI = [ // sleutel, naam, korte naam voor kleine schermen
+  ['burgemeester', 'Partij van de burgemeester', 'Burgemeester'],
+  ['coalitie', 'Coalitie', 'Coalitie'],
+  ['grootste', 'Grootste partij in de raad', 'Grootste partij'],
+  ['provincie', 'Provincie', 'Provincie'],
+  ['intercommunale', 'Intercommunale', 'Intercommunale'],
+  ['zones', 'Zones', 'Zones'],
 ];
 const CATS = { afval: 'Afval', energie: 'Energie', water: 'Water', streekontwikkeling: 'Streekontwikkeling', zorg: 'Zorg', crematoria: 'Crematoria', andere: 'Andere' };
 const AANTAL_KLEUREN = 8;
 const DEEL_VANAF = 3.1; // zoomfactor waarbij deelgemeenten vanzelf verschijnen
 
 let partijen = {}, politiek = {}, meta = {}, ics = [], icOk = false, polOk = false;
-const icById = new Map();
+let zTypes = [], zones = [];
+const icById = new Map(), zoneById = new Map(), zonesVan = new Map(); // zonesVan: type -> slug -> [zone-id]
 const gem = new Map();   // slug -> {slug, naam, provincie, arrondissement, inwoners, deel: [], ...}
 const deel = new Map();  // id -> {id, naam, gemeente, ...}
-const S = { modus: 'burgemeester', filter: new Set(), gemeente: null, deel: null, ic: new Map(), deelAltijd: false };
+const S = { modus: 'burgemeester', filter: new Set(), gemeente: null, deel: null, ic: new Map(), zType: null, zone: null, deelAltijd: false };
 
 /* ---------- Partijen en afgeleide gegevens ---------- */
 const partij = c => partijen[c] || partijen.onbekend;
@@ -53,6 +55,7 @@ function sleutels(slug, modus = S.modus) {
     case 'coalitie': { const c = uniek(lijst(p?.coalitie).flatMap(x => lijst(x.partners).length ? x.partners.map(code) : [code(x.partij)])); return c.length ? c : ['onbekend']; }
     case 'grootste': { const g = uniek(grootste(slug).map(x => code(x.partij))); return g.length ? g : ['onbekend']; }
     case 'provincie': return [gem.get(slug).provincie || 'onbekend'];
+    case 'zones': return zonesVan.get(S.zType).get(slug) || ['onbekend'];
     case 'intercommunale': return [...S.ic.keys()].filter(id => icById.get(id).ledenSet.has(slug));
   }
 }
@@ -60,9 +63,10 @@ const provNamen = () => uniek([...gem.values()].map(g => g.provincie).filter(Boo
 function kleur(sleutel) {
   if (S.modus === 'provincie') { const i = provNamen().indexOf(sleutel); return i < 0 ? 'var(--onbekend)' : `var(--p${i % 5 + 1})`; }
   if (S.modus === 'intercommunale') return `var(--c${S.ic.get(sleutel) + 1})`;
+  if (S.modus === 'zones') return sleutel === 'onbekend' ? 'var(--onbekend)' : `var(--z${zoneLaag(S.zType).kleuren.get(sleutel) + 1})`;
   return sleutel === 'onbekend' ? 'var(--onbekend)' : partij(sleutel).kleur;
 }
-const naamVan = s => S.modus === 'provincie' ? (s === 'onbekend' ? 'Niet bekend' : s) : S.modus === 'intercommunale' ? icById.get(s).naam : partij(s).naam;
+const naamVan = s => S.modus === 'provincie' ? (s === 'onbekend' ? 'Niet bekend' : s) : S.modus === 'intercommunale' ? icById.get(s).naam : S.modus === 'zones' ? (s === 'onbekend' ? 'Niet bekend' : zoneById.get(s).naam) : partij(s).naam;
 
 /* ---------- Kaart: geometrie ---------- */
 // lagen: #svg (vlakken) < #lijnen (canvas, grenzen) < #mark (svg, keuze en hover) < #labels (canvas)
@@ -138,7 +142,9 @@ function tekenGrenzen() {
   if (dz) teken(grenzen.deel, css.deelgrens, .8);
   const dun = Math.min(1, .45 + k * .5); // op een klein scherm zouden de lijnen anders de vlakken opeten
   teken(grenzen.gem, S.modus === 'intercommunale' ? css.deelgrens : css.grens, dz ? 2.2 : 1.1 * dun);
-  teken(grenzen.prov, css.provgrens, 2 * dun, true);
+  const zl = S.modus === 'zones' ? zoneLaag(S.zType) : null; // hier vormen de zones de dikke grenzen, niet de provincies
+  teken(zl ? zl.grens : grenzen.prov, css.provgrens, (zl ? 2.6 : 2) * dun, true);
+  if (zl && S.zone) teken(zoneRand(S.zone), css.provgrens, 4.5 * dun, true);
   lijnCanvas.dataset.deel = dz && grenzen.deel?.length ? '1' : '0';
 }
 
@@ -181,6 +187,62 @@ function bouwKaart(geo) {
   ids.forEach((id, i) => { const g = gem.get(id); if (g) g.buren = nb[i].map(j => ids[j]); });
 }
 
+/* ---------- Zones ---------- */
+const randen = new Map();
+const zoneSleutel = (type, slug) => (zonesVan.get(type).get(slug) || []).join('|');
+const zoneRand = id => { // omtrek van één zone
+  if (!randen.has(id)) { const l = zoneById.get(id).ledenSet; randen.set(id, lijnstukken(topojson.mesh(topo, topo.objects.gemeenten, (a, b) => a === b ? l.has(a.id) : l.has(a.id) !== l.has(b.id)))); }
+  return randen.get(id);
+};
+/** Kleuren, grenzen en labels van een type; pas berekend bij het eerste gebruik. */
+const zoneLagen = new Map();
+function zoneLaag(type) {
+  if (zoneLagen.has(type)) return zoneLagen.get(type);
+  const van = zonesVan.get(type), lijstZ = zones.filter(z => z.type === type), buur = new Map(lijstZ.map(z => [z.id, new Set()]));
+  const koppelZ = (a, b) => { if (a !== b) { buur.get(a).add(b); buur.get(b).add(a); } };
+  for (const g of gem.values()) for (const a of van.get(g.slug) || []) {
+    van.get(g.slug).forEach(b => koppelZ(a, b));
+    for (const n of lijst(g.buren)) (van.get(n) || []).forEach(b => koppelZ(a, b));
+  }
+  const laag = { kleuren: kleurGraaf(buur), grens: lijnstukken(topojson.mesh(topo, topo.objects.gemeenten, (a, b) => a === b || zoneSleutel(type, a.id) !== zoneSleutel(type, b.id))) };
+  const woord = norm(zTypes.find(t => t.id === type).enkelvoud);
+  laag.labels = lijstZ.map(z => {
+    const m = topojson.merge(topo, topo.objects.gemeenten.geometries.filter(g => z.ledenSet.has(g.id)));
+    z.bb = pad.bounds(m);
+    const kort = woord && norm(z.naam).startsWith(woord + ' ') ? z.naam.slice(z.enkelvoudLengte).replace(/^[\s:,-]+/, '') || z.naam : z.naam;
+    return { id: z.id, boven: z.bb[0][1], tekst: kort, lp: labelPunt(ringen(m)) };
+  }).filter(l => l.lp).sort((a, b) => b.lp.b * b.lp.h - a.lp.b * a.lp.h);
+  zoneLagen.set(type, laag); return laag;
+}
+/** DSATUR: buren krijgen nooit dezelfde kleur; eerst gespreid over 6 kleuren, met twee in reserve. */
+function kleurGraaf(buur) {
+  let uit;
+  for (const [n, spreid] of [[6, true], [6, false], [8, false]]) {
+    uit = new Map(); const tel = Array(n).fill(0), open = new Set(buur.keys()); let goed = true;
+    while (open.size) {
+      let v, bs = -1, bg = -1;
+      for (const x of open) { const st = new Set([...buur.get(x)].map(b => uit.get(b)).filter(c => c !== undefined)).size, gr = buur.get(x).size; if (st > bs || (st === bs && gr > bg)) { v = x; bs = st; bg = gr; } }
+      open.delete(v);
+      const vrij = d3.range(n).filter(c => ![...buur.get(v)].some(b => uit.get(b) === c)); if (!vrij.length) goed = false;
+      const c = !vrij.length ? 0 : spreid ? vrij.reduce((a, b) => tel[b] < tel[a] ? b : a) : vrij[0];
+      uit.set(v, c); tel[c]++;
+    }
+    if (goed) break;
+  }
+  return uit;
+}
+/** Breek een zonenaam in twee ongeveer even lange regels. */
+function tweeRegels(t) {
+  const d = t.split(/(?<=[\s/-])/); let best = null, bm = Infinity;
+  for (let i = 1; i < d.length; i++) { const a = d.slice(0, i).join('').trim(), b = d.slice(i).join('').trim(), m = Math.max(a.length, b.length); if (m < bm && b.length > 1 && !b.startsWith('-')) { bm = m; best = [a, b]; } }
+  return best;
+}
+function toonZone(id, { vlieg = false } = {}) {
+  const z = zoneById.get(id); if (!z) return;
+  zetModus('zones'); S.zType = z.type; S.zone = id; zQuery = ''; ververs();
+  if (vlieg && z.bb) { const [[a, b], [c, d]] = z.bb, m = Math.max(c - a, d - b) * .35; naarVlak([[a - m, b - m], [c + m, d + m]]); }
+}
+
 function deelLaag() { // pas opbouwen wanneer nodig
   if (deelKlaar) return; deelKlaar = true;
   grenzen.deel = bron.D.length ? lijnstukken(topojson.mesh(topo, topo.objects.deelgemeenten, (a, b) => a !== b)) : [];
@@ -218,7 +280,7 @@ function kleurKaart() {
   fills.each(function (g) {
     const ks = sleutels(g.slug);
     this.style.fill = vulling(ks);
-    this.classList.toggle('dof', S.filter.size > 0 && !ks.some(k => S.filter.has(k)));
+    this.classList.toggle('dof', S.modus === 'zones' ? S.zone !== null && !ks.includes(S.zone) : S.filter.size > 0 && !ks.some(k => S.filter.has(k)));
   });
   tekenLabels();
 }
@@ -247,11 +309,32 @@ function labels() {
   };
   const SUB = `500 10.5px ${fam}`;
   if (brusselPunt && k > .5) { const f = `500 12px ${fam}`; schrijf('Brussel', brusselPunt.x * k + tx, brusselPunt.y * k + ty, f, breedte('Brussel', f), 12, css.zacht); }
+  const zl = S.modus === 'zones' ? zoneLaag(S.zType) : null, zoneNamen = zl && k < 2.4; let nz = 0;
+  if (zoneNamen) {
+    const maat = Math.min(16, 11.5 + Math.max(0, Math.log2(Math.max(k, .5)) + 1) * 1.6), f = `700 ${maat.toFixed(1)}px ${fam}`, rh = maat * 1.08;
+    const zl1 = S.zone ? [...zl.labels].sort((a, b) => (b.id === S.zone) - (a.id === S.zone)) : zl.labels;
+    for (const l of zl1) {
+      const x = l.lp.x * k + tx, ruim = l.lp.b * k * 1.05, eigen = l.id === S.zone; let y = l.lp.y * k + ty;
+      if (x < 0 || x > W || y < 0 || y > H) continue;
+      const twee = tweeRegels(l.tekst);
+      for (const [regels, erboven] of [[[l.tekst]], [twee], [eigen && (twee || [l.tekst]), true]]) { // gekozen zone te klein: naam erboven
+        if (!regels) continue;
+        const w = Math.max(...regels.map(t => breedte(t, f))), h = regels.length * rh;
+        if (erboven) y = l.boven * k + ty - h / 2 - 4; else if (w > ruim || h > l.lp.h * k * 1.1) continue;
+        if (!vrij([x - w / 2 - 4, y - h / 2 - 2, x + w / 2 + 4, y + h / 2 + 2])) continue;
+        ctx.font = f; ctx.strokeStyle = css.halo; ctx.lineWidth = 4; ctx.fillStyle = css.inkt;
+        regels.forEach((t, i) => { const ry = y + (i - (regels.length - 1) / 2) * rh; ctx.strokeText(t, x, ry); ctx.fillText(t, x, ry); });
+        nz++; break;
+      }
+    }
+  }
+  canvas.dataset.zones = nz;
   volgorde ||= [...gem.values()].filter(g => g.lp).sort((a, b) => (b.inwoners || 0) - (a.inwoners || 0) || b.lp.b - a.lp.b);
   const partijModus = ['burgemeester', 'coalitie', 'grootste'].includes(S.modus), dz = deelZichtbaar();
   const gekozen = gem.get(S.gemeente);
   for (const g of gekozen?.lp ? [gekozen, ...volgorde] : volgorde) {
     if (g === gekozen && n > 0) continue;
+    if (zoneNamen && g !== gekozen) break; // van ver tonen we enkel zonenamen
     const inw = g.inwoners || 0, groot = inw > 70000, maat = Math.min(17, (groot ? 13 : 11) + Math.max(0, Math.log2(Math.max(k, .4))) * 1.1);
     const font = `${groot || g === gekozen || dz ? 700 : 600} ${maat.toFixed(1)}px ${fam}`, w = breedte(g.naam, font);
     if (g !== gekozen && w > g.lp.b * k * (groot ? 3 : 1.25)) continue;
@@ -278,7 +361,7 @@ const zoom = d3.zoom().scaleExtent([.2, 60]).on('zoom', ev => {
 const duur = ms => rustig.matches ? 0 : ms;
 function vrijeRuimte(metDetail = S.gemeente !== null) {
   const m = smal.matches ? 14 : 28, r = { l: m, r: m, t: m, b: m + 12 };
-  if (smal.matches) { r.t = 122; r.b = metDetail ? H * .5 + 12 : document.body.classList.contains('legende-open') ? $('legende').offsetHeight + 12 : 76; } else if (metDetail) r.r = $('detail').offsetWidth + 24;
+  if (smal.matches) { r.t = 156; r.b = metDetail ? H * .5 + 12 : document.body.classList.contains('legende-open') ? $('legende').offsetHeight + 12 : 76; } else if (metDetail) r.r = $('detail').offsetWidth + 24;
   return r;
 }
 function naarVlak([[x0, y0], [x1, y1]], ms = 650, kMax = 14, ruim = vrijeRuimte()) {
@@ -344,8 +427,9 @@ const LEG_UITLEG = {
 };
 function legende() {
   const doel = $('legende-inhoud');
-  $('legende-greep-tekst').textContent = S.modus === 'intercommunale' ? (S.ic.size ? `Intercommunales (${S.ic.size} gekozen)` : 'Kies een intercommunale') : S.filter.size ? `Legende (${S.filter.size} gefilterd)` : 'Legende';
+  $('legende-greep-tekst').textContent = S.modus === 'intercommunale' ? (S.ic.size ? `Intercommunales (${S.ic.size} gekozen)` : 'Kies een intercommunale') : S.modus === 'zones' ? (S.zone ? zoneById.get(S.zone).naam : zTypes.find(t => t.id === S.zType).naam) : S.filter.size ? `Legende (${S.filter.size} gefilterd)` : 'Legende';
   if (S.modus === 'intercommunale') return icLijst(doel);
+  if (S.modus === 'zones') return zoneLijst(doel);
   const t = telling();
   const ks = [...t.keys()].sort((a, b) => (a === 'onbekend') - (b === 'onbekend') || (S.modus === 'provincie' ? a.localeCompare(b, 'nl') : t.get(b) - t.get(a)));
   const max = Math.max(...t.values());
@@ -359,10 +443,15 @@ function legKlik(e) {
   else if (b.dataset.k) S.filter.has(b.dataset.k) ? S.filter.delete(b.dataset.k) : S.filter.add(b.dataset.k);
   else if (b.dataset.alles) { const c = ics.filter(i => i.categorie === b.dataset.alles), aan = c.every(i => S.ic.has(i.id)); S.ic.clear(); if (!aan) c.forEach(i => kiesIc(i.id)); }
   else if (b.id === 'ic-wis') S.ic.clear();
+  else if (b.id === 'zone-wis') S.zone = null;
+  else if (b.dataset.zone) S.zone = S.zone === b.dataset.zone ? null : b.dataset.zone;
+  else if (b.dataset.lid) return selecteer(b.dataset.lid, { focus: true });
   else return;
-  const k = b.dataset.k, a = b.dataset.alles;
+  const k = b.dataset.k, a = b.dataset.alles, z = b.dataset.zone;
   ververs();
-  (k ? doelKnop('k', k) : a ? doelKnop('alles', a) : null)?.focus({ preventScroll: true });
+  if (z && S.zone && (smal.matches || T.k > K0 * 1.8)) toonZone(z, { vlieg: true }); // op gsm of ingezoomd kan de zone anders te klein of buiten beeld zijn
+  else if (b.id === 'zone-wis' && smal.matches) heel(400);
+  (z ? doelKnop('zone', z) : b.id === 'zone-wis' ? $('zone-type') : k ? doelKnop('k', k) : a ? doelKnop('alles', a) : null)?.focus({ preventScroll: true });
 }
 const doelKnop = (attr, v) => [...$('legende-inhoud').querySelectorAll(`[data-${attr}]`)].find(b => b.dataset[attr] === v);
 
@@ -396,6 +485,28 @@ function icLijst(doel) {
         aan ? `<div class="ic-uitleg">${i.omschrijving && S.ic.size <= 3 ? `<p>${esc(i.omschrijving)}</p>` : ''}<p>${mv(i.ledenSet.size, 'lidgemeente', 'lidgemeenten')} op de kaart${i.buiten ? `, ${i.buiten} daarbuiten` : ''}</p>${i.volledig === false ? '<p class="let-op">Ledenlijst mogelijk onvolledig</p>' : ''}<p>${web ? `<a href="${esc(web)}" target="_blank" rel="noopener noreferrer">Website</a>` : ''} ${bronnen(i.bronnen)}</p></div>` : i.volledig === false ? '<div class="ic-uitleg"><p class="let-op">Ledenlijst mogelijk onvolledig</p></div>' : ''}</li>`; }).join('')}</ul></details>`;
     }).join('');
   doel.closest('.legende').scrollTop = rol;
+}
+const datum = d => /^\d{4}-\d{2}-\d{2}$/.test(d || '') ? new Date(d + 'T12:00').toLocaleDateString('nl-BE', { dateStyle: 'long' }) : d || '';
+let zQuery = '';
+function zoneLijst(doel) {
+  const t = zTypes.find(x => x.id === S.zType), l = zones.filter(z => z.type === t.id), van = zonesVan.get(t.id);
+  const dubbel = [...van.values()].filter(x => x.length > 1).length, zonder = gem.size - van.size, rol = doel.closest('.legende').scrollTop;
+  doel.innerHTML = `<label class="zone-kies"><span>Soort zone</span><select id="zone-type">${zTypes.map(x => `<option value="${esc(x.id)}" ${x === t ? 'selected' : ''}>${esc(x.naam)}</option>`).join('')}</select></label>
+    ${t.omschrijving ? `<p class="uitleg">${esc(t.omschrijving)}</p>` : ''}
+    ${l.length > 12 ? `<input id="zone-zoek" class="zone-zoek" type="search" value="${esc(zQuery)}" placeholder="Filter op naam, code of gemeente" aria-label="Filter de lijst op naam, code of gemeente" autocomplete="off">` : ''}
+    ${S.zone ? '<button type="button" class="tekstknop" id="zone-wis">Alle zones tonen</button>' : ''}
+    <ul class="leg zone-leg">${l.map(z => { const aan = S.zone === z.id, web = veiligeUrl(z.website); return `<li data-rij="${esc(z.id)}"><button type="button" data-zone="${esc(z.id)}" aria-pressed="${aan}">${vlak(z.id)}<span class="leg-n">${esc(z.naam)}${z.code && !norm(z.naam).includes(norm(z.code)) ? ` <small>${esc(z.code)}</small>` : ''}</span><span class="leg-t">${z.ledenSet.size}</span></button>${
+      aan ? `<div class="ic-uitleg">${z.omschrijving ? `<p>${esc(z.omschrijving)}</p>` : ''}<p>${mv(z.ledenSet.size, 'gemeente', 'gemeenten')} op de kaart${z.buiten ? `, ${z.buiten} daarbuiten` : ''}</p>${z.volledig === false ? '<p class="let-op">Ledenlijst mogelijk onvolledig</p>' : ''}
+        <ul class="knoplijst">${[...z.ledenSet].map(s => gem.get(s)).sort((a, b) => a.naam.localeCompare(b.naam, 'nl')).map(g => `<li><button type="button" data-lid="${esc(g.slug)}">${esc(g.naam)}</button></li>`).join('')}</ul>
+        ${web ? `<p><a href="${esc(web)}" target="_blank" rel="noopener noreferrer">Website</a></p>` : ''}${bronnen(z.bronnen) ? `<p>Bronnen: ${bronnen(z.bronnen)}</p>` : ''}</div>` : z.volledig === false ? '<div class="ic-uitleg"><p class="let-op">Ledenlijst mogelijk onvolledig</p></div>' : ''}</li>`; }).join('')}</ul>
+    <p class="uitleg" id="zone-leeg" hidden>Geen zone gevonden met die naam, code of gemeente.</p>
+    ${zonder ? `<p class="zone-zonder">${vlak('onbekend')}<span>${mv(zonder, 'gemeente', 'gemeenten')} zonder bekende zone</span></p>` : ''}${dubbel ? `<p class="uitleg">${mv(dubbel, 'gemeente ligt', 'gemeenten liggen')} in meer dan één zone (gestreept).</p>` : ''}`;
+  filterZones(); doel.closest('.legende').scrollTop = rol;
+}
+function filterZones() {
+  const q = norm(zQuery); let n = 0;
+  $('legende-inhoud').querySelectorAll('[data-rij]').forEach(li => { const z = zoneById.get(li.dataset.rij), toon = !q || z.zoekTekst.includes(q) || S.zone === z.id; li.hidden = !toon; if (toon) n++; });
+  $('zone-leeg').hidden = n > 0;
 }
 function bronnen(b) {
   const l = lijst(b).map(veiligeUrl).filter(Boolean); if (!l.length) return '';
@@ -470,6 +581,8 @@ function detail() {
 
   <section><h3>Intercommunales</h3>${!icOk ? `<p>${NB}</p>` : mijnIc.length ? `<ul class="ic-van">${mijnIc.map(i => `<li><button type="button" data-ictoon="${esc(i.id)}"><span>${esc(i.naam)}</span><small>${esc(CATS[i.categorie] || i.categorie)}</small></button></li>`).join('')}</ul>` : '<p class="regel">Geen gevonden in onze lijst.</p>'}</section>
 
+  ${zTypes.length ? `<section><h3>Zones</h3><dl class="zones-van">${zTypes.map(t => { const l = zonesVan.get(t.id).get(g.slug); return `<div><dt>${esc(t.enkelvoud)}</dt><dd>${l ? l.map(id => `<button type="button" class="tekstknop" data-zonetoon="${esc(id)}">${esc(zoneById.get(id).naam)}</button>`).join('') : NB}</dd></div>`; }).join('')}</dl></section>` : ''}
+
   ${p?.opmerking ? `<section><h3>Opmerking</h3><p>${esc(p.opmerking)}</p></section>` : ''}
   <section class="bronnen"><h3>Bronnen</h3><p>${web || NB}</p></section>`;
 }
@@ -491,7 +604,9 @@ function bouwIndex() {
   for (const g of gem.values()) index.push({ t: 0, label: g.naam, sub: 'gemeente', slug: g.slug });
   for (const d of deel.values()) { const g = gem.get(d.gemeente); if (d.naam !== g.naam) index.push({ t: 1, label: d.naam, sub: `deelgemeente van ${g.naam}`, slug: g.slug, deel: d.id }); }
   for (const g of gem.values()) { const b = pol(g.slug)?.burgemeester; if (b?.naam) index.push({ t: 2, label: b.naam, sub: `burgemeester van ${g.naam}`, slug: g.slug }); }
-  index.forEach(i => { i.n = norm(i.label); });
+  for (const i of ics) index.push({ t: 3, label: i.naam, sub: `intercommunale, ${CATS[i.categorie].toLowerCase()}`, ic: i.id });
+  for (const z of zones) index.push({ t: 4, label: z.naam, extra: z.code, sub: `${zTypes.find(t => t.id === z.type).enkelvoud}${z.code ? ', ' + z.code : ''}`, zone: z.id });
+  index.forEach(i => { i.n = norm(i.label + (i.extra ? ' ' + i.extra : '')); });
 }
 function zoek() {
   const inp = $('zoek'), q = norm(inp.value), ul = $('zoek-lijst'); $('zoek-wis').hidden = !inp.value;
@@ -499,7 +614,7 @@ function zoek() {
     .sort((a, b) => a.s - b.s || a.i.label.localeCompare(b.i.label, 'nl')).slice(0, 9).map(x => x.i);
   actief = treffers.length ? 0 : -1;
   ul.hidden = !q; inp.setAttribute('aria-expanded', String(!!q));
-  ul.innerHTML = treffers.length ? treffers.map((t, i) => `<li role="option" id="z${i}" data-i="${i}"><span>${esc(t.label)}</span><small>${esc(t.sub)}</small></li>`).join('') : q ? '<li class="leeg" role="option" aria-disabled="true">Niets gevonden. Controleer de spelling of zoek op de gemeente.</li>' : '';
+  ul.innerHTML = treffers.length ? treffers.map((t, i) => `<li role="option" id="z${i}" data-i="${i}"><span>${esc(t.label)}</span><small>${esc(t.sub)}</small></li>`).join('') : q ? '<li class="leeg" role="option" aria-disabled="true">Niets gevonden. Controleer de spelling of zoek op de naam van een gemeente.</li>' : '';
   markeerTreffer();
 }
 function markeerTreffer() {
@@ -507,7 +622,15 @@ function markeerTreffer() {
   actief >= 0 ? $('zoek').setAttribute('aria-activedescendant', 'z' + actief) : $('zoek').removeAttribute('aria-activedescendant');
 }
 function sluitZoek() { $('zoek-lijst').hidden = true; $('zoek').setAttribute('aria-expanded', 'false'); }
-function kiesTreffer(i) { const t = treffers[i]; if (!t) return; $('zoek').value = t.label; $('zoek-wis').hidden = false; sluitZoek(); selecteer(t.slug, { deelId: t.deel, vlieg: true, focus: true }); }
+function kiesTreffer(i) { const t = treffers[i]; if (!t) return; $('zoek').value = t.label; $('zoek-wis').hidden = false; sluitZoek();
+  if (t.zone || t.ic) {
+    if (S.gemeente) selecteer(null);
+    document.body.classList.contains('legende-open') || legendeOpen(true, false);
+    if (t.zone) toonZone(t.zone, { vlieg: true }); else { zetModus('intercommunale'); S.ic.clear(); kiesIc(t.ic); icOpen.clear(); ververs(); heel(500); }
+    const el = t.zone ? doelKnop('zone', t.zone) : doelKnop('ic', t.ic); el?.focus({ preventScroll: true }); el?.closest('li').scrollIntoView({ block: smal.matches ? 'center' : 'nearest' });
+    return;
+  }
+  selecteer(t.slug, { deelId: t.deel, vlieg: true, focus: true }); }
 
 /* ---------- Tabel en info ---------- */
 let sorteer = { k: 'naam', op: 1 };
@@ -518,10 +641,16 @@ function tabel() {
   const kol = [['naam', 'Gemeente'], ['provincie', 'Provincie'], ['inwoners', 'Inwoners'], ['burgemeester', 'Burgemeester'], ['partij', 'Partij'], ['coalitie', 'Coalitie']];
   $('tabel-rol').innerHTML = `<table><thead><tr>${kol.map(([c, n]) => `<th scope="col" ${c === k ? `aria-sort="${op > 0 ? 'ascending' : 'descending'}"` : ''}><button type="button" data-sort="${c}">${n}</button></th>`).join('')}</tr></thead><tbody>${rij.map(r => `<tr><th scope="row"><button type="button" class="tekstknop" data-ga="${esc(r.g.slug)}">${esc(r.naam)}</button></th>${['provincie', 'inwoners', 'burgemeester', 'partij', 'coalitie'].map(c => `<td${c === 'inwoners' ? ' class="num"' : ''}>${r[c] === '' || r[c] === -1 ? NB : c === 'inwoners' ? nl(r[c]) : esc(r[c])}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
 }
+function infoZone(t) {
+  const l = zones.filter(z => z.type === t.id), onv = l.filter(z => z.volledig === false).length, hosts = new Map();
+  for (const u of l.flatMap(z => lijst(z.bronnen)).map(veiligeUrl).filter(Boolean)) { const h = new URL(u).hostname; if (!hosts.has(h)) hosts.set(h, u); }
+  const top = [...hosts.values()];
+  return `<li>${esc(t.naam)}: ${mv(l.length, 'zone', 'zones')}, ${zonesVan.get(t.id).size} van ${gem.size} gemeenten${onv ? `, ${onv} met een mogelijk onvolledige ledenlijst` : ''}${t.bijgewerkt ? `, bijgewerkt op ${esc(datum(t.bijgewerkt))}` : ''}. Bron: ${top.length ? bronnen(top.slice(0, 4)) + (top.length > 4 ? ' en andere, vermeld bij elke zone' : '') : NB}</li>`;
+}
 function info() {
   const n = [...gem.keys()], heeft = f => n.filter(s => pol(s) && f(pol(s))).length;
   $('info').innerHTML = `<p>De kaart toont ${gem.size} Vlaamse gemeenten en ${nl(deel.size)} deelgemeenten, met hun bestuur in de periode 2025-2030. Brussel staat er enkel als oriëntatie op.</p>
-  <h3>Hoe volledig zijn de gegevens?</h3><ul><li>Burgemeester: ${heeft(p => p.burgemeester)} van ${gem.size} gemeenten</li><li>Coalitie: ${heeft(p => lijst(p.coalitie).length)} van ${gem.size}</li><li>Zetelverdeling: ${heeft(p => lijst(p.raad?.zetels).length)} van ${gem.size}</li><li>Schepenen: ${heeft(p => lijst(p.schepenen).length)} van ${gem.size}</li><li>Intercommunales: ${ics.length}</li></ul>
+  <h3>Hoe volledig zijn de gegevens?</h3><ul><li>Burgemeester: ${heeft(p => p.burgemeester)} van ${gem.size} gemeenten</li><li>Coalitie: ${heeft(p => lijst(p.coalitie).length)} van ${gem.size}</li><li>Zetelverdeling: ${heeft(p => lijst(p.raad?.zetels).length)} van ${gem.size}</li><li>Schepenen: ${heeft(p => lijst(p.schepenen).length)} van ${gem.size}</li><li>Intercommunales: ${ics.length}</li></ul>${zTypes.length ? `<h3>Zones</h3><ul>${zTypes.map(infoZone).join('')}</ul>` : ''}
   <p>Wat we niet in een bron vonden, staat er als "niet bekend". Een ontbrekende intercommunale betekent dus niet dat een gemeente geen lid is. De bronnen staan onderaan bij elke gemeente.${meta.bijgewerkt ? ` Politieke gegevens bijgewerkt op ${esc(new Date(meta.bijgewerkt + 'T12:00').toLocaleDateString('nl-BE', { dateStyle: 'long' }))}.` : ''}</p>
   <h3>Kleuren</h3><p>De kleuren sluiten aan bij de huiskleuren van de partijen. Vlaams Belang en PVDA zijn donkerder gemaakt om ze van N-VA en Vooruit te onderscheiden. Een lokale lijst is grijsblauw, een onbekende partij lichtgrijs met streepjes. Open Vld heet sinds januari 2026 Anders; lokale afdelingen gebruiken soms nog de oude naam.</p>
   <h3>Bronvermelding</h3><p>Grenzen &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap-bijdragers</a>, via <a href="https://overturemaps.org" target="_blank" rel="noopener">Overture Maps</a>, onder de <a href="https://opendatacommons.org/licenses/odbl/" target="_blank" rel="noopener">Open Database License (ODbL)</a>. Vereenvoudigd voor weergave, dus niet bruikbaar voor juridische grensbepaling.</p>
@@ -534,18 +663,23 @@ function ververs() { legende(); kleurKaart(); schrijfHash(); }
 function zetModus(m) {
   if (!MODI.some(x => x[0] === m)) return;
   if (m !== S.modus) S.filter.clear();
-  S.modus = m; const r = document.querySelector(`#modi input[value="${m}"]`); if (r) { r.checked = true; if (smal.matches) r.parentElement.scrollIntoView({ block: 'nearest', inline: 'center' }); }
+  S.modus = m; const r = document.querySelector(`#modi input[value="${m}"]`); if (r) r.checked = true;
   document.body.dataset.modus = m;
+}
+function legendeOpen(o, pas = true) { // op gsm: hou de kaart boven het blad zichtbaar
+  document.body.classList.toggle('legende-open', o); $('legende-greep').setAttribute('aria-expanded', String(o));
+  if (pas && smal.matches && T.k < K0 * 1.3) heel(300);
 }
 let eigenHash = null;
 function schrijfHash() {
-  const q = new URLSearchParams(); if (S.gemeente) q.set('gemeente', S.gemeente); if (S.deel) q.set('deel', S.deel.split('/')[1]); q.set('modus', S.modus); if (S.modus === 'intercommunale' && S.ic.size) q.set('ic', [...S.ic.keys()].join(','));
+  const q = new URLSearchParams(); if (S.gemeente) q.set('gemeente', S.gemeente); if (S.deel) q.set('deel', S.deel.split('/')[1]); q.set('modus', S.modus); if (S.modus === 'intercommunale' && S.ic.size) q.set('ic', [...S.ic.keys()].join(',')); if (S.modus === 'zones') { q.set('type', S.zType); if (S.zone) q.set('zone', S.zone); }
   const h = '#' + q; if (h === eigenHash) return; eigenHash = h; try { history.replaceState(null, '', h); } catch { /* ingebed document */ }
 }
 function leesHash(eerste) {
   if (!eerste && location.hash === eigenHash) return;
   const q = new URLSearchParams(location.hash.slice(1));
   zetModus(q.get('modus') || S.modus); S.ic.clear(); (q.get('ic') || '').split(',').filter(Boolean).forEach(kiesIc);
+  if (zTypes.length) { const z = zoneById.get(q.get('zone')), ty = z ? z.type : q.get('type'); S.zone = z ? z.id : null; if (zTypes.some(t => t.id === ty)) S.zType = ty; }
   legende(); kleurKaart();
   const kaal = decodeURIComponent(location.hash.slice(1)), s = q.get('gemeente') || (gem.has(kaal) ? kaal : null); if (gem.has(s)) selecteer(s, { deelId: `${s}/${q.get('deel')}`, vlieg: true }); else selecteer(null);
 }
@@ -574,11 +708,11 @@ function koppel() {
   });
   $('deel-knop').onclick = e => { S.deelAltijd = !S.deelAltijd; e.currentTarget.setAttribute('aria-pressed', String(S.deelAltijd)); if (deelZichtbaar()) deelLaag(); tekenLabels(); };
 
-  $('modi').addEventListener('change', e => { zetModus(e.target.value); ververs(); if (smal.matches && e.target.value === 'intercommunale') legendeOpen(true); });
+  $('modi').addEventListener('change', e => { zetModus(e.target.value); ververs(); if (smal.matches && ['intercommunale', 'zones'].includes(e.target.value)) legendeOpen(true); });
   const li = $('legende-inhoud'); li.addEventListener('click', legKlik);
-  li.addEventListener('change', e => { const id = e.target.dataset.ic; if (!id) return; e.target.checked ? kiesIc(id) : S.ic.delete(id); icOpen.add(icById.get(id).categorie); ververs(); doelKnop('ic', id)?.focus({ preventScroll: true }); });
+  li.addEventListener('input', e => { if (e.target.id === 'zone-zoek') { zQuery = e.target.value; filterZones(); } });
+  li.addEventListener('change', e => { if (e.target.id === 'zone-type') { S.zType = e.target.value; S.zone = null; zQuery = ''; ververs(); $('zone-type').focus(); return; } const id = e.target.dataset.ic; if (!id) return; e.target.checked ? kiesIc(id) : S.ic.delete(id); icOpen.add(icById.get(id).categorie); ververs(); doelKnop('ic', id)?.focus({ preventScroll: true }); });
   li.addEventListener('toggle', e => { const c = e.target.dataset.cat; if (c) e.target.open ? icOpen.add(c) : icOpen.delete(c); }, true);
-  const legendeOpen = o => { document.body.classList.toggle('legende-open', o); $('legende-greep').setAttribute('aria-expanded', String(o)); if (smal.matches && T.k < K0 * 1.3) heel(300); }; // hou de kaart boven het blad zichtbaar
   $('legende-greep').onclick = () => legendeOpen(!document.body.classList.contains('legende-open'));
 
   const di = $('detail-inhoud');
@@ -587,6 +721,7 @@ function koppel() {
     if (b.dataset.actie === 'sluit') { selecteer(null); $('svg').focus({ preventScroll: true }); }
     else if (b.dataset.actie === 'geheel') { S.deel = null; selecteer(S.gemeente, { vlieg: true, focus: true }); }
     else if (b.dataset.deel) { const id = b.dataset.deel, uit = S.deel === id, rol = di.scrollTop; selecteer(S.gemeente, { deelId: uit ? null : id }); di.scrollTop = rol; [...di.querySelectorAll('[data-deel]')].find(x => x.dataset.deel === id)?.focus({ preventScroll: true }); if (!uit && !deelZichtbaar()) naarGemeente(gem.get(S.gemeente)); }
+    else if (b.dataset.zonetoon) { toonZone(b.dataset.zonetoon); document.body.classList.remove('detail-vol'); heel(600); doelKnop('zone', b.dataset.zonetoon)?.scrollIntoView({ block: 'center' }); }
     else if (b.dataset.ictoon) { zetModus('intercommunale'); S.ic.clear(); kiesIc(b.dataset.ictoon); icOpen.clear(); ververs(); document.body.classList.remove('detail-vol'); heel(600); doelKnop('ic', b.dataset.ictoon)?.closest('li').scrollIntoView({ block: 'nearest' }); }
   });
   const hoverDeel = e => { const b = e.target.closest?.('[data-deel]'); lagen.hovermark.attr('d', b ? pad(deel.get(b.dataset.deel).f) : null); };
@@ -629,9 +764,24 @@ async function haal(naam) {
   const D = window.__DATA__; if (D) { if (D[naam] == null) throw new Error(naam + ' ontbreekt'); return D[naam]; }
   const r = await fetch(`data/${naam}.json`); if (!r.ok) throw new Error(`${naam}: ${r.status}`); return r.json();
 }
+function laadZones(d) {
+  const ts = lijst(d?.types).filter(t => t?.id && t.naam);
+  for (const z of lijst(d?.zones)) {
+    const t = ts.find(x => x.id === z?.type); if (!t || !z.id || !z.naam || zoneById.has(z.id)) continue;
+    const l = uniek(lijst(z.leden)), leden = l.filter(s => gem.has(s));
+    const zone = { ...z, ledenSet: new Set(leden), buiten: l.length - leden.length, enkelvoudLengte: (t.enkelvoud || '').length };
+    zone.zoekTekst = norm([z.naam, z.code || '', ...leden.map(s => gem.get(s).naam)].join(' '));
+    zoneById.set(z.id, zone); zones.push(zone);
+    if (!zonesVan.has(t.id)) zonesVan.set(t.id, new Map());
+    const van = zonesVan.get(t.id); for (const s of leden) van.has(s) ? van.get(s).push(z.id) : van.set(s, [z.id]);
+  }
+  zones.sort((a, b) => a.naam.localeCompare(b.naam, 'nl', { numeric: true }));
+  zTypes = ts.filter(t => zonesVan.has(t.id)).map(t => ({ ...t, enkelvoud: t.enkelvoud || t.naam }));
+  S.zType = (zTypes.find(t => t.id === 'politie') || zTypes[0])?.id || null;
+}
 async function start() {
-  $('modi').insertAdjacentHTML('beforeend', '<div class="modi-rij">' + MODI.map(([k, n]) => `<label><input type="radio" name="modus" value="${k}"><span>${n}</span></label>`).join('') + '</div>');
-  const [g, pa, po, ic] = await Promise.allSettled(['geo', 'partijen', 'politiek', 'intercommunales'].map(haal));
+  $('modi').insertAdjacentHTML('beforeend', '<div class="modi-rij">' + MODI.map(([k, n, kort]) => `<label${k === 'zones' ? ' hidden' : ''}><input type="radio" name="modus" value="${k}"><span class="lang">${n}</span><span class="kort">${kort}</span></label>`).join('') + '</div>');
+  const [g, pa, po, ic, zo] = await Promise.allSettled(['geo', 'partijen', 'politiek', 'intercommunales', 'zones'].map(haal));
   if (g.status === 'rejected' || pa.status === 'rejected') {
     $('melding').textContent = location.protocol === 'file:' ? 'De kaart kan geen gegevens lezen als je het bestand rechtstreeks opent. Start een lokale webserver in deze map.' : 'De kaartgegevens konden niet geladen worden. Vernieuw de pagina om opnieuw te proberen.';
     $('melding').classList.add('fout'); return;
@@ -644,6 +794,8 @@ async function start() {
     ics = ic.value.map(i => { const l = uniek(lijst(i.leden)); return { ...i, categorie: CATS[i.categorie] ? i.categorie : 'andere', ledenSet: new Set(l.filter(s => gem.has(s))), buiten: l.filter(s => !gem.has(s)).length }; }).sort((a, b) => a.naam.localeCompare(b.naam, 'nl'));
     ics.forEach(i => icById.set(i.id, i));
   }
+  if (zo.status === 'fulfilled') laadZones(zo.value);
+  if (zTypes.length) document.querySelector('#modi input[value=zones]').parentElement.hidden = false; else MODI.splice(MODI.findIndex(m => m[0] === 'zones'), 1);
   try { await document.fonts.load('600 12px Overpass'); } catch { /* systeemletter */ }
   themaKlaar(); meet(); koppel(); bouwIndex(); heel(0); leesHash(true);
   $('melding').hidden = true; document.body.classList.add('klaar');

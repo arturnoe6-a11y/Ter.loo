@@ -1,0 +1,5800 @@
+{
+ "types": [
+  {
+   "id": "politie",
+   "naam": "Politiezones",
+   "enkelvoud": "Politiezone",
+   "omschrijving": "De lokale politie is per zone georganiseerd, voor één gemeente of voor meerdere gemeenten samen. Toestand sinds de fusies van 1 juli 2026.",
+   "bijgewerkt": "2026-12-30"
+  },
+  {
+   "id": "hulpverlening",
+   "naam": "Hulpverleningszones",
+   "enkelvoud": "Hulpverleningszone",
+   "omschrijving": "De brandweer en een deel van de dringende medische hulpverlening zijn per zone georganiseerd.",
+   "bijgewerkt": "2026-12-30"
+  },
+  {
+   "id": "vervoer",
+   "naam": "Vervoerregio's",
+   "enkelvoud": "Vervoerregio",
+   "omschrijving": "In een vervoerregio plannen gemeenten en het Vlaamse Gewest samen het openbaar vervoer en de mobiliteit. Vlaanderen telt er vijftien.",
+   "bijgewerkt": "2025-06-01"
+  },
+  {
+   "id": "eerstelijn",
+   "naam": "Eerstelijnszones",
+   "enkelvoud": "Eerstelijnszone",
+   "omschrijving": "In een eerstelijnszone werken zorgverleners, welzijnswerk en lokale besturen samen onder leiding van een zorgraad. Antwerpen is als enige gemeente over meerdere zones verdeeld.",
+   "bijgewerkt": "2025-01-01"
+  },
+  {
+   "id": "referentie",
+   "naam": "Referentieregio's",
+   "enkelvoud": "Referentieregio",
+   "omschrijving": "De vijftien regio's waarop intergemeentelijke samenwerking volgens het Vlaamse Regiodecreet moet worden afgestemd.",
+   "bijgewerkt": "2026-07-05"
+  },
+  {
+   "id": "gerecht",
+   "naam": "Gerechtelijke arrondissementen",
+   "enkelvoud": "Gerechtelijk arrondissement",
+   "omschrijving": "Het rechtsgebied van de rechtbank van eerste aanleg. De grenzen vallen samen met de provincies, behalve in Vlaams-Brabant.",
+   "bijgewerkt": "2026-12-30"
+  },
+  {
+   "id": "wonen",
+   "naam": "Woonmaatschappijen",
+   "enkelvoud": "Woonmaatschappij",
+   "omschrijving": "Per werkingsgebied verhuurt en verkoopt één erkende woonmaatschappij sociale woningen.",
+   "bijgewerkt": "2025-02"
+  }
+ ],
+ "zones": [
+  {
+   "id": "politie-5345",
+   "type": "politie",
+   "naam": "Politiezone Antwerpen",
+   "code": "5345",
+   "omschrijving": "Kreeg er in 2025 Borsbeek bij, door de fusie van die gemeente met Antwerpen.",
+   "website": "https://www.politieantwerpen.be/",
+   "leden": [
+    "antwerpen"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q2223907"
+   ]
+  },
+  {
+   "id": "politie-5347",
+   "type": "politie",
+   "naam": "Politiezone Rupel",
+   "code": "5347",
+   "omschrijving": null,
+   "website": "https://politiezonerupel.be/",
+   "leden": [
+    "boom",
+    "hemiksem",
+    "niel",
+    "rumst",
+    "schelle"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q2324580"
+   ]
+  },
+  {
+   "id": "politie-5348",
+   "type": "politie",
+   "naam": "Politiezone Noord",
+   "code": "5348",
+   "omschrijving": null,
+   "website": "https://www.pznoord.be/",
+   "leden": [
+    "kapellen",
+    "stabroek"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q56707180"
+   ]
+  },
+  {
+   "id": "politie-5349",
+   "type": "politie",
+   "naam": "Politiezone HEKLA",
+   "code": "5349",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5349/",
+   "leden": [
+    "aartselaar",
+    "edegem",
+    "hove",
+    "kontich",
+    "lint"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q5388741"
+   ]
+  },
+  {
+   "id": "politie-5350",
+   "type": "politie",
+   "naam": "Politiezone Grens",
+   "code": "5350",
+   "omschrijving": null,
+   "website": "https://www.pzgrens.be/",
+   "leden": [
+    "essen",
+    "kalmthout",
+    "wuustwezel"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q2737741"
+   ]
+  },
+  {
+   "id": "politie-5351",
+   "type": "politie",
+   "naam": "Politiezone MINOS",
+   "code": "5351",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5351/",
+   "leden": [
+    "boechout",
+    "mortsel",
+    "wijnegem",
+    "wommelgem"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q1908799"
+   ]
+  },
+  {
+   "id": "politie-5352",
+   "type": "politie",
+   "naam": "Politiezone Brasschaat",
+   "code": "5352",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5352/",
+   "leden": [
+    "brasschaat"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q56707183"
+   ]
+  },
+  {
+   "id": "politie-5353",
+   "type": "politie",
+   "naam": "Politiezone Schoten",
+   "code": "5353",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5353/",
+   "leden": [
+    "schoten"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q23930681"
+   ]
+  },
+  {
+   "id": "politie-5354",
+   "type": "politie",
+   "naam": "Politiezone ZARA",
+   "code": "5354",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5354/",
+   "leden": [
+    "ranst",
+    "zandhoven"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q56707185"
+   ]
+  },
+  {
+   "id": "politie-5355",
+   "type": "politie",
+   "naam": "Politiezone Voorkempen",
+   "code": "5355",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5355/",
+   "leden": [
+    "brecht",
+    "malle",
+    "schilde",
+    "zoersel"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q15638130"
+   ]
+  },
+  {
+   "id": "politie-5359",
+   "type": "politie",
+   "naam": "Politiezone BODUKAP",
+   "code": "5359",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5359/",
+   "leden": [
+    "bonheiden",
+    "duffel",
+    "putte",
+    "sint-katelijne-waver"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q29098497"
+   ]
+  },
+  {
+   "id": "politie-5360",
+   "type": "politie",
+   "naam": "Politiezone Lier",
+   "code": "5360",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5360/",
+   "leden": [
+    "lier"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q14143311"
+   ]
+  },
+  {
+   "id": "politie-5361",
+   "type": "politie",
+   "naam": "Politiezone Berlaar/Nijlen",
+   "code": "5361",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5361/",
+   "leden": [
+    "berlaar",
+    "nijlen"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q56707186"
+   ]
+  },
+  {
+   "id": "politie-5362",
+   "type": "politie",
+   "naam": "Politiezone Heist",
+   "code": "5362",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5362/",
+   "leden": [
+    "heist-op-den-berg"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q56707188"
+   ]
+  },
+  {
+   "id": "politie-5363",
+   "type": "politie",
+   "naam": "Politiezone Noorderkempen",
+   "code": "5363",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5363/",
+   "leden": [
+    "hoogstraten",
+    "merksplas",
+    "rijkevorsel"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q56707189"
+   ]
+  },
+  {
+   "id": "politie-5364",
+   "type": "politie",
+   "naam": "Politiezone Regio Turnhout",
+   "code": "5364",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5364/",
+   "leden": [
+    "baarle-hertog",
+    "beerse",
+    "kasterlee",
+    "lille",
+    "oud-turnhout",
+    "turnhout",
+    "vosselaar"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q15880837"
+   ]
+  },
+  {
+   "id": "politie-5365",
+   "type": "politie",
+   "naam": "Politiezone Zuiderkempen",
+   "code": "5365",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5365/",
+   "leden": [
+    "herselt",
+    "hulshout",
+    "westerlo"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q56707190"
+   ]
+  },
+  {
+   "id": "politie-5366",
+   "type": "politie",
+   "naam": "Politiezone Geel-Laakdal-Meerhout",
+   "code": "5366",
+   "omschrijving": null,
+   "website": "https://www.pzglm.be/",
+   "leden": [
+    "geel",
+    "laakdal",
+    "meerhout"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q56707191"
+   ]
+  },
+  {
+   "id": "politie-5367",
+   "type": "politie",
+   "naam": "Politiezone Kempen Noord-Oost",
+   "code": "5367",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5367/",
+   "leden": [
+    "arendonk",
+    "ravels",
+    "retie"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q14143295"
+   ]
+  },
+  {
+   "id": "politie-5368",
+   "type": "politie",
+   "naam": "Politiezone Balen-Dessel-Mol",
+   "code": "5368",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5368/",
+   "leden": [
+    "balen",
+    "dessel",
+    "mol"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q30241551"
+   ]
+  },
+  {
+   "id": "politie-5369",
+   "type": "politie",
+   "naam": "Politiezone Neteland",
+   "code": "5369",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5369/",
+   "leden": [
+    "grobbendonk",
+    "herentals",
+    "herenthout",
+    "olen",
+    "vorselaar"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q2193551"
+   ]
+  },
+  {
+   "id": "politie-5913",
+   "type": "politie",
+   "naam": "Politiezone Rivierenland",
+   "code": "5913",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5913/",
+   "leden": [
+    "bornem",
+    "mechelen",
+    "puurs-sint-amands",
+    "willebroek"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB"
+   ]
+  },
+  {
+   "id": "politie-5376",
+   "type": "politie",
+   "naam": "Politiezone Sint-Truiden/Gingelom/Nieuwerkerken",
+   "code": "5376",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5376/",
+   "leden": [
+    "gingelom",
+    "nieuwerkerken",
+    "sint-truiden"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q1969346"
+   ]
+  },
+  {
+   "id": "politie-5381",
+   "type": "politie",
+   "naam": "Politiezone Bilzen/Hoeselt/Riemst",
+   "code": "5381",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5381/",
+   "leden": [
+    "bilzen-hoeselt",
+    "riemst"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q56707199"
+   ]
+  },
+  {
+   "id": "politie-5382",
+   "type": "politie",
+   "naam": "Politiezone Voeren",
+   "code": "5382",
+   "omschrijving": null,
+   "website": "https://www.police.be/5382",
+   "leden": [
+    "voeren"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q56707200"
+   ]
+  },
+  {
+   "id": "politie-5383",
+   "type": "politie",
+   "naam": "Politiezone Maasland",
+   "code": "5383",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5383/",
+   "leden": [
+    "dilsen-stokkem",
+    "maaseik"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q56707201"
+   ]
+  },
+  {
+   "id": "politie-5853",
+   "type": "politie",
+   "naam": "Politiezone Lanaken/Maasmechelen",
+   "code": "5853",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5853/",
+   "leden": [
+    "lanaken",
+    "maasmechelen"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q56707203"
+   ]
+  },
+  {
+   "id": "politie-5907",
+   "type": "politie",
+   "naam": "Politiezone Limburg Regio Hoofdstad",
+   "code": "5907",
+   "omschrijving": "Kreeg er in 2025 Alken en het grondgebied van Kortessem (nu Hasselt) bij.",
+   "website": "https://www.politie.be/5907/",
+   "leden": [
+    "alken",
+    "diepenbeek",
+    "halen",
+    "hasselt",
+    "herk-de-stad",
+    "lummen",
+    "zonhoven"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q48344364"
+   ]
+  },
+  {
+   "id": "politie-5909",
+   "type": "politie",
+   "naam": "Politiezone CARMA",
+   "code": "5909",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5909/",
+   "leden": [
+    "as",
+    "bocholt",
+    "bree",
+    "genk",
+    "houthalen-helchteren",
+    "kinrooi",
+    "oudsbergen",
+    "zutendaal"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q56707204"
+   ]
+  },
+  {
+   "id": "politie-5962",
+   "type": "politie",
+   "naam": "Politiezone Haspengouw",
+   "code": "5962",
+   "omschrijving": "Ontstond op 1 januari 2025 uit de zones Kanton Borgloon en Tongeren/Herstappe.",
+   "website": "https://www.politie.be/5962/",
+   "leden": [
+    "heers",
+    "herstappe",
+    "tongeren-borgloon",
+    "wellen"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q131612416"
+   ]
+  },
+  {
+   "id": "politie-5965",
+   "type": "politie",
+   "naam": "Politiezone Noord-Limburg",
+   "code": "5965",
+   "omschrijving": "Ontstond op 1 januari 2026 uit de zones Lommel, HANO en Kempenland.",
+   "website": "https://www.politie.be/5965/",
+   "leden": [
+    "hamont-achel",
+    "hechtel-eksel",
+    "leopoldsburg",
+    "lommel",
+    "peer",
+    "pelt"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB"
+   ]
+  },
+  {
+   "id": "politie-5966",
+   "type": "politie",
+   "naam": "Politiezone Regio West-Limburg",
+   "code": "5966",
+   "omschrijving": "Ontstond op 1 juli 2026 uit de zones Beringen/Ham/Tessenderlo en Heusden-Zolder.",
+   "website": null,
+   "leden": [
+    "beringen",
+    "heusden-zolder",
+    "tessenderlo-ham"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB"
+   ]
+  },
+  {
+   "id": "politie-5388",
+   "type": "politie",
+   "naam": "Politiezone Leuven",
+   "code": "5388",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5388/",
+   "leden": [
+    "leuven"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q111549823"
+   ]
+  },
+  {
+   "id": "politie-5389",
+   "type": "politie",
+   "naam": "Politiezone Hageland",
+   "code": "5389",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5389/",
+   "leden": [
+    "bekkevoort",
+    "geetbets",
+    "glabbeek",
+    "kortenaken",
+    "tielt-winge"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q111549830"
+   ]
+  },
+  {
+   "id": "politie-5391",
+   "type": "politie",
+   "naam": "Politiezone Bierbeek/Boutersem/Holsbeek/Lubbeek",
+   "code": "5391",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5391/",
+   "leden": [
+    "bierbeek",
+    "boutersem",
+    "holsbeek",
+    "lubbeek"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q111549846"
+   ]
+  },
+  {
+   "id": "politie-5393",
+   "type": "politie",
+   "naam": "Politiezone HerKo",
+   "code": "5393",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5393/",
+   "leden": [
+    "herent",
+    "kortenberg"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q3980694"
+   ]
+  },
+  {
+   "id": "politie-5394",
+   "type": "politie",
+   "naam": "Politiezone Aarschot",
+   "code": "5394",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5394/",
+   "leden": [
+    "aarschot"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q111549866"
+   ]
+  },
+  {
+   "id": "politie-5395",
+   "type": "politie",
+   "naam": "Politiezone Boortmeerbeek/Haacht/Keerbergen",
+   "code": "5395",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5395/",
+   "leden": [
+    "boortmeerbeek",
+    "haacht",
+    "keerbergen"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q60729745"
+   ]
+  },
+  {
+   "id": "politie-5396",
+   "type": "politie",
+   "naam": "Politiezone Demerdal DSZ",
+   "code": "5396",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5396/",
+   "leden": [
+    "diest",
+    "scherpenheuvel-zichem"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q111549930"
+   ]
+  },
+  {
+   "id": "politie-5399",
+   "type": "politie",
+   "naam": "Politiezone BRT",
+   "code": "5399",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5399/",
+   "leden": [
+    "begijnendijk",
+    "rotselaar",
+    "tremelo"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q111549943"
+   ]
+  },
+  {
+   "id": "politie-5400",
+   "type": "politie",
+   "naam": "Politiezone Zaventem",
+   "code": "5400",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5400/",
+   "leden": [
+    "zaventem"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q111549949"
+   ]
+  },
+  {
+   "id": "politie-5401",
+   "type": "politie",
+   "naam": "Politiezone WOKRA",
+   "code": "5401",
+   "omschrijving": null,
+   "website": "https://www.police.be/5401",
+   "leden": [
+    "kraainem",
+    "wezembeek-oppem"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q111549962"
+   ]
+  },
+  {
+   "id": "politie-5402",
+   "type": "politie",
+   "naam": "Politiezone Druivenstreek",
+   "code": "5402",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5402/",
+   "leden": [
+    "hoeilaart",
+    "overijse"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q111549970"
+   ]
+  },
+  {
+   "id": "politie-5403",
+   "type": "politie",
+   "naam": "Politiezone Rode",
+   "code": "5403",
+   "omschrijving": null,
+   "website": "https://www.police.be/5403",
+   "leden": [
+    "drogenbos",
+    "linkebeek",
+    "sint-genesius-rode"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q111549994"
+   ]
+  },
+  {
+   "id": "politie-5405",
+   "type": "politie",
+   "naam": "Politiezone Pajottenland",
+   "code": "5405",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5405/",
+   "leden": [
+    "bever",
+    "lennik",
+    "pajottegem",
+    "pepingen"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q54082830"
+   ]
+  },
+  {
+   "id": "politie-5406",
+   "type": "politie",
+   "naam": "Politiezone Dilbeek",
+   "code": "5406",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5406/",
+   "leden": [
+    "dilbeek"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q111550125"
+   ]
+  },
+  {
+   "id": "politie-5407",
+   "type": "politie",
+   "naam": "Politiezone TARL",
+   "code": "5407",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5407/",
+   "leden": [
+    "affligem",
+    "liedekerke",
+    "roosdaal",
+    "ternat"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q28150145"
+   ]
+  },
+  {
+   "id": "politie-5408",
+   "type": "politie",
+   "naam": "Politiezone AMOW",
+   "code": "5408",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5408/",
+   "leden": [
+    "asse",
+    "merchtem",
+    "opwijk",
+    "wemmel"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q26208890"
+   ]
+  },
+  {
+   "id": "politie-5409",
+   "type": "politie",
+   "naam": "Politiezone K-L-M",
+   "code": "5409",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5409/",
+   "leden": [
+    "kapelle-op-den-bos",
+    "londerzeel",
+    "meise"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q2912730"
+   ]
+  },
+  {
+   "id": "politie-5410",
+   "type": "politie",
+   "naam": "Politiezone Grimbergen",
+   "code": "5410",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5410/",
+   "leden": [
+    "grimbergen"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q111550152"
+   ]
+  },
+  {
+   "id": "politie-5411",
+   "type": "politie",
+   "naam": "Politiezone Vilvoorde/Machelen",
+   "code": "5411",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5411/",
+   "leden": [
+    "machelen",
+    "vilvoorde"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q111550155"
+   ]
+  },
+  {
+   "id": "politie-5412",
+   "type": "politie",
+   "naam": "Politiezone KASTZE",
+   "code": "5412",
+   "omschrijving": null,
+   "website": "https://www.kastze.be/",
+   "leden": [
+    "kampenhout",
+    "steenokkerzeel",
+    "zemst"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q15880836"
+   ]
+  },
+  {
+   "id": "politie-5905",
+   "type": "politie",
+   "naam": "Politiezone Zennevallei",
+   "code": "5905",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5905/",
+   "leden": [
+    "beersel",
+    "halle",
+    "sint-pieters-leeuw"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q19818798"
+   ]
+  },
+  {
+   "id": "politie-5908",
+   "type": "politie",
+   "naam": "Politiezone Voer & Dijle",
+   "code": "5908",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5908/",
+   "leden": [
+    "bertem",
+    "huldenberg",
+    "oud-heverlee",
+    "tervuren"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q111541173"
+   ]
+  },
+  {
+   "id": "politie-5910",
+   "type": "politie",
+   "naam": "Politiezone Getevallei",
+   "code": "5910",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5910/",
+   "leden": [
+    "hoegaarden",
+    "landen",
+    "linter",
+    "tienen",
+    "zoutleeuw"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q111541232"
+   ]
+  },
+  {
+   "id": "politie-5415",
+   "type": "politie",
+   "naam": "Politiezone Gent",
+   "code": "5415",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5415/",
+   "leden": [
+    "gent"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q2417917"
+   ]
+  },
+  {
+   "id": "politie-5416",
+   "type": "politie",
+   "naam": "Politiezone Regio Puyenbroeck",
+   "code": "5416",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5416/",
+   "leden": [
+    "lochristi",
+    "zelzate"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q111550725"
+   ]
+  },
+  {
+   "id": "politie-5417",
+   "type": "politie",
+   "naam": "Politiezone Meetjesland-Centrum",
+   "code": "5417",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5417/",
+   "leden": [
+    "eeklo",
+    "kaprijke",
+    "sint-laureins"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q111550732"
+   ]
+  },
+  {
+   "id": "politie-5418",
+   "type": "politie",
+   "naam": "Politiezone Regio Rhode & Schelde",
+   "code": "5418",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5418/",
+   "leden": [
+    "destelbergen",
+    "merelbeke-melle",
+    "oosterzele"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q111550739"
+   ]
+  },
+  {
+   "id": "politie-5419",
+   "type": "politie",
+   "naam": "Politiezone Schelde-Leie",
+   "code": "5419",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5419/",
+   "leden": [
+    "gavere",
+    "nazareth-de-pinte",
+    "sint-martens-latem"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q111550752"
+   ]
+  },
+  {
+   "id": "politie-5421",
+   "type": "politie",
+   "naam": "Politiezone Assenede/Evergem",
+   "code": "5421",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5421/",
+   "leden": [
+    "assenede",
+    "evergem"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q111550757"
+   ]
+  },
+  {
+   "id": "politie-5427",
+   "type": "politie",
+   "naam": "Politiezone Ronse",
+   "code": "5427",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5427/",
+   "leden": [
+    "ronse"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q111550831"
+   ]
+  },
+  {
+   "id": "politie-5428",
+   "type": "politie",
+   "naam": "Politiezone Geraardsbergen/Lierde",
+   "code": "5428",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5428/",
+   "leden": [
+    "geraardsbergen",
+    "lierde"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB"
+   ]
+  },
+  {
+   "id": "politie-5429",
+   "type": "politie",
+   "naam": "Politiezone Zottegem/Herzele/Sint-Lievens-Houtem",
+   "code": "5429",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5429/",
+   "leden": [
+    "herzele",
+    "sint-lievens-houtem",
+    "zottegem"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB"
+   ]
+  },
+  {
+   "id": "politie-5432",
+   "type": "politie",
+   "naam": "Politiezone Sint-Niklaas",
+   "code": "5432",
+   "omschrijving": null,
+   "website": "https://politiesint-niklaas.be",
+   "leden": [
+    "sint-niklaas"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q2666862"
+   ]
+  },
+  {
+   "id": "politie-5434",
+   "type": "politie",
+   "naam": "Politiezone Lokeren",
+   "code": "5434",
+   "omschrijving": "Kreeg er in 2025 Moerbeke bij, door de fusie van die gemeente met Lokeren.",
+   "website": "https://www.politie.be/5434/",
+   "leden": [
+    "lokeren"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q2350915"
+   ]
+  },
+  {
+   "id": "politie-5435",
+   "type": "politie",
+   "naam": "Politiezone Hamme/Waasmunster",
+   "code": "5435",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5435/",
+   "leden": [
+    "hamme",
+    "waasmunster"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q111550963"
+   ]
+  },
+  {
+   "id": "politie-5436",
+   "type": "politie",
+   "naam": "Politiezone Berlare/Zele",
+   "code": "5436",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5436/",
+   "leden": [
+    "berlare",
+    "zele"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q111550969"
+   ]
+  },
+  {
+   "id": "politie-5437",
+   "type": "politie",
+   "naam": "Politiezone Buggenhout/Lebbeke",
+   "code": "5437",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5437/",
+   "leden": [
+    "buggenhout",
+    "lebbeke"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q111550977"
+   ]
+  },
+  {
+   "id": "politie-5438",
+   "type": "politie",
+   "naam": "Politiezone Wetteren/Laarne/Wichelen",
+   "code": "5438",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5438/",
+   "leden": [
+    "laarne",
+    "wetteren",
+    "wichelen"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q14143326"
+   ]
+  },
+  {
+   "id": "politie-5439",
+   "type": "politie",
+   "naam": "Politiezone Denderleeuw/Haaltert",
+   "code": "5439",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5439/",
+   "leden": [
+    "denderleeuw",
+    "haaltert"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q111550985"
+   ]
+  },
+  {
+   "id": "politie-5440",
+   "type": "politie",
+   "naam": "Politiezone Aalst",
+   "code": "5440",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5440/",
+   "leden": [
+    "aalst"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q111550995"
+   ]
+  },
+  {
+   "id": "politie-5441",
+   "type": "politie",
+   "naam": "Politiezone Erpe-Mere/Lede",
+   "code": "5441",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5441/",
+   "leden": [
+    "erpe-mere",
+    "lede"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q2191049"
+   ]
+  },
+  {
+   "id": "politie-5442",
+   "type": "politie",
+   "naam": "Politiezone Ninove",
+   "code": "5442",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5442/",
+   "leden": [
+    "ninove"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB"
+   ]
+  },
+  {
+   "id": "politie-5443",
+   "type": "politie",
+   "naam": "Politiezone Dendermonde",
+   "code": "5443",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5443/",
+   "leden": [
+    "dendermonde"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q111551083"
+   ]
+  },
+  {
+   "id": "politie-5911",
+   "type": "politie",
+   "naam": "Politiezone Deinze-Zulte-Lievegem",
+   "code": "5911",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5911/",
+   "leden": [
+    "deinze",
+    "lievegem",
+    "zulte"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q62089698"
+   ]
+  },
+  {
+   "id": "politie-5914",
+   "type": "politie",
+   "naam": "Politiezone Aalter/Maldegem",
+   "code": "5914",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5914/",
+   "leden": [
+    "aalter",
+    "maldegem"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB"
+   ]
+  },
+  {
+   "id": "politie-5915",
+   "type": "politie",
+   "naam": "Politiezone Vlaamse Ardennen",
+   "code": "5915",
+   "omschrijving": "Ontstond op 1 januari 2025 uit de zones Vlaamse Ardennen en Brakel.",
+   "website": null,
+   "leden": [
+    "brakel",
+    "horebeke",
+    "kluisbergen",
+    "kruisem",
+    "maarkedal",
+    "oudenaarde",
+    "wortegem-petegem",
+    "zwalm"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB"
+   ]
+  },
+  {
+   "id": "politie-5964",
+   "type": "politie",
+   "naam": "Politiezone Scheldewaas",
+   "code": "5964",
+   "omschrijving": "Ontstond op 1 januari 2025 uit de zones Waasland-Noord, Kruibeke/Temse en Zwijndrecht.",
+   "website": "https://www.politie.be/5964/",
+   "leden": [
+    "beveren-kruibeke-zwijndrecht",
+    "sint-gillis-waas",
+    "stekene",
+    "temse"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB"
+   ]
+  },
+  {
+   "id": "politie-5444",
+   "type": "politie",
+   "naam": "Politiezone Brugge",
+   "code": "5444",
+   "omschrijving": null,
+   "website": "https://www.politiebrugge.be/",
+   "leden": [
+    "brugge"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q2089436"
+   ]
+  },
+  {
+   "id": "politie-5445",
+   "type": "politie",
+   "naam": "Politiezone Blankenberge/Zuienkerke",
+   "code": "5445",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5445/",
+   "leden": [
+    "blankenberge",
+    "zuienkerke"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q2347998"
+   ]
+  },
+  {
+   "id": "politie-5446",
+   "type": "politie",
+   "naam": "Politiezone Damme/Knokke-Heist",
+   "code": "5446",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5446/",
+   "leden": [
+    "damme",
+    "knokke-heist"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q2488000"
+   ]
+  },
+  {
+   "id": "politie-5447",
+   "type": "politie",
+   "naam": "Politiezone Het Houtsche",
+   "code": "5447",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5447/",
+   "leden": [
+    "beernem",
+    "oostkamp",
+    "zedelgem"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q1974589"
+   ]
+  },
+  {
+   "id": "politie-5448",
+   "type": "politie",
+   "naam": "Politiezone Regio Tielt",
+   "code": "5448",
+   "omschrijving": "Kreeg er in 2025 Meulebeke bij, door de fusie van die gemeente met Tielt.",
+   "website": "https://www.politie.be/5448/",
+   "leden": [
+    "ardooie",
+    "lichtervelde",
+    "pittem",
+    "tielt",
+    "wingene"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB"
+   ]
+  },
+  {
+   "id": "politie-5449",
+   "type": "politie",
+   "naam": "Politiezone Oostende",
+   "code": "5449",
+   "omschrijving": null,
+   "website": "https://www.politie-oostende.be/",
+   "leden": [
+    "oostende"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q2171714"
+   ]
+  },
+  {
+   "id": "politie-5450",
+   "type": "politie",
+   "naam": "Politiezone Bredene/De Haan",
+   "code": "5450",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5450/",
+   "leden": [
+    "bredene",
+    "de-haan"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q2085404"
+   ]
+  },
+  {
+   "id": "politie-5451",
+   "type": "politie",
+   "naam": "Politiezone Middelkerke",
+   "code": "5451",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5451/",
+   "leden": [
+    "middelkerke"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q2178331"
+   ]
+  },
+  {
+   "id": "politie-5452",
+   "type": "politie",
+   "naam": "Politiezone Kouter",
+   "code": "5452",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5452/",
+   "leden": [
+    "gistel",
+    "ichtegem",
+    "jabbeke",
+    "oudenburg",
+    "torhout"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB"
+   ]
+  },
+  {
+   "id": "politie-5453",
+   "type": "politie",
+   "naam": "Politiezone RIHO",
+   "code": "5453",
+   "omschrijving": "Fuseert op 1 januari 2027 met PZ MIDOW tot PZ Mandel.",
+   "website": "https://www.pzriho.be/",
+   "leden": [
+    "hooglede",
+    "izegem",
+    "roeselare"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q1993791"
+   ]
+  },
+  {
+   "id": "politie-5454",
+   "type": "politie",
+   "naam": "Politiezone MIDOW",
+   "code": "5454",
+   "omschrijving": "Fuseert op 1 januari 2027 met PZ RIHO tot PZ Mandel.",
+   "website": "https://midow.be/",
+   "leden": [
+    "dentergem",
+    "ingelmunster",
+    "oostrozebeke",
+    "wielsbeke"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q1880741"
+   ]
+  },
+  {
+   "id": "politie-5455",
+   "type": "politie",
+   "naam": "Politiezone Grensleie",
+   "code": "5455",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5455/",
+   "leden": [
+    "ledegem",
+    "menen",
+    "wevelgem"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q2389717"
+   ]
+  },
+  {
+   "id": "politie-5456",
+   "type": "politie",
+   "naam": "Politiezone VLAS",
+   "code": "5456",
+   "omschrijving": null,
+   "website": "https://www.pzvlas.be/",
+   "leden": [
+    "kortrijk",
+    "kuurne",
+    "lendelede"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q93574465"
+   ]
+  },
+  {
+   "id": "politie-5457",
+   "type": "politie",
+   "naam": "Politiezone MIRA",
+   "code": "5457",
+   "omschrijving": null,
+   "website": "https://www.pzmira.be/",
+   "leden": [
+    "anzegem",
+    "avelgem",
+    "spiere-helkijn",
+    "waregem",
+    "zwevegem"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q2865646"
+   ]
+  },
+  {
+   "id": "politie-5458",
+   "type": "politie",
+   "naam": "Politiezone Gavers",
+   "code": "5458",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5458/",
+   "leden": [
+    "deerlijk",
+    "harelbeke"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q97929080"
+   ]
+  },
+  {
+   "id": "politie-5459",
+   "type": "politie",
+   "naam": "Politiezone Spoorkin",
+   "code": "5459",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5459/",
+   "leden": [
+    "alveringem",
+    "lo-reninge",
+    "veurne"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q5545425"
+   ]
+  },
+  {
+   "id": "politie-5460",
+   "type": "politie",
+   "naam": "Politiezone Polder",
+   "code": "5460",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5460/",
+   "leden": [
+    "diksmuide",
+    "houthulst",
+    "koekelare",
+    "kortemark"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q2224162"
+   ]
+  },
+  {
+   "id": "politie-5461",
+   "type": "politie",
+   "naam": "Politiezone Westkust",
+   "code": "5461",
+   "omschrijving": null,
+   "website": "https://www.politie.be/5461/",
+   "leden": [
+    "de-panne",
+    "koksijde",
+    "nieuwpoort"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
+    "https://www.wikidata.org/wiki/Q2798015"
+   ]
+  },
+  {
+   "id": "politie-5462",
+   "type": "politie",
+   "naam": "Politiezone ARRO Ieper",
+   "code": "5462",
+   "omschrijving": null,
+   "website": "https://www.arroieper.be/",
+   "leden": [
+    "heuvelland",
+    "ieper",
+    "langemark-poelkapelle",
+    "mesen",
+    "moorslede",
+    "poperinge",
+    "staden",
+    "vleteren",
+    "wervik",
+    "zonnebeke"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB"
+   ]
+  },
+  {
+   "id": "hulpverlening-antwerpen",
+   "type": "hulpverlening",
+   "naam": "Brandweer Zone Antwerpen",
+   "code": null,
+   "omschrijving": "Borsbeek hoort hier sinds 2025 bij, door de fusie van die gemeente met Antwerpen.",
+   "website": "https://www.antwerpen.be/nl/overzicht/brandweer",
+   "leden": [
+    "antwerpen",
+    "wijnegem"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Brandweer_Zone_Antwerpen",
+    "https://nl.wikipedia.org/wiki/Hulpverleningszone"
+   ]
+  },
+  {
+   "id": "hulpverlening-rivierenland",
+   "type": "hulpverlening",
+   "naam": "Brandweerzone Rivierenland",
+   "code": null,
+   "omschrijving": null,
+   "website": "https://rivierenland.hulpverleningszone.be/",
+   "leden": [
+    "aartselaar",
+    "berlaar",
+    "bonheiden",
+    "boom",
+    "bornem",
+    "duffel",
+    "heist-op-den-berg",
+    "hemiksem",
+    "lier",
+    "mechelen",
+    "niel",
+    "nijlen",
+    "putte",
+    "puurs-sint-amands",
+    "rumst",
+    "schelle",
+    "sint-katelijne-waver",
+    "willebroek"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Brandweerzone_Rivierenland",
+    "https://nl.wikipedia.org/wiki/Hulpverleningszone"
+   ]
+  },
+  {
+   "id": "hulpverlening-rand",
+   "type": "hulpverlening",
+   "naam": "Brandweer Zone Rand",
+   "code": null,
+   "omschrijving": null,
+   "website": "https://www.brandweerzonerand.be/",
+   "leden": [
+    "boechout",
+    "brasschaat",
+    "brecht",
+    "edegem",
+    "essen",
+    "hove",
+    "kalmthout",
+    "kapellen",
+    "kontich",
+    "lint",
+    "malle",
+    "mortsel",
+    "ranst",
+    "schilde",
+    "schoten",
+    "stabroek",
+    "wommelgem",
+    "wuustwezel",
+    "zandhoven",
+    "zoersel"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Brandweer_Zone_Rand",
+    "https://nl.wikipedia.org/wiki/Hulpverleningszone"
+   ]
+  },
+  {
+   "id": "hulpverlening-taxandria",
+   "type": "hulpverlening",
+   "naam": "Hulpverleningszone Taxandria",
+   "code": null,
+   "omschrijving": null,
+   "website": "https://www.hvztaxandria.be/",
+   "leden": [
+    "arendonk",
+    "baarle-hertog",
+    "beerse",
+    "hoogstraten",
+    "kasterlee",
+    "lille",
+    "merksplas",
+    "oud-turnhout",
+    "ravels",
+    "rijkevorsel",
+    "turnhout",
+    "vosselaar"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Hulpverleningszone_Taxandria",
+    "https://nl.wikipedia.org/wiki/Hulpverleningszone"
+   ]
+  },
+  {
+   "id": "hulpverlening-kempen",
+   "type": "hulpverlening",
+   "naam": "Brandweer Zone Kempen",
+   "code": null,
+   "omschrijving": null,
+   "website": "https://kempen.hulpverleningszone.be/",
+   "leden": [
+    "balen",
+    "dessel",
+    "geel",
+    "grobbendonk",
+    "herentals",
+    "herenthout",
+    "herselt",
+    "hulshout",
+    "laakdal",
+    "meerhout",
+    "mol",
+    "olen",
+    "retie",
+    "vorselaar",
+    "westerlo"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Brandweer_Zone_Kempen",
+    "https://nl.wikipedia.org/wiki/Hulpverleningszone"
+   ]
+  },
+  {
+   "id": "hulpverlening-oost-limburg",
+   "type": "hulpverlening",
+   "naam": "Brandweerzone Oost-Limburg",
+   "code": null,
+   "omschrijving": null,
+   "website": "https://www.bwol.be/",
+   "leden": [
+    "as",
+    "bilzen-hoeselt",
+    "dilsen-stokkem",
+    "genk",
+    "houthalen-helchteren",
+    "kinrooi",
+    "lanaken",
+    "maaseik",
+    "maasmechelen",
+    "oudsbergen",
+    "riemst",
+    "voeren",
+    "zutendaal"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Brandweerzone_Oost-Limburg",
+    "https://nl.wikipedia.org/wiki/Hulpverleningszone"
+   ]
+  },
+  {
+   "id": "hulpverlening-noord-limburg",
+   "type": "hulpverlening",
+   "naam": "Hulpverleningszone Noord-Limburg",
+   "code": null,
+   "omschrijving": null,
+   "website": "https://noord-limburg.hulpverleningszone.be/",
+   "leden": [
+    "bocholt",
+    "bree",
+    "hamont-achel",
+    "hechtel-eksel",
+    "leopoldsburg",
+    "lommel",
+    "peer",
+    "pelt"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Hulpverleningszone_Noord-Limburg",
+    "https://nl.wikipedia.org/wiki/Hulpverleningszone"
+   ]
+  },
+  {
+   "id": "hulpverlening-zuid-west-limburg",
+   "type": "hulpverlening",
+   "naam": "Hulpverleningszone Zuid-West Limburg",
+   "code": null,
+   "omschrijving": null,
+   "website": "https://www.zuidwestlimburg.be/",
+   "leden": [
+    "alken",
+    "beringen",
+    "diepenbeek",
+    "gingelom",
+    "halen",
+    "hasselt",
+    "heers",
+    "herk-de-stad",
+    "herstappe",
+    "heusden-zolder",
+    "lummen",
+    "nieuwerkerken",
+    "sint-truiden",
+    "tessenderlo-ham",
+    "tongeren-borgloon",
+    "wellen",
+    "zonhoven"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Hulpverleningszone_Zuid-West_Limburg",
+    "https://nl.wikipedia.org/wiki/Hulpverleningszone"
+   ]
+  },
+  {
+   "id": "hulpverlening-oost-vlaams-brabant",
+   "type": "hulpverlening",
+   "naam": "Hulpverleningszone Oost Vlaams-Brabant",
+   "code": null,
+   "omschrijving": null,
+   "website": "https://oost-vlaams-brabant.hulpverleningszone.be",
+   "leden": [
+    "aarschot",
+    "begijnendijk",
+    "bekkevoort",
+    "bertem",
+    "bierbeek",
+    "boortmeerbeek",
+    "boutersem",
+    "diest",
+    "geetbets",
+    "glabbeek",
+    "haacht",
+    "herent",
+    "hoegaarden",
+    "hoeilaart",
+    "holsbeek",
+    "huldenberg",
+    "kampenhout",
+    "keerbergen",
+    "kortenaken",
+    "landen",
+    "leuven",
+    "linter",
+    "lubbeek",
+    "oud-heverlee",
+    "overijse",
+    "rotselaar",
+    "scherpenheuvel-zichem",
+    "tervuren",
+    "tielt-winge",
+    "tienen",
+    "tremelo",
+    "zoutleeuw"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Hulpverleningszone_Oost_Vlaams-Brabant",
+    "https://nl.wikipedia.org/wiki/Hulpverleningszone"
+   ]
+  },
+  {
+   "id": "hulpverlening-vlaams-brabant-west",
+   "type": "hulpverlening",
+   "naam": "Brandweerzone Vlaams-Brabant West",
+   "code": null,
+   "omschrijving": null,
+   "website": "https://vlaamsbrabantwest.be/",
+   "leden": [
+    "affligem",
+    "asse",
+    "beersel",
+    "bever",
+    "dilbeek",
+    "drogenbos",
+    "grimbergen",
+    "halle",
+    "kapelle-op-den-bos",
+    "kortenberg",
+    "kraainem",
+    "lennik",
+    "liedekerke",
+    "linkebeek",
+    "londerzeel",
+    "machelen",
+    "meise",
+    "merchtem",
+    "opwijk",
+    "pajottegem",
+    "pepingen",
+    "roosdaal",
+    "sint-genesius-rode",
+    "sint-pieters-leeuw",
+    "steenokkerzeel",
+    "ternat",
+    "vilvoorde",
+    "wemmel",
+    "wezembeek-oppem",
+    "zaventem",
+    "zemst"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Brandweerzone_Vlaams-Brabant_West",
+    "https://nl.wikipedia.org/wiki/Hulpverleningszone"
+   ]
+  },
+  {
+   "id": "hulpverlening-vlaamse-ardennen",
+   "type": "hulpverlening",
+   "naam": "Brandweerzone Vlaamse Ardennen",
+   "code": null,
+   "omschrijving": null,
+   "website": "https://bvlar.be/",
+   "leden": [
+    "brakel",
+    "herzele",
+    "horebeke",
+    "kluisbergen",
+    "kruisem",
+    "lierde",
+    "maarkedal",
+    "oudenaarde",
+    "ronse",
+    "sint-lievens-houtem",
+    "wortegem-petegem",
+    "zottegem",
+    "zwalm"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Hulpverleningszone_Vlaamse_Ardennen",
+    "https://nl.wikipedia.org/wiki/Hulpverleningszone"
+   ]
+  },
+  {
+   "id": "hulpverlening-centrum",
+   "type": "hulpverlening",
+   "naam": "Brandweerzone Centrum",
+   "code": null,
+   "omschrijving": null,
+   "website": "https://www.brandweerzonecentrum.be/",
+   "leden": [
+    "assenede",
+    "deinze",
+    "destelbergen",
+    "evergem",
+    "gavere",
+    "gent",
+    "laarne",
+    "lievegem",
+    "lochristi",
+    "merelbeke-melle",
+    "nazareth-de-pinte",
+    "oosterzele",
+    "sint-martens-latem",
+    "wetteren",
+    "zelzate",
+    "zulte"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Brandweerzone_Centrum",
+    "https://nl.wikipedia.org/wiki/Hulpverleningszone"
+   ]
+  },
+  {
+   "id": "hulpverlening-oost",
+   "type": "hulpverlening",
+   "naam": "Brandweerzone Oost",
+   "code": null,
+   "omschrijving": null,
+   "website": "https://oost.hulpverleningszone.be/",
+   "leden": [
+    "berlare",
+    "buggenhout",
+    "dendermonde",
+    "hamme",
+    "lebbeke",
+    "lokeren",
+    "wichelen",
+    "zele"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Hulpverleningszone_Oost",
+    "https://nl.wikipedia.org/wiki/Hulpverleningszone"
+   ]
+  },
+  {
+   "id": "hulpverlening-zuid-oost",
+   "type": "hulpverlening",
+   "naam": "Hulpverleningszone Zuid-Oost",
+   "code": null,
+   "omschrijving": "Laarne, Wetteren, Wichelen en Lierde stapten in 2025 over naar een andere zone.",
+   "website": "https://zuid-oost.hulpverleningszone.be/",
+   "leden": [
+    "aalst",
+    "denderleeuw",
+    "erpe-mere",
+    "geraardsbergen",
+    "haaltert",
+    "lede",
+    "ninove"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Hulpverleningszone_Zuid-Oost",
+    "https://nl.wikipedia.org/wiki/Hulpverleningszone"
+   ]
+  },
+  {
+   "id": "hulpverlening-waasland",
+   "type": "hulpverlening",
+   "naam": "Hulpverleningszone Waasland",
+   "code": null,
+   "omschrijving": "Zwijndrecht hoort hier sinds 2025 bij, door de fusie met Beveren en Kruibeke.",
+   "website": "https://www.hvzwaasland.be/",
+   "leden": [
+    "beveren-kruibeke-zwijndrecht",
+    "sint-gillis-waas",
+    "sint-niklaas",
+    "stekene",
+    "temse",
+    "waasmunster"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Hulpverleningszone_Waasland",
+    "https://nl.wikipedia.org/wiki/Hulpverleningszone"
+   ]
+  },
+  {
+   "id": "hulpverlening-meetjesland",
+   "type": "hulpverlening",
+   "naam": "Hulpverleningszone Meetjesland",
+   "code": null,
+   "omschrijving": null,
+   "website": "https://www.zonemeetjesland.be/",
+   "leden": [
+    "aalter",
+    "eeklo",
+    "kaprijke",
+    "maldegem",
+    "sint-laureins"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Hulpverleningszone_Meetjesland",
+    "https://nl.wikipedia.org/wiki/Hulpverleningszone"
+   ]
+  },
+  {
+   "id": "hulpverlening-zone-1",
+   "type": "hulpverlening",
+   "naam": "Hulpverleningszone Zone 1",
+   "code": null,
+   "omschrijving": null,
+   "website": "https://www.zone1.be/",
+   "leden": [
+    "beernem",
+    "blankenberge",
+    "bredene",
+    "brugge",
+    "damme",
+    "de-haan",
+    "gistel",
+    "ichtegem",
+    "jabbeke",
+    "knokke-heist",
+    "middelkerke",
+    "oostende",
+    "oostkamp",
+    "oudenburg",
+    "torhout",
+    "zedelgem",
+    "zuienkerke"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Hulpverleningszone_Zone_1",
+    "https://nl.wikipedia.org/wiki/Hulpverleningszone"
+   ]
+  },
+  {
+   "id": "hulpverlening-midwest",
+   "type": "hulpverlening",
+   "naam": "Hulpverleningszone Midwest",
+   "code": null,
+   "omschrijving": null,
+   "website": "https://www.zonemidwest.be",
+   "leden": [
+    "ardooie",
+    "dentergem",
+    "hooglede",
+    "ingelmunster",
+    "izegem",
+    "lichtervelde",
+    "moorslede",
+    "oostrozebeke",
+    "pittem",
+    "roeselare",
+    "staden",
+    "tielt",
+    "wingene"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Brandweerzone_Midwest",
+    "https://nl.wikipedia.org/wiki/Hulpverleningszone"
+   ]
+  },
+  {
+   "id": "hulpverlening-fluvia",
+   "type": "hulpverlening",
+   "naam": "Brandweer Fluvia",
+   "code": null,
+   "omschrijving": "Heette tot 2025 Hulpverleningszone Fluvia.",
+   "website": "https://www.brandweerfluvia.be/",
+   "leden": [
+    "anzegem",
+    "avelgem",
+    "deerlijk",
+    "harelbeke",
+    "kortrijk",
+    "kuurne",
+    "ledegem",
+    "lendelede",
+    "menen",
+    "spiere-helkijn",
+    "waregem",
+    "wevelgem",
+    "wielsbeke",
+    "zwevegem"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Brandweer_Fluvia",
+    "https://nl.wikipedia.org/wiki/Hulpverleningszone"
+   ]
+  },
+  {
+   "id": "hulpverlening-westhoek",
+   "type": "hulpverlening",
+   "naam": "Brandweer Westhoek",
+   "code": null,
+   "omschrijving": null,
+   "website": "https://brandweerwesthoek.be/",
+   "leden": [
+    "alveringem",
+    "de-panne",
+    "diksmuide",
+    "heuvelland",
+    "houthulst",
+    "ieper",
+    "koekelare",
+    "koksijde",
+    "kortemark",
+    "langemark-poelkapelle",
+    "lo-reninge",
+    "mesen",
+    "nieuwpoort",
+    "poperinge",
+    "veurne",
+    "vleteren",
+    "wervik",
+    "zonnebeke"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Brandweer_Westhoek",
+    "https://nl.wikipedia.org/wiki/Hulpverleningszone"
+   ]
+  },
+  {
+   "id": "vervoer-dender",
+   "type": "vervoer",
+   "naam": "Vervoerregio Dender",
+   "code": null,
+   "omschrijving": "Heette tot mei 2025 Vervoerregio Aalst.",
+   "website": null,
+   "leden": [
+    "aalst",
+    "berlare",
+    "denderleeuw",
+    "dendermonde",
+    "erpe-mere",
+    "haaltert",
+    "hamme",
+    "lebbeke",
+    "lede",
+    "ninove",
+    "wichelen"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.ctfassets.net/32fmeyn9t08i/1tsgVCMdcmzmMuBw2C02Gf/7f349f7cf1287178bd3600e3759cd088/Overzicht_gemeenten_met_VVR_20250601.pdf",
+    "https://www.rotselaar.be/sites/default/files/vervoerregio_leuven_start_vervoerregios.pdf",
+    "https://www.vlaanderen.be/mobiliteitsprofessionals/personenvervoer/basisbereikbaarheid/mobiliteitsuitdagingen-regionaal-aanpakken/vervoerregios/vervoerregio-dender/over-de-vervoerregio-dender"
+   ]
+  },
+  {
+   "id": "vervoer-antwerpen",
+   "type": "vervoer",
+   "naam": "Vervoerregio Antwerpen",
+   "code": null,
+   "omschrijving": "Beveren-Kruibeke-Zwijndrecht hoort hier op eigen vraag bij, terwijl Kruibeke voor de fusie in de vervoerregio Waasland zat.",
+   "website": null,
+   "leden": [
+    "aartselaar",
+    "antwerpen",
+    "beveren-kruibeke-zwijndrecht",
+    "boechout",
+    "boom",
+    "brasschaat",
+    "brecht",
+    "edegem",
+    "essen",
+    "hemiksem",
+    "hove",
+    "kalmthout",
+    "kapellen",
+    "kontich",
+    "lier",
+    "lint",
+    "malle",
+    "mortsel",
+    "niel",
+    "ranst",
+    "rumst",
+    "schelle",
+    "schilde",
+    "schoten",
+    "stabroek",
+    "wijnegem",
+    "wommelgem",
+    "wuustwezel",
+    "zandhoven",
+    "zoersel"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.ctfassets.net/32fmeyn9t08i/1tsgVCMdcmzmMuBw2C02Gf/7f349f7cf1287178bd3600e3759cd088/Overzicht_gemeenten_met_VVR_20250601.pdf",
+    "https://www.rotselaar.be/sites/default/files/vervoerregio_leuven_start_vervoerregios.pdf",
+    "https://www.vlaanderen.be/Decision/695BBCC0CE70B62F29946F97"
+   ]
+  },
+  {
+   "id": "vervoer-brugge",
+   "type": "vervoer",
+   "naam": "Vervoerregio Brugge",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "beernem",
+    "blankenberge",
+    "brugge",
+    "damme",
+    "jabbeke",
+    "knokke-heist",
+    "oostkamp",
+    "zedelgem",
+    "zuienkerke"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.ctfassets.net/32fmeyn9t08i/1tsgVCMdcmzmMuBw2C02Gf/7f349f7cf1287178bd3600e3759cd088/Overzicht_gemeenten_met_VVR_20250601.pdf",
+    "https://www.rotselaar.be/sites/default/files/vervoerregio_leuven_start_vervoerregios.pdf"
+   ]
+  },
+  {
+   "id": "vervoer-gent",
+   "type": "vervoer",
+   "naam": "Vervoerregio Gent",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "aalter",
+    "assenede",
+    "deinze",
+    "destelbergen",
+    "eeklo",
+    "evergem",
+    "gavere",
+    "gent",
+    "kaprijke",
+    "laarne",
+    "lievegem",
+    "lochristi",
+    "maldegem",
+    "merelbeke-melle",
+    "nazareth-de-pinte",
+    "sint-laureins",
+    "sint-martens-latem",
+    "wetteren",
+    "zelzate",
+    "zulte"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.ctfassets.net/32fmeyn9t08i/1tsgVCMdcmzmMuBw2C02Gf/7f349f7cf1287178bd3600e3759cd088/Overzicht_gemeenten_met_VVR_20250601.pdf",
+    "https://www.rotselaar.be/sites/default/files/vervoerregio_leuven_start_vervoerregios.pdf"
+   ]
+  },
+  {
+   "id": "vervoer-kempen",
+   "type": "vervoer",
+   "naam": "Vervoerregio Kempen",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "arendonk",
+    "baarle-hertog",
+    "balen",
+    "beerse",
+    "dessel",
+    "geel",
+    "grobbendonk",
+    "herentals",
+    "herenthout",
+    "herselt",
+    "hoogstraten",
+    "hulshout",
+    "kasterlee",
+    "laakdal",
+    "lille",
+    "meerhout",
+    "merksplas",
+    "mol",
+    "nijlen",
+    "olen",
+    "oud-turnhout",
+    "ravels",
+    "retie",
+    "rijkevorsel",
+    "turnhout",
+    "vorselaar",
+    "vosselaar",
+    "westerlo"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.ctfassets.net/32fmeyn9t08i/1tsgVCMdcmzmMuBw2C02Gf/7f349f7cf1287178bd3600e3759cd088/Overzicht_gemeenten_met_VVR_20250601.pdf",
+    "https://www.rotselaar.be/sites/default/files/vervoerregio_leuven_start_vervoerregios.pdf"
+   ]
+  },
+  {
+   "id": "vervoer-kortrijk",
+   "type": "vervoer",
+   "naam": "Vervoerregio Kortrijk",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "anzegem",
+    "avelgem",
+    "deerlijk",
+    "harelbeke",
+    "kortrijk",
+    "kuurne",
+    "lendelede",
+    "menen",
+    "spiere-helkijn",
+    "waregem",
+    "wervik",
+    "wevelgem",
+    "zwevegem"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.ctfassets.net/32fmeyn9t08i/1tsgVCMdcmzmMuBw2C02Gf/7f349f7cf1287178bd3600e3759cd088/Overzicht_gemeenten_met_VVR_20250601.pdf",
+    "https://www.rotselaar.be/sites/default/files/vervoerregio_leuven_start_vervoerregios.pdf",
+    "https://www.kenniswest.be/publicatie/visienota-vervoerregio-kortrijk/186600"
+   ]
+  },
+  {
+   "id": "vervoer-leuven",
+   "type": "vervoer",
+   "naam": "Vervoerregio Leuven",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "aarschot",
+    "begijnendijk",
+    "bekkevoort",
+    "bertem",
+    "bierbeek",
+    "boutersem",
+    "diest",
+    "geetbets",
+    "glabbeek",
+    "haacht",
+    "herent",
+    "hoegaarden",
+    "hoeilaart",
+    "holsbeek",
+    "huldenberg",
+    "keerbergen",
+    "kortenaken",
+    "kortenberg",
+    "landen",
+    "leuven",
+    "linter",
+    "lubbeek",
+    "oud-heverlee",
+    "overijse",
+    "rotselaar",
+    "scherpenheuvel-zichem",
+    "tervuren",
+    "tielt-winge",
+    "tienen",
+    "tremelo",
+    "zoutleeuw"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.ctfassets.net/32fmeyn9t08i/1tsgVCMdcmzmMuBw2C02Gf/7f349f7cf1287178bd3600e3759cd088/Overzicht_gemeenten_met_VVR_20250601.pdf",
+    "https://www.rotselaar.be/sites/default/files/vervoerregio_leuven_start_vervoerregios.pdf"
+   ]
+  },
+  {
+   "id": "vervoer-limburg",
+   "type": "vervoer",
+   "naam": "Vervoerregio Limburg",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "alken",
+    "as",
+    "beringen",
+    "bilzen-hoeselt",
+    "bocholt",
+    "bree",
+    "diepenbeek",
+    "dilsen-stokkem",
+    "genk",
+    "gingelom",
+    "halen",
+    "hamont-achel",
+    "hasselt",
+    "hechtel-eksel",
+    "heers",
+    "herk-de-stad",
+    "herstappe",
+    "heusden-zolder",
+    "houthalen-helchteren",
+    "kinrooi",
+    "lanaken",
+    "leopoldsburg",
+    "lommel",
+    "lummen",
+    "maaseik",
+    "maasmechelen",
+    "nieuwerkerken",
+    "oudsbergen",
+    "peer",
+    "pelt",
+    "riemst",
+    "sint-truiden",
+    "tessenderlo-ham",
+    "tongeren-borgloon",
+    "voeren",
+    "wellen",
+    "zonhoven",
+    "zutendaal"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.ctfassets.net/32fmeyn9t08i/1tsgVCMdcmzmMuBw2C02Gf/7f349f7cf1287178bd3600e3759cd088/Overzicht_gemeenten_met_VVR_20250601.pdf",
+    "https://www.rotselaar.be/sites/default/files/vervoerregio_leuven_start_vervoerregios.pdf"
+   ]
+  },
+  {
+   "id": "vervoer-mechelen",
+   "type": "vervoer",
+   "naam": "Vervoerregio Mechelen",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "berlaar",
+    "bonheiden",
+    "boortmeerbeek",
+    "bornem",
+    "duffel",
+    "heist-op-den-berg",
+    "kapelle-op-den-bos",
+    "mechelen",
+    "putte",
+    "puurs-sint-amands",
+    "sint-katelijne-waver",
+    "willebroek"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.ctfassets.net/32fmeyn9t08i/1tsgVCMdcmzmMuBw2C02Gf/7f349f7cf1287178bd3600e3759cd088/Overzicht_gemeenten_met_VVR_20250601.pdf",
+    "https://www.rotselaar.be/sites/default/files/vervoerregio_leuven_start_vervoerregios.pdf"
+   ]
+  },
+  {
+   "id": "vervoer-midwest",
+   "type": "vervoer",
+   "naam": "Vervoerregio Midwest",
+   "code": null,
+   "omschrijving": "Heette vroeger Vervoerregio Roeselare.",
+   "website": null,
+   "leden": [
+    "ardooie",
+    "dentergem",
+    "hooglede",
+    "ingelmunster",
+    "izegem",
+    "ledegem",
+    "lichtervelde",
+    "moorslede",
+    "oostrozebeke",
+    "pittem",
+    "roeselare",
+    "staden",
+    "tielt",
+    "torhout",
+    "wielsbeke",
+    "wingene"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.ctfassets.net/32fmeyn9t08i/1tsgVCMdcmzmMuBw2C02Gf/7f349f7cf1287178bd3600e3759cd088/Overzicht_gemeenten_met_VVR_20250601.pdf",
+    "https://www.rotselaar.be/sites/default/files/vervoerregio_leuven_start_vervoerregios.pdf",
+    "https://www.kenniswest.be/publicatie/vervoerregio-midwest-openbaar-vervoerplan-2021/186568"
+   ]
+  },
+  {
+   "id": "vervoer-oostende",
+   "type": "vervoer",
+   "naam": "Vervoerregio Oostende",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "bredene",
+    "de-haan",
+    "gistel",
+    "ichtegem",
+    "koksijde",
+    "middelkerke",
+    "nieuwpoort",
+    "oostende",
+    "oudenburg"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.ctfassets.net/32fmeyn9t08i/1tsgVCMdcmzmMuBw2C02Gf/7f349f7cf1287178bd3600e3759cd088/Overzicht_gemeenten_met_VVR_20250601.pdf",
+    "https://www.rotselaar.be/sites/default/files/vervoerregio_leuven_start_vervoerregios.pdf"
+   ]
+  },
+  {
+   "id": "vervoer-vlaamse-ardennen",
+   "type": "vervoer",
+   "naam": "Vervoerregio Vlaamse Ardennen",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "brakel",
+    "geraardsbergen",
+    "herzele",
+    "horebeke",
+    "kluisbergen",
+    "kruisem",
+    "lierde",
+    "maarkedal",
+    "oosterzele",
+    "oudenaarde",
+    "ronse",
+    "sint-lievens-houtem",
+    "wortegem-petegem",
+    "zottegem",
+    "zwalm"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.ctfassets.net/32fmeyn9t08i/1tsgVCMdcmzmMuBw2C02Gf/7f349f7cf1287178bd3600e3759cd088/Overzicht_gemeenten_met_VVR_20250601.pdf",
+    "https://www.rotselaar.be/sites/default/files/vervoerregio_leuven_start_vervoerregios.pdf"
+   ]
+  },
+  {
+   "id": "vervoer-vlaamse-rand",
+   "type": "vervoer",
+   "naam": "Vervoerregio Vlaamse Rand",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "affligem",
+    "asse",
+    "beersel",
+    "bever",
+    "buggenhout",
+    "dilbeek",
+    "drogenbos",
+    "grimbergen",
+    "halle",
+    "kampenhout",
+    "kraainem",
+    "lennik",
+    "liedekerke",
+    "linkebeek",
+    "londerzeel",
+    "machelen",
+    "meise",
+    "merchtem",
+    "opwijk",
+    "pajottegem",
+    "pepingen",
+    "roosdaal",
+    "sint-genesius-rode",
+    "sint-pieters-leeuw",
+    "steenokkerzeel",
+    "ternat",
+    "vilvoorde",
+    "wemmel",
+    "wezembeek-oppem",
+    "zaventem",
+    "zemst"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.ctfassets.net/32fmeyn9t08i/1tsgVCMdcmzmMuBw2C02Gf/7f349f7cf1287178bd3600e3759cd088/Overzicht_gemeenten_met_VVR_20250601.pdf",
+    "https://www.rotselaar.be/sites/default/files/vervoerregio_leuven_start_vervoerregios.pdf"
+   ]
+  },
+  {
+   "id": "vervoer-waasland",
+   "type": "vervoer",
+   "naam": "Vervoerregio Waasland",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "lokeren",
+    "sint-gillis-waas",
+    "sint-niklaas",
+    "stekene",
+    "temse",
+    "waasmunster",
+    "zele"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.ctfassets.net/32fmeyn9t08i/1tsgVCMdcmzmMuBw2C02Gf/7f349f7cf1287178bd3600e3759cd088/Overzicht_gemeenten_met_VVR_20250601.pdf",
+    "https://www.rotselaar.be/sites/default/files/vervoerregio_leuven_start_vervoerregios.pdf"
+   ]
+  },
+  {
+   "id": "vervoer-westhoek",
+   "type": "vervoer",
+   "naam": "Vervoerregio Westhoek",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "alveringem",
+    "de-panne",
+    "diksmuide",
+    "heuvelland",
+    "houthulst",
+    "ieper",
+    "koekelare",
+    "kortemark",
+    "langemark-poelkapelle",
+    "lo-reninge",
+    "mesen",
+    "poperinge",
+    "veurne",
+    "vleteren",
+    "zonnebeke"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.ctfassets.net/32fmeyn9t08i/1tsgVCMdcmzmMuBw2C02Gf/7f349f7cf1287178bd3600e3759cd088/Overzicht_gemeenten_met_VVR_20250601.pdf",
+    "https://www.rotselaar.be/sites/default/files/vervoerregio_leuven_start_vervoerregios.pdf",
+    "https://www.kenniswest.be/publicatie/vervoerregio-westhoek-openbaar-vervoerplan-2021/186560"
+   ]
+  },
+  {
+   "id": "eerstelijn-kemp-en-duin",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Kemp en Duin",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "as",
+    "bree",
+    "genk",
+    "oudsbergen",
+    "zutendaal"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://codex.vlaanderen.be/PrintDocument.ashx?id=1032274&datum=2025-01-01&geannoteerd=false&print=true"
+   ]
+  },
+  {
+   "id": "eerstelijn-maasland",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Maasland",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "dilsen-stokkem",
+    "kinrooi",
+    "lanaken",
+    "maaseik",
+    "maasmechelen"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://codex.vlaanderen.be/PrintDocument.ashx?id=1032274&datum=2025-01-01&geannoteerd=false&print=true"
+   ]
+  },
+  {
+   "id": "eerstelijn-herkenrode",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Herkenrode",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "alken",
+    "diepenbeek",
+    "hasselt",
+    "herk-de-stad",
+    "zonhoven"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://codex.vlaanderen.be/PrintDocument.ashx?id=1032274&datum=2025-01-01&geannoteerd=false&print=true",
+    "https://www.vivel.be/en/nieuws/nieuwe-fusies-lokale-besturen-en-impact-op-eerstelijnszones/"
+   ]
+  },
+  {
+   "id": "eerstelijn-zolim",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone ZOLim",
+   "code": null,
+   "omschrijving": "Zone Zuid-Oost-Limburg.",
+   "website": null,
+   "leden": [
+    "bilzen-hoeselt",
+    "herstappe",
+    "riemst",
+    "tongeren-borgloon",
+    "voeren"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://codex.vlaanderen.be/PrintDocument.ashx?id=1032274&datum=2025-01-01&geannoteerd=false&print=true",
+    "https://www.vivel.be/en/nieuws/nieuwe-fusies-lokale-besturen-en-impact-op-eerstelijnszones/"
+   ]
+  },
+  {
+   "id": "eerstelijn-midwestlim",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone MidWestLim",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "halen",
+    "heusden-zolder",
+    "houthalen-helchteren",
+    "lummen"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://codex.vlaanderen.be/PrintDocument.ashx?id=1032274&datum=2025-01-01&geannoteerd=false&print=true"
+   ]
+  },
+  {
+   "id": "eerstelijn-noord-limburg",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Noord-Limburg",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "bocholt",
+    "hamont-achel",
+    "hechtel-eksel",
+    "lommel",
+    "peer",
+    "pelt"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://codex.vlaanderen.be/PrintDocument.ashx?id=1032274&datum=2025-01-01&geannoteerd=false&print=true"
+   ]
+  },
+  {
+   "id": "eerstelijn-haspengouw",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Haspengouw",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "gingelom",
+    "heers",
+    "nieuwerkerken",
+    "sint-truiden",
+    "wellen"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://codex.vlaanderen.be/PrintDocument.ashx?id=1032274&datum=2025-01-01&geannoteerd=false&print=true"
+   ]
+  },
+  {
+   "id": "eerstelijn-west-limburg",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone West-Limburg",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "beringen",
+    "leopoldsburg",
+    "tessenderlo-ham"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://codex.vlaanderen.be/PrintDocument.ashx?id=1032274&datum=2025-01-01&geannoteerd=false&print=true"
+   ]
+  },
+  {
+   "id": "eerstelijn-rupelaar",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone RupeLaar",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "aartselaar",
+    "boom",
+    "hemiksem",
+    "niel",
+    "rumst",
+    "schelle"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://codex.vlaanderen.be/PrintDocument.ashx?id=1032274&datum=2025-01-01&geannoteerd=false&print=true"
+   ]
+  },
+  {
+   "id": "eerstelijn-klein-brabant-vaartland",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Klein-Brabant Vaartland",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "bornem",
+    "puurs-sint-amands",
+    "willebroek"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://codex.vlaanderen.be/PrintDocument.ashx?id=1032274&datum=2025-01-01&geannoteerd=false&print=true"
+   ]
+  },
+  {
+   "id": "eerstelijn-zora",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone ZORA",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "boechout",
+    "edegem",
+    "hove",
+    "kontich",
+    "lint",
+    "mortsel"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://codex.vlaanderen.be/PrintDocument.ashx?id=1032274&datum=2025-01-01&geannoteerd=false&print=true"
+   ]
+  },
+  {
+   "id": "eerstelijn-voorkempen",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Voorkempen",
+   "code": null,
+   "omschrijving": "Ranst stapte in 2025 over vanuit de zone Pallieterland.",
+   "website": null,
+   "leden": [
+    "brecht",
+    "malle",
+    "ranst",
+    "schilde",
+    "wijnegem",
+    "zandhoven",
+    "zoersel"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://codex.vlaanderen.be/PrintDocument.ashx?id=1032274&datum=2025-01-01&geannoteerd=false&print=true",
+    "https://www.vivel.be/en/nieuws/nieuwe-fusies-lokale-besturen-en-impact-op-eerstelijnszones/"
+   ]
+  },
+  {
+   "id": "eerstelijn-noorderkempen",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Noorderkempen",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "brasschaat",
+    "essen",
+    "kalmthout",
+    "kapellen",
+    "wuustwezel"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://codex.vlaanderen.be/PrintDocument.ashx?id=1032274&datum=2025-01-01&geannoteerd=false&print=true"
+   ]
+  },
+  {
+   "id": "eerstelijn-antwerpen-centrum",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Antwerpen-Centrum",
+   "code": null,
+   "omschrijving": "Deel van Antwerpen: 2000, 2018, 2060, Berchem en Linkeroever.",
+   "website": null,
+   "leden": [
+    "antwerpen"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://codex.vlaanderen.be/PrintDocument.ashx?id=1032274&datum=2025-01-01&geannoteerd=false&print=true"
+   ]
+  },
+  {
+   "id": "eerstelijn-noord-antwerpen",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Noord Antwerpen",
+   "code": null,
+   "omschrijving": "Omvat van Antwerpen enkel Merksem, Ekeren, Luchtbal (2030) en Berendrecht-Zandvliet-Lillo.",
+   "website": null,
+   "leden": [
+    "antwerpen",
+    "schoten",
+    "stabroek"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://codex.vlaanderen.be/PrintDocument.ashx?id=1032274&datum=2025-01-01&geannoteerd=false&print=true"
+   ]
+  },
+  {
+   "id": "eerstelijn-antwerpen-oost",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Antwerpen Oost",
+   "code": null,
+   "omschrijving": "Omvat van Antwerpen enkel Deurne, Borgerhout en Borsbeek.",
+   "website": null,
+   "leden": [
+    "antwerpen",
+    "wommelgem"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://codex.vlaanderen.be/PrintDocument.ashx?id=1032274&datum=2025-01-01&geannoteerd=false&print=true",
+    "https://www.eerstelijnszone.be/zones"
+   ]
+  },
+  {
+   "id": "eerstelijn-antwerpen-zuid",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Antwerpen Zuid",
+   "code": null,
+   "omschrijving": "Deel van Antwerpen: Kiel (2020), Hoboken en Wilrijk.",
+   "website": null,
+   "leden": [
+    "antwerpen"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://www.eerstelijnszone.be/zones",
+    "https://www.vivel.be/wp-content/uploads/2022/02/Zorgraden-versie-februari-2022-1.pdf"
+   ]
+  },
+  {
+   "id": "eerstelijn-mechelen-katelijne",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Mechelen-Katelijne",
+   "code": null,
+   "omschrijving": "Ledenlijst uit overzichten van 2022; niet bevestigd in een recentere bron.",
+   "website": null,
+   "leden": [
+    "mechelen",
+    "sint-katelijne-waver"
+   ],
+   "volledig": false,
+   "bronnen": [
+    "https://www.vivel.be/wp-content/uploads/2022/02/Zorgraden-versie-februari-2022-1.pdf",
+    "https://www.zorg-en-gezondheid.be/sites/default/files/2022-04/BVR%20zorgraden.pdf"
+   ]
+  },
+  {
+   "id": "eerstelijn-bonstato",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Bonstato",
+   "code": null,
+   "omschrijving": "Ledenlijst uit overzichten van 2022; niet bevestigd in een recentere bron.",
+   "website": null,
+   "leden": [
+    "bonheiden",
+    "heist-op-den-berg",
+    "putte"
+   ],
+   "volledig": false,
+   "bronnen": [
+    "https://www.vivel.be/wp-content/uploads/2022/02/Zorgraden-versie-februari-2022-1.pdf",
+    "https://www.zorg-en-gezondheid.be/sites/default/files/2022-04/BVR%20zorgraden.pdf"
+   ]
+  },
+  {
+   "id": "eerstelijn-pallieterland",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Pallieterland",
+   "code": null,
+   "omschrijving": null,
+   "website": "https://www.eerstelijnszone.be/wie-zijn-we-0",
+   "leden": [
+    "berlaar",
+    "duffel",
+    "lier",
+    "nijlen"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://www.eerstelijnszone.be/wie-zijn-we-0",
+    "https://www.vivel.be/en/nieuws/nieuwe-fusies-lokale-besturen-en-impact-op-eerstelijnszones/"
+   ]
+  },
+  {
+   "id": "eerstelijn-middenkempen",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Middenkempen",
+   "code": null,
+   "omschrijving": null,
+   "website": "https://www.eerstelijnszone.be/eerstelijnszone-middenkempen",
+   "leden": [
+    "grobbendonk",
+    "herentals",
+    "herenthout",
+    "kasterlee",
+    "lille",
+    "olen",
+    "vorselaar"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://www.eerstelijnszone.be/eerstelijnszone-middenkempen",
+    "https://www.vivel.be/wp-content/uploads/2022/02/Zorgraden-versie-februari-2022-1.pdf"
+   ]
+  },
+  {
+   "id": "eerstelijn-zuiderkempen",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Zuiderkempen",
+   "code": null,
+   "omschrijving": null,
+   "website": "https://www.eerstelijnszone.be/eerstelijnszone-zuiderkempen",
+   "leden": [
+    "geel",
+    "herselt",
+    "hulshout",
+    "laakdal",
+    "meerhout",
+    "westerlo"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://www.eerstelijnszone.be/eerstelijnszone-zuiderkempen",
+    "https://www.vivel.be/wp-content/uploads/2022/02/Zorgraden-versie-februari-2022-1.pdf"
+   ]
+  },
+  {
+   "id": "eerstelijn-baldemore",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Baldemore",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "balen",
+    "dessel",
+    "mol",
+    "retie"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://www.eerstelijnszone.be/zones",
+    "https://www.vivel.be/wp-content/uploads/2022/02/Zorgraden-versie-februari-2022-1.pdf"
+   ]
+  },
+  {
+   "id": "eerstelijn-kempenland",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Kempenland",
+   "code": null,
+   "omschrijving": null,
+   "website": "https://eerstelijnszone.be/over-eerstelijnszone-kempenland",
+   "leden": [
+    "arendonk",
+    "baarle-hertog",
+    "beerse",
+    "hoogstraten",
+    "merksplas",
+    "oud-turnhout",
+    "ravels",
+    "rijkevorsel",
+    "turnhout",
+    "vosselaar"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://eerstelijnszone.be/over-eerstelijnszone-kempenland",
+    "https://www.vivel.be/wp-content/uploads/2022/02/Zorgraden-versie-februari-2022-1.pdf"
+   ]
+  },
+  {
+   "id": "eerstelijn-waasland-noord-oost",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Waasland Noord-Oost",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "beveren-kruibeke-zwijndrecht",
+    "sint-gillis-waas",
+    "stekene"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://codex.vlaanderen.be/PrintDocument.ashx?id=1032274&datum=2025-01-01&geannoteerd=false&print=true"
+   ]
+  },
+  {
+   "id": "eerstelijn-dender",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Dender",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "berlare",
+    "buggenhout",
+    "dendermonde",
+    "hamme",
+    "lebbeke",
+    "zele"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://codex.vlaanderen.be/PrintDocument.ashx?id=1032274&datum=2025-01-01&geannoteerd=false&print=true"
+   ]
+  },
+  {
+   "id": "eerstelijn-scheldekracht",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Scheldekracht",
+   "code": null,
+   "omschrijving": null,
+   "website": "https://www.eerstelijnszone.be/eerstelijnszone-scheldekracht",
+   "leden": [
+    "destelbergen",
+    "laarne",
+    "lochristi",
+    "merelbeke-melle",
+    "wetteren",
+    "wichelen"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://codex.vlaanderen.be/PrintDocument.ashx?id=1032274&datum=2025-01-01&geannoteerd=false&print=true",
+    "https://www.eerstelijnszone.be/eerstelijnszone-scheldekracht"
+   ]
+  },
+  {
+   "id": "eerstelijn-gent",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Gent",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "gent"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://codex.vlaanderen.be/PrintDocument.ashx?id=1032274&datum=2025-01-01&geannoteerd=false&print=true"
+   ]
+  },
+  {
+   "id": "eerstelijn-waasland-zuid-west",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Waasland Zuid-West",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "lokeren",
+    "sint-niklaas",
+    "temse",
+    "waasmunster"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://codex.vlaanderen.be/PrintDocument.ashx?id=1032274&datum=2025-01-01&geannoteerd=false&print=true"
+   ]
+  },
+  {
+   "id": "eerstelijn-vlaamse-ardennen",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Vlaamse Ardennen",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "gavere",
+    "horebeke",
+    "kluisbergen",
+    "kruisem",
+    "maarkedal",
+    "oudenaarde",
+    "ronse",
+    "wortegem-petegem",
+    "zwalm"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://codex.vlaanderen.be/PrintDocument.ashx?id=1032274&datum=2025-01-01&geannoteerd=false&print=true"
+   ]
+  },
+  {
+   "id": "eerstelijn-west-meetjesland",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone West-Meetjesland",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "aalter",
+    "lievegem",
+    "maldegem"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://codex.vlaanderen.be/PrintDocument.ashx?id=1032274&datum=2025-01-01&geannoteerd=false&print=true"
+   ]
+  },
+  {
+   "id": "eerstelijn-oost-meetjesland",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Oost-Meetjesland",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "assenede",
+    "eeklo",
+    "evergem",
+    "kaprijke",
+    "sint-laureins",
+    "zelzate"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://codex.vlaanderen.be/PrintDocument.ashx?id=1032274&datum=2025-01-01&geannoteerd=false&print=true"
+   ]
+  },
+  {
+   "id": "eerstelijn-regio-aalst",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Regio Aalst",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "aalst",
+    "denderleeuw",
+    "erpe-mere",
+    "haaltert",
+    "lede"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://codex.vlaanderen.be/PrintDocument.ashx?id=1032274&datum=2025-01-01&geannoteerd=false&print=true"
+   ]
+  },
+  {
+   "id": "eerstelijn-dender-zuid",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Dender Zuid",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "geraardsbergen",
+    "ninove"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://codex.vlaanderen.be/PrintDocument.ashx?id=1032274&datum=2025-01-01&geannoteerd=false&print=true"
+   ]
+  },
+  {
+   "id": "eerstelijn-panacea",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Panacea",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "brakel",
+    "herzele",
+    "lierde",
+    "oosterzele",
+    "sint-lievens-houtem",
+    "zottegem"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://codex.vlaanderen.be/PrintDocument.ashx?id=1032274&datum=2025-01-01&geannoteerd=false&print=true"
+   ]
+  },
+  {
+   "id": "eerstelijn-schelde-en-leie",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Schelde en Leie",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "deinze",
+    "nazareth-de-pinte",
+    "sint-martens-latem",
+    "zulte"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://codex.vlaanderen.be/PrintDocument.ashx?id=1032274&datum=2025-01-01&geannoteerd=false&print=true"
+   ]
+  },
+  {
+   "id": "eerstelijn-westkust-polder",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Westkust & Polder",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "alveringem",
+    "de-panne",
+    "diksmuide",
+    "koksijde",
+    "nieuwpoort",
+    "veurne"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://codex.vlaanderen.be/PrintDocument.ashx?id=1032274&datum=2025-01-01&geannoteerd=false&print=true"
+   ]
+  },
+  {
+   "id": "eerstelijn-rits",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone RITS",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "dentergem",
+    "ingelmunster",
+    "izegem",
+    "lendelede",
+    "oostrozebeke",
+    "pittem",
+    "tielt",
+    "wingene"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://codex.vlaanderen.be/PrintDocument.ashx?id=1032274&datum=2025-01-01&geannoteerd=false&print=true"
+   ]
+  },
+  {
+   "id": "eerstelijn-westhoek",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Westhoek",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "heuvelland",
+    "houthulst",
+    "ieper",
+    "langemark-poelkapelle",
+    "lo-reninge",
+    "mesen",
+    "poperinge",
+    "vleteren",
+    "zonnebeke"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://codex.vlaanderen.be/PrintDocument.ashx?id=1032274&datum=2025-01-01&geannoteerd=false&print=true"
+   ]
+  },
+  {
+   "id": "eerstelijn-middenkust",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Middenkust",
+   "code": null,
+   "omschrijving": "Middelkerke en De Haan kwamen er in 2025 bij.",
+   "website": null,
+   "leden": [
+    "bredene",
+    "de-haan",
+    "middelkerke",
+    "oostende"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://codex.vlaanderen.be/PrintDocument.ashx?id=1032274&datum=2025-01-01&geannoteerd=false&print=true",
+    "https://www.vivel.be/en/nieuws/nieuwe-fusies-lokale-besturen-en-impact-op-eerstelijnszones/"
+   ]
+  },
+  {
+   "id": "eerstelijn-oostkust",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Oostkust",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "blankenberge",
+    "damme",
+    "knokke-heist",
+    "zuienkerke"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://codex.vlaanderen.be/PrintDocument.ashx?id=1032274&datum=2025-01-01&geannoteerd=false&print=true"
+   ]
+  },
+  {
+   "id": "eerstelijn-midden-wvl",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Midden WVL",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "ardooie",
+    "hooglede",
+    "ledegem",
+    "lichtervelde",
+    "moorslede",
+    "roeselare",
+    "staden"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://codex.vlaanderen.be/PrintDocument.ashx?id=1032274&datum=2025-01-01&geannoteerd=false&print=true"
+   ]
+  },
+  {
+   "id": "eerstelijn-brugge",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Brugge",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "brugge"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://codex.vlaanderen.be/PrintDocument.ashx?id=1032274&datum=2025-01-01&geannoteerd=false&print=true"
+   ]
+  },
+  {
+   "id": "eerstelijn-kortrijk-kuurne-harelbeke",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Kortrijk-Kuurne-Harelbeke",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "harelbeke",
+    "kortrijk",
+    "kuurne"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://codex.vlaanderen.be/PrintDocument.ashx?id=1032274&datum=2025-01-01&geannoteerd=false&print=true"
+   ]
+  },
+  {
+   "id": "eerstelijn-regio-menen",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Regio Menen",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "menen",
+    "wervik",
+    "wevelgem"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://codex.vlaanderen.be/PrintDocument.ashx?id=1032274&datum=2025-01-01&geannoteerd=false&print=true"
+   ]
+  },
+  {
+   "id": "eerstelijn-regio-waregem",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Regio Waregem",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "anzegem",
+    "avelgem",
+    "deerlijk",
+    "spiere-helkijn",
+    "waregem",
+    "wielsbeke",
+    "zwevegem"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://codex.vlaanderen.be/PrintDocument.ashx?id=1032274&datum=2025-01-01&geannoteerd=false&print=true"
+   ]
+  },
+  {
+   "id": "eerstelijn-we40",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone WE40",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "beernem",
+    "jabbeke",
+    "oostkamp",
+    "zedelgem"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://codex.vlaanderen.be/PrintDocument.ashx?id=1032274&datum=2025-01-01&geannoteerd=false&print=true"
+   ]
+  },
+  {
+   "id": "eerstelijn-houtland-en-polder",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Houtland en Polder",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "gistel",
+    "ichtegem",
+    "koekelare",
+    "kortemark",
+    "oudenburg",
+    "torhout"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://codex.vlaanderen.be/PrintDocument.ashx?id=1032274&datum=2025-01-01&geannoteerd=false&print=true"
+   ]
+  },
+  {
+   "id": "eerstelijn-leuven",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Leuven",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "leuven"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://codex.vlaanderen.be/PrintDocument.ashx?id=1032274&datum=2025-01-01&geannoteerd=false&print=true"
+   ]
+  },
+  {
+   "id": "eerstelijn-zuidoost-hageland",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Zuidoost Hageland",
+   "code": null,
+   "omschrijving": null,
+   "website": "https://www.eerstelijnszone.be/elzoh",
+   "leden": [
+    "boutersem",
+    "geetbets",
+    "glabbeek",
+    "hoegaarden",
+    "kortenaken",
+    "landen",
+    "linter",
+    "tienen",
+    "zoutleeuw"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://www.eerstelijnszone.be/elzoh"
+   ]
+  },
+  {
+   "id": "eerstelijn-amalo",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone AMALO",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "affligem",
+    "asse",
+    "liedekerke",
+    "merchtem",
+    "opwijk"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://www.eerstelijnszone.be/zones",
+    "https://www.vivel.be/wp-content/uploads/2022/02/Zorgraden-versie-februari-2022-1.pdf"
+   ]
+  },
+  {
+   "id": "eerstelijn-pajottenland",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Pajottenland",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "bever",
+    "dilbeek",
+    "lennik",
+    "pajottegem",
+    "roosdaal",
+    "ternat"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://www.eerstelijnszone.be/zones",
+    "https://www.vivel.be/wp-content/uploads/2022/02/Zorgraden-versie-februari-2022-1.pdf"
+   ]
+  },
+  {
+   "id": "eerstelijn-regio-grimbergen",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Regio Grimbergen",
+   "code": null,
+   "omschrijving": null,
+   "website": "https://www.eerstelijnszone.be/eerstelijnszone-regio-grimbergen",
+   "leden": [
+    "grimbergen",
+    "kapelle-op-den-bos",
+    "londerzeel",
+    "meise",
+    "wemmel"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://www.eerstelijnszone.be/eerstelijnszone-regio-grimbergen"
+   ]
+  },
+  {
+   "id": "eerstelijn-demerland",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Demerland",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "aarschot",
+    "begijnendijk",
+    "bekkevoort",
+    "diest",
+    "scherpenheuvel-zichem",
+    "tielt-winge"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://www.eerstelijnszone.be/zones",
+    "https://www.vivel.be/wp-content/uploads/2022/02/Zorgraden-versie-februari-2022-1.pdf"
+   ]
+  },
+  {
+   "id": "eerstelijn-druivenstreek",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Druivenstreek",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "hoeilaart",
+    "kraainem",
+    "overijse",
+    "tervuren",
+    "wezembeek-oppem",
+    "zaventem"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://www.eerstelijnszone.be/zones",
+    "https://www.vivel.be/wp-content/uploads/2022/02/Zorgraden-versie-februari-2022-1.pdf"
+   ]
+  },
+  {
+   "id": "eerstelijn-leuven-noord",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Leuven Noord",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "boortmeerbeek",
+    "haacht",
+    "holsbeek",
+    "keerbergen",
+    "rotselaar",
+    "tremelo"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://www.eerstelijnszone.be/zones",
+    "https://www.vivel.be/wp-content/uploads/2022/02/Zorgraden-versie-februari-2022-1.pdf"
+   ]
+  },
+  {
+   "id": "eerstelijn-leuven-zuid",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Leuven Zuid",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "bertem",
+    "bierbeek",
+    "herent",
+    "huldenberg",
+    "kortenberg",
+    "lubbeek",
+    "oud-heverlee"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://www.eerstelijnszone.be/zones",
+    "https://www.vivel.be/wp-content/uploads/2022/02/Zorgraden-versie-februari-2022-1.pdf"
+   ]
+  },
+  {
+   "id": "eerstelijn-zennevallei",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone Zennevallei",
+   "code": null,
+   "omschrijving": null,
+   "website": "https://www.eerstelijnszone.be/eerstelijnszone-zennevallei",
+   "leden": [
+    "beersel",
+    "drogenbos",
+    "halle",
+    "linkebeek",
+    "pepingen",
+    "sint-genesius-rode",
+    "sint-pieters-leeuw"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://www.eerstelijnszone.be/eerstelijnszone-zennevallei"
+   ]
+  },
+  {
+   "id": "eerstelijn-bravio",
+   "type": "eerstelijn",
+   "naam": "Eerstelijnszone BraViO",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "kampenhout",
+    "machelen",
+    "steenokkerzeel",
+    "vilvoorde",
+    "zemst"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://www.eerstelijnszone.be/zones",
+    "https://www.vivel.be/wp-content/uploads/2022/02/Zorgraden-versie-februari-2022-1.pdf"
+   ]
+  },
+  {
+   "id": "referentie-brugge",
+   "type": "referentie",
+   "naam": "Regio Brugge",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "beernem",
+    "blankenberge",
+    "brugge",
+    "damme",
+    "jabbeke",
+    "knokke-heist",
+    "oostkamp",
+    "torhout",
+    "zedelgem",
+    "zuienkerke"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Referentieregio"
+   ]
+  },
+  {
+   "id": "referentie-middenkust",
+   "type": "referentie",
+   "naam": "Regio Middenkust",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "bredene",
+    "de-haan",
+    "gistel",
+    "ichtegem",
+    "middelkerke",
+    "oostende",
+    "oudenburg"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Referentieregio"
+   ]
+  },
+  {
+   "id": "referentie-midwest",
+   "type": "referentie",
+   "naam": "Referentieregio Midwest",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "ardooie",
+    "dentergem",
+    "hooglede",
+    "ingelmunster",
+    "izegem",
+    "ledegem",
+    "lichtervelde",
+    "moorslede",
+    "oostrozebeke",
+    "pittem",
+    "roeselare",
+    "staden",
+    "tielt",
+    "wielsbeke",
+    "wingene"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Referentieregio"
+   ]
+  },
+  {
+   "id": "referentie-westhoek",
+   "type": "referentie",
+   "naam": "Referentieregio Westhoek",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "alveringem",
+    "de-panne",
+    "diksmuide",
+    "heuvelland",
+    "houthulst",
+    "ieper",
+    "koekelare",
+    "koksijde",
+    "kortemark",
+    "langemark-poelkapelle",
+    "lo-reninge",
+    "mesen",
+    "nieuwpoort",
+    "poperinge",
+    "veurne",
+    "vleteren",
+    "zonnebeke"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Referentieregio"
+   ]
+  },
+  {
+   "id": "referentie-zuid-west-vlaanderen",
+   "type": "referentie",
+   "naam": "Referentieregio Zuid-West-Vlaanderen",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "anzegem",
+    "avelgem",
+    "deerlijk",
+    "harelbeke",
+    "kortrijk",
+    "kuurne",
+    "lendelede",
+    "menen",
+    "spiere-helkijn",
+    "waregem",
+    "wervik",
+    "wevelgem",
+    "zwevegem"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Referentieregio"
+   ]
+  },
+  {
+   "id": "referentie-gent",
+   "type": "referentie",
+   "naam": "Regio Gent",
+   "code": null,
+   "omschrijving": "Wetteren stapte op 5 juli 2026 over naar de Denderregio.",
+   "website": null,
+   "leden": [
+    "aalter",
+    "assenede",
+    "deinze",
+    "destelbergen",
+    "eeklo",
+    "evergem",
+    "gavere",
+    "gent",
+    "kaprijke",
+    "laarne",
+    "lievegem",
+    "lochristi",
+    "maldegem",
+    "merelbeke-melle",
+    "nazareth-de-pinte",
+    "sint-laureins",
+    "sint-martens-latem",
+    "zelzate",
+    "zulte"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Referentieregio",
+    "https://codex.vlaanderen.be/zoeken/Document.aspx?DID=1042127&param=informatie"
+   ]
+  },
+  {
+   "id": "referentie-waasland",
+   "type": "referentie",
+   "naam": "Referentieregio Waasland",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "beveren-kruibeke-zwijndrecht",
+    "lokeren",
+    "sint-gillis-waas",
+    "sint-niklaas",
+    "stekene",
+    "temse",
+    "waasmunster"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Referentieregio"
+   ]
+  },
+  {
+   "id": "referentie-denderregio",
+   "type": "referentie",
+   "naam": "Denderregio",
+   "code": null,
+   "omschrijving": "Wetteren hoort hier sinds 5 juli 2026 bij; voordien zat de gemeente in de Regio Gent.",
+   "website": null,
+   "leden": [
+    "aalst",
+    "berlare",
+    "buggenhout",
+    "denderleeuw",
+    "dendermonde",
+    "erpe-mere",
+    "geraardsbergen",
+    "haaltert",
+    "hamme",
+    "lebbeke",
+    "lede",
+    "ninove",
+    "wetteren",
+    "wichelen",
+    "zele"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Referentieregio",
+    "https://codex.vlaanderen.be/zoeken/Document.aspx?DID=1042127&param=informatie",
+    "https://nl.wikipedia.org/wiki/Denderregio"
+   ]
+  },
+  {
+   "id": "referentie-vlaamse-ardennen",
+   "type": "referentie",
+   "naam": "Referentieregio Vlaamse Ardennen",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "brakel",
+    "herzele",
+    "horebeke",
+    "kluisbergen",
+    "kruisem",
+    "lierde",
+    "maarkedal",
+    "oosterzele",
+    "oudenaarde",
+    "ronse",
+    "sint-lievens-houtem",
+    "wortegem-petegem",
+    "zottegem",
+    "zwalm"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Referentieregio"
+   ]
+  },
+  {
+   "id": "referentie-antwerpen",
+   "type": "referentie",
+   "naam": "Regio Antwerpen",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "aartselaar",
+    "antwerpen",
+    "boechout",
+    "boom",
+    "brasschaat",
+    "brecht",
+    "edegem",
+    "essen",
+    "hemiksem",
+    "hove",
+    "kalmthout",
+    "kapellen",
+    "kontich",
+    "lint",
+    "malle",
+    "mortsel",
+    "niel",
+    "ranst",
+    "rumst",
+    "schelle",
+    "schilde",
+    "schoten",
+    "stabroek",
+    "wijnegem",
+    "wommelgem",
+    "wuustwezel",
+    "zandhoven",
+    "zoersel"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Referentieregio"
+   ]
+  },
+  {
+   "id": "referentie-kempen",
+   "type": "referentie",
+   "naam": "Referentieregio Kempen",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "arendonk",
+    "baarle-hertog",
+    "balen",
+    "beerse",
+    "dessel",
+    "geel",
+    "grobbendonk",
+    "herentals",
+    "herenthout",
+    "herselt",
+    "hoogstraten",
+    "hulshout",
+    "kasterlee",
+    "laakdal",
+    "lille",
+    "meerhout",
+    "merksplas",
+    "mol",
+    "olen",
+    "oud-turnhout",
+    "ravels",
+    "retie",
+    "rijkevorsel",
+    "turnhout",
+    "vorselaar",
+    "vosselaar",
+    "westerlo"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Referentieregio"
+   ]
+  },
+  {
+   "id": "referentie-rivierenland",
+   "type": "referentie",
+   "naam": "Referentieregio Rivierenland",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "berlaar",
+    "bonheiden",
+    "bornem",
+    "duffel",
+    "heist-op-den-berg",
+    "lier",
+    "mechelen",
+    "nijlen",
+    "putte",
+    "puurs-sint-amands",
+    "sint-katelijne-waver",
+    "willebroek"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Referentieregio"
+   ]
+  },
+  {
+   "id": "referentie-halle-vilvoorde",
+   "type": "referentie",
+   "naam": "Referentieregio Halle-Vilvoorde",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "affligem",
+    "asse",
+    "beersel",
+    "bever",
+    "dilbeek",
+    "drogenbos",
+    "grimbergen",
+    "halle",
+    "kampenhout",
+    "kapelle-op-den-bos",
+    "kraainem",
+    "lennik",
+    "liedekerke",
+    "linkebeek",
+    "londerzeel",
+    "machelen",
+    "meise",
+    "merchtem",
+    "opwijk",
+    "pajottegem",
+    "pepingen",
+    "roosdaal",
+    "sint-genesius-rode",
+    "sint-pieters-leeuw",
+    "steenokkerzeel",
+    "ternat",
+    "vilvoorde",
+    "wemmel",
+    "wezembeek-oppem",
+    "zaventem",
+    "zemst"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Referentieregio"
+   ]
+  },
+  {
+   "id": "referentie-oost-brabant",
+   "type": "referentie",
+   "naam": "Referentieregio Oost-Brabant",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "aarschot",
+    "begijnendijk",
+    "bekkevoort",
+    "bertem",
+    "bierbeek",
+    "boortmeerbeek",
+    "boutersem",
+    "diest",
+    "geetbets",
+    "glabbeek",
+    "haacht",
+    "herent",
+    "hoegaarden",
+    "hoeilaart",
+    "holsbeek",
+    "huldenberg",
+    "keerbergen",
+    "kortenaken",
+    "kortenberg",
+    "landen",
+    "leuven",
+    "linter",
+    "lubbeek",
+    "oud-heverlee",
+    "overijse",
+    "rotselaar",
+    "scherpenheuvel-zichem",
+    "tervuren",
+    "tielt-winge",
+    "tienen",
+    "tremelo",
+    "zoutleeuw"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Referentieregio"
+   ]
+  },
+  {
+   "id": "referentie-limburg",
+   "type": "referentie",
+   "naam": "Referentieregio Limburg",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "alken",
+    "as",
+    "beringen",
+    "bilzen-hoeselt",
+    "bocholt",
+    "bree",
+    "diepenbeek",
+    "dilsen-stokkem",
+    "genk",
+    "gingelom",
+    "halen",
+    "hamont-achel",
+    "hasselt",
+    "hechtel-eksel",
+    "heers",
+    "herk-de-stad",
+    "herstappe",
+    "heusden-zolder",
+    "houthalen-helchteren",
+    "kinrooi",
+    "lanaken",
+    "leopoldsburg",
+    "lommel",
+    "lummen",
+    "maaseik",
+    "maasmechelen",
+    "nieuwerkerken",
+    "oudsbergen",
+    "peer",
+    "pelt",
+    "riemst",
+    "sint-truiden",
+    "tessenderlo-ham",
+    "tongeren-borgloon",
+    "voeren",
+    "wellen",
+    "zonhoven",
+    "zutendaal"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Referentieregio"
+   ]
+  },
+  {
+   "id": "gerecht-antwerpen",
+   "type": "gerecht",
+   "naam": "Gerechtelijk arrondissement Antwerpen",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "aartselaar",
+    "antwerpen",
+    "arendonk",
+    "baarle-hertog",
+    "balen",
+    "beerse",
+    "berlaar",
+    "boechout",
+    "bonheiden",
+    "boom",
+    "bornem",
+    "brasschaat",
+    "brecht",
+    "dessel",
+    "duffel",
+    "edegem",
+    "essen",
+    "geel",
+    "grobbendonk",
+    "heist-op-den-berg",
+    "hemiksem",
+    "herentals",
+    "herenthout",
+    "herselt",
+    "hoogstraten",
+    "hove",
+    "hulshout",
+    "kalmthout",
+    "kapellen",
+    "kasterlee",
+    "kontich",
+    "laakdal",
+    "lier",
+    "lille",
+    "lint",
+    "malle",
+    "mechelen",
+    "meerhout",
+    "merksplas",
+    "mol",
+    "mortsel",
+    "niel",
+    "nijlen",
+    "olen",
+    "oud-turnhout",
+    "putte",
+    "puurs-sint-amands",
+    "ranst",
+    "ravels",
+    "retie",
+    "rijkevorsel",
+    "rumst",
+    "schelle",
+    "schilde",
+    "schoten",
+    "sint-katelijne-waver",
+    "stabroek",
+    "turnhout",
+    "vorselaar",
+    "vosselaar",
+    "westerlo",
+    "wijnegem",
+    "willebroek",
+    "wommelgem",
+    "wuustwezel",
+    "zandhoven",
+    "zoersel"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Gerechtelijk_arrondissement_Antwerpen"
+   ]
+  },
+  {
+   "id": "gerecht-limburg",
+   "type": "gerecht",
+   "naam": "Gerechtelijk arrondissement Limburg",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "alken",
+    "as",
+    "beringen",
+    "bilzen-hoeselt",
+    "bocholt",
+    "bree",
+    "diepenbeek",
+    "dilsen-stokkem",
+    "genk",
+    "gingelom",
+    "halen",
+    "hamont-achel",
+    "hasselt",
+    "hechtel-eksel",
+    "heers",
+    "herk-de-stad",
+    "herstappe",
+    "heusden-zolder",
+    "houthalen-helchteren",
+    "kinrooi",
+    "lanaken",
+    "leopoldsburg",
+    "lommel",
+    "lummen",
+    "maaseik",
+    "maasmechelen",
+    "nieuwerkerken",
+    "oudsbergen",
+    "peer",
+    "pelt",
+    "riemst",
+    "sint-truiden",
+    "tessenderlo-ham",
+    "tongeren-borgloon",
+    "voeren",
+    "wellen",
+    "zonhoven",
+    "zutendaal"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Gerechtelijk_arrondissement_Limburg"
+   ]
+  },
+  {
+   "id": "gerecht-oost-vlaanderen",
+   "type": "gerecht",
+   "naam": "Gerechtelijk arrondissement Oost-Vlaanderen",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "aalst",
+    "aalter",
+    "assenede",
+    "berlare",
+    "beveren-kruibeke-zwijndrecht",
+    "brakel",
+    "buggenhout",
+    "deinze",
+    "denderleeuw",
+    "dendermonde",
+    "destelbergen",
+    "eeklo",
+    "erpe-mere",
+    "evergem",
+    "gavere",
+    "gent",
+    "geraardsbergen",
+    "haaltert",
+    "hamme",
+    "herzele",
+    "horebeke",
+    "kaprijke",
+    "kluisbergen",
+    "kruisem",
+    "laarne",
+    "lebbeke",
+    "lede",
+    "lierde",
+    "lievegem",
+    "lochristi",
+    "lokeren",
+    "maarkedal",
+    "maldegem",
+    "merelbeke-melle",
+    "nazareth-de-pinte",
+    "ninove",
+    "oosterzele",
+    "oudenaarde",
+    "ronse",
+    "sint-gillis-waas",
+    "sint-laureins",
+    "sint-lievens-houtem",
+    "sint-martens-latem",
+    "sint-niklaas",
+    "stekene",
+    "temse",
+    "waasmunster",
+    "wetteren",
+    "wichelen",
+    "wortegem-petegem",
+    "zele",
+    "zelzate",
+    "zottegem",
+    "zulte",
+    "zwalm"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Gerechtelijk_arrondissement_Oost-Vlaanderen"
+   ]
+  },
+  {
+   "id": "gerecht-west-vlaanderen",
+   "type": "gerecht",
+   "naam": "Gerechtelijk arrondissement West-Vlaanderen",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "alveringem",
+    "anzegem",
+    "ardooie",
+    "avelgem",
+    "beernem",
+    "blankenberge",
+    "bredene",
+    "brugge",
+    "damme",
+    "de-haan",
+    "de-panne",
+    "deerlijk",
+    "dentergem",
+    "diksmuide",
+    "gistel",
+    "harelbeke",
+    "heuvelland",
+    "hooglede",
+    "houthulst",
+    "ichtegem",
+    "ieper",
+    "ingelmunster",
+    "izegem",
+    "jabbeke",
+    "knokke-heist",
+    "koekelare",
+    "koksijde",
+    "kortemark",
+    "kortrijk",
+    "kuurne",
+    "langemark-poelkapelle",
+    "ledegem",
+    "lendelede",
+    "lichtervelde",
+    "lo-reninge",
+    "menen",
+    "mesen",
+    "middelkerke",
+    "moorslede",
+    "nieuwpoort",
+    "oostende",
+    "oostkamp",
+    "oostrozebeke",
+    "oudenburg",
+    "pittem",
+    "poperinge",
+    "roeselare",
+    "spiere-helkijn",
+    "staden",
+    "tielt",
+    "torhout",
+    "veurne",
+    "vleteren",
+    "waregem",
+    "wervik",
+    "wevelgem",
+    "wielsbeke",
+    "wingene",
+    "zedelgem",
+    "zonnebeke",
+    "zuienkerke",
+    "zwevegem"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Gerechtelijk_arrondissement_West-Vlaanderen"
+   ]
+  },
+  {
+   "id": "gerecht-leuven",
+   "type": "gerecht",
+   "naam": "Gerechtelijk arrondissement Leuven",
+   "code": null,
+   "omschrijving": null,
+   "website": null,
+   "leden": [
+    "aarschot",
+    "begijnendijk",
+    "bekkevoort",
+    "bertem",
+    "bierbeek",
+    "boortmeerbeek",
+    "boutersem",
+    "diest",
+    "geetbets",
+    "glabbeek",
+    "haacht",
+    "herent",
+    "hoegaarden",
+    "holsbeek",
+    "huldenberg",
+    "keerbergen",
+    "kortenaken",
+    "kortenberg",
+    "landen",
+    "leuven",
+    "linter",
+    "lubbeek",
+    "oud-heverlee",
+    "rotselaar",
+    "scherpenheuvel-zichem",
+    "tervuren",
+    "tielt-winge",
+    "tienen",
+    "tremelo",
+    "zoutleeuw"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Gerechtelijk_arrondissement_Leuven"
+   ]
+  },
+  {
+   "id": "gerecht-brussel",
+   "type": "gerecht",
+   "naam": "Gerechtelijk arrondissement Brussel",
+   "code": null,
+   "omschrijving": "Omvat Halle-Vilvoorde en ook de 19 Brusselse gemeenten, die niet op deze kaart staan. Halle-Vilvoorde heeft een eigen parket.",
+   "website": null,
+   "leden": [
+    "affligem",
+    "asse",
+    "beersel",
+    "bever",
+    "dilbeek",
+    "drogenbos",
+    "grimbergen",
+    "halle",
+    "hoeilaart",
+    "kampenhout",
+    "kapelle-op-den-bos",
+    "kraainem",
+    "lennik",
+    "liedekerke",
+    "linkebeek",
+    "londerzeel",
+    "machelen",
+    "meise",
+    "merchtem",
+    "opwijk",
+    "overijse",
+    "pajottegem",
+    "pepingen",
+    "roosdaal",
+    "sint-genesius-rode",
+    "sint-pieters-leeuw",
+    "steenokkerzeel",
+    "ternat",
+    "vilvoorde",
+    "wemmel",
+    "wezembeek-oppem",
+    "zaventem",
+    "zemst"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://nl.wikipedia.org/wiki/Gerechtelijk_arrondissement_Brussel"
+   ]
+  },
+  {
+   "id": "wonen-stek92",
+   "type": "wonen",
+   "naam": "stek92",
+   "code": null,
+   "omschrijving": "Werkingsgebied Denderregio-Midden.",
+   "website": "https://www.stek92.be/",
+   "leden": [
+    "berlare",
+    "buggenhout",
+    "dendermonde",
+    "lebbeke"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.vlaanderen.be/image/upload/v1774293722/repositories-prd/Wonen_-_Werkgebieden_per_WM_-_Febr2025_cfvauz.pdf",
+    "https://nl.wikipedia.org/wiki/Sociale_huisvestingsmaatschappij"
+   ]
+  },
+  {
+   "id": "wonen-vlaamse-ardennen",
+   "type": "wonen",
+   "naam": "Woonmaatschappij Vlaamse Ardennen",
+   "code": null,
+   "omschrijving": "Werkingsgebied Vlaamse Ardennen.",
+   "website": null,
+   "leden": [
+    "brakel",
+    "herzele",
+    "horebeke",
+    "kluisbergen",
+    "kruisem",
+    "lierde",
+    "maarkedal",
+    "oosterzele",
+    "oudenaarde",
+    "ronse",
+    "sint-lievens-houtem",
+    "wortegem-petegem",
+    "zottegem",
+    "zwalm"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.vlaanderen.be/image/upload/v1774293722/repositories-prd/Wonen_-_Werkgebieden_per_WM_-_Febr2025_cfvauz.pdf",
+    "https://nl.wikipedia.org/wiki/Sociale_huisvestingsmaatschappij"
+   ]
+  },
+  {
+   "id": "wonen-vivendo",
+   "type": "wonen",
+   "naam": "Vivendo",
+   "code": null,
+   "omschrijving": "Werkingsgebied Brugge-regio.",
+   "website": null,
+   "leden": [
+    "beernem",
+    "brugge",
+    "damme",
+    "jabbeke",
+    "oostkamp",
+    "zedelgem"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.vlaanderen.be/image/upload/v1774293722/repositories-prd/Wonen_-_Werkgebieden_per_WM_-_Febr2025_cfvauz.pdf",
+    "https://nl.wikipedia.org/wiki/Sociale_huisvestingsmaatschappij"
+   ]
+  },
+  {
+   "id": "wonen-woonst",
+   "type": "wonen",
+   "naam": "WoonST",
+   "code": null,
+   "omschrijving": "Werkingsgebied Waasland-Midden.",
+   "website": null,
+   "leden": [
+    "sint-niklaas",
+    "temse"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.vlaanderen.be/image/upload/v1774293722/repositories-prd/Wonen_-_Werkgebieden_per_WM_-_Febr2025_cfvauz.pdf",
+    "https://nl.wikipedia.org/wiki/Sociale_huisvestingsmaatschappij"
+   ]
+  },
+  {
+   "id": "wonen-dimensa-wm",
+   "type": "wonen",
+   "naam": "Dimensa",
+   "code": null,
+   "omschrijving": "Werkingsgebied Gent-Zuid.",
+   "website": null,
+   "leden": [
+    "aalter",
+    "deinze",
+    "destelbergen",
+    "gavere",
+    "lievegem",
+    "merelbeke-melle",
+    "nazareth-de-pinte",
+    "sint-martens-latem",
+    "zulte"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.vlaanderen.be/image/upload/v1774293722/repositories-prd/Wonen_-_Werkgebieden_per_WM_-_Febr2025_cfvauz.pdf",
+    "https://nl.wikipedia.org/wiki/Sociale_huisvestingsmaatschappij"
+   ]
+  },
+  {
+   "id": "wonen-woonkade-rupelstreek",
+   "type": "wonen",
+   "naam": "Woonkade Rupelstreek",
+   "code": null,
+   "omschrijving": "Werkingsgebied Antwerpen-Rupel.",
+   "website": null,
+   "leden": [
+    "boom",
+    "hemiksem",
+    "niel",
+    "rumst",
+    "schelle"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.vlaanderen.be/image/upload/v1774293722/repositories-prd/Wonen_-_Werkgebieden_per_WM_-_Febr2025_cfvauz.pdf",
+    "https://nl.wikipedia.org/wiki/Sociale_huisvestingsmaatschappij"
+   ]
+  },
+  {
+   "id": "wonen-woonveer-klein-brabant",
+   "type": "wonen",
+   "naam": "Woonveer Klein-Brabant",
+   "code": null,
+   "omschrijving": "Werkingsgebied Rivierenland-West.",
+   "website": "https://woonveer.be/",
+   "leden": [
+    "bornem",
+    "puurs-sint-amands"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.vlaanderen.be/image/upload/v1774293722/repositories-prd/Wonen_-_Werkgebieden_per_WM_-_Febr2025_cfvauz.pdf",
+    "https://nl.wikipedia.org/wiki/Sociale_huisvestingsmaatschappij"
+   ]
+  },
+  {
+   "id": "wonen-mpuls-menen-wervik",
+   "type": "wonen",
+   "naam": "!mpuls Menen-Wervik",
+   "code": null,
+   "omschrijving": "Werkingsgebied Zuid-West-Vlaanderen-West.",
+   "website": null,
+   "leden": [
+    "menen",
+    "wervik"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.vlaanderen.be/image/upload/v1774293722/repositories-prd/Wonen_-_Werkgebieden_per_WM_-_Febr2025_cfvauz.pdf",
+    "https://nl.wikipedia.org/wiki/Sociale_huisvestingsmaatschappij"
+   ]
+  },
+  {
+   "id": "wonen-thuisrand",
+   "type": "wonen",
+   "naam": "Thuisrand",
+   "code": null,
+   "omschrijving": "Werkingsgebied Antwerpen-zuidrand.",
+   "website": null,
+   "leden": [
+    "aartselaar",
+    "boechout",
+    "edegem",
+    "hove",
+    "kontich",
+    "lint",
+    "mortsel"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.vlaanderen.be/image/upload/v1774293722/repositories-prd/Wonen_-_Werkgebieden_per_WM_-_Febr2025_cfvauz.pdf",
+    "https://nl.wikipedia.org/wiki/Sociale_huisvestingsmaatschappij"
+   ]
+  },
+  {
+   "id": "wonen-kanvaz",
+   "type": "wonen",
+   "naam": "Kanvaz",
+   "code": null,
+   "omschrijving": "Werkingsgebied Oost-Brabant-Oost.",
+   "website": null,
+   "leden": [
+    "aarschot",
+    "begijnendijk",
+    "bekkevoort",
+    "diest",
+    "geetbets",
+    "glabbeek",
+    "hoegaarden",
+    "holsbeek",
+    "kortenaken",
+    "landen",
+    "linter",
+    "lubbeek",
+    "rotselaar",
+    "scherpenheuvel-zichem",
+    "tielt-winge",
+    "tienen",
+    "tremelo",
+    "zoutleeuw"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.vlaanderen.be/image/upload/v1774293722/repositories-prd/Wonen_-_Werkgebieden_per_WM_-_Febr2025_cfvauz.pdf",
+    "https://nl.wikipedia.org/wiki/Sociale_huisvestingsmaatschappij"
+   ]
+  },
+  {
+   "id": "wonen-woonboog",
+   "type": "wonen",
+   "naam": "Woonboog",
+   "code": null,
+   "omschrijving": "Werkingsgebied Kempen-Midden.",
+   "website": "https://www.woonboog.be/",
+   "leden": [
+    "baarle-hertog",
+    "balen",
+    "beerse",
+    "dessel",
+    "kasterlee",
+    "lille",
+    "mol",
+    "oud-turnhout",
+    "retie",
+    "turnhout",
+    "vosselaar"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.vlaanderen.be/image/upload/v1774293722/repositories-prd/Wonen_-_Werkgebieden_per_WM_-_Febr2025_cfvauz.pdf",
+    "https://nl.wikipedia.org/wiki/Sociale_huisvestingsmaatschappij"
+   ]
+  },
+  {
+   "id": "wonen-sw",
+   "type": "wonen",
+   "naam": "SW+",
+   "code": null,
+   "omschrijving": "Werkingsgebied Kortrijk-regio.",
+   "website": null,
+   "leden": [
+    "kortrijk",
+    "wevelgem"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.vlaanderen.be/image/upload/v1774293722/repositories-prd/Wonen_-_Werkgebieden_per_WM_-_Febr2025_cfvauz.pdf",
+    "https://nl.wikipedia.org/wiki/Sociale_huisvestingsmaatschappij"
+   ]
+  },
+  {
+   "id": "wonen-providentia",
+   "type": "wonen",
+   "naam": "Providentia",
+   "code": null,
+   "omschrijving": "Werkingsgebied Halle-Vilvoorde-Midden.",
+   "website": "https://www.providentia.be/",
+   "leden": [
+    "affligem",
+    "asse",
+    "bever",
+    "dilbeek",
+    "lennik",
+    "liedekerke",
+    "merchtem",
+    "opwijk",
+    "pajottegem",
+    "roosdaal",
+    "ternat",
+    "wemmel"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.vlaanderen.be/image/upload/v1774293722/repositories-prd/Wonen_-_Werkgebieden_per_WM_-_Febr2025_cfvauz.pdf",
+    "https://nl.wikipedia.org/wiki/Sociale_huisvestingsmaatschappij"
+   ]
+  },
+  {
+   "id": "wonen-thuispunt-gent",
+   "type": "wonen",
+   "naam": "Thuispunt Gent",
+   "code": null,
+   "omschrijving": "Werkingsgebied Gent-Stad.",
+   "website": null,
+   "leden": [
+    "gent"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.vlaanderen.be/image/upload/v1774293722/repositories-prd/Wonen_-_Werkgebieden_per_WM_-_Febr2025_cfvauz.pdf",
+    "https://nl.wikipedia.org/wiki/Sociale_huisvestingsmaatschappij"
+   ]
+  },
+  {
+   "id": "wonen-zetus",
+   "type": "wonen",
+   "naam": "Zetus",
+   "code": null,
+   "omschrijving": "Werkingsgebied Kust-Noord.",
+   "website": null,
+   "leden": [
+    "blankenberge",
+    "de-haan",
+    "knokke-heist",
+    "zuienkerke"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.vlaanderen.be/image/upload/v1774293722/repositories-prd/Wonen_-_Werkgebieden_per_WM_-_Febr2025_cfvauz.pdf",
+    "https://nl.wikipedia.org/wiki/Sociale_huisvestingsmaatschappij"
+   ]
+  },
+  {
+   "id": "wonen-de-voorkempen-h-e",
+   "type": "wonen",
+   "naam": "De Voorkempen - H.E.",
+   "code": null,
+   "omschrijving": "Werkingsgebied Antwerpen-Noord.",
+   "website": null,
+   "leden": [
+    "brasschaat",
+    "brecht",
+    "essen",
+    "kalmthout",
+    "kapellen",
+    "malle",
+    "ranst",
+    "schilde",
+    "schoten",
+    "stabroek",
+    "wijnegem",
+    "wommelgem",
+    "wuustwezel",
+    "zandhoven",
+    "zoersel"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.vlaanderen.be/image/upload/v1774293722/repositories-prd/Wonen_-_Werkgebieden_per_WM_-_Febr2025_cfvauz.pdf",
+    "https://nl.wikipedia.org/wiki/Sociale_huisvestingsmaatschappij"
+   ]
+  },
+  {
+   "id": "wonen-woonschakel-berg-en-nete",
+   "type": "wonen",
+   "naam": "Woonschakel Berg en Nete",
+   "code": null,
+   "omschrijving": "Werkingsgebied Rivierenland-Oost.",
+   "website": null,
+   "leden": [
+    "berlaar",
+    "heist-op-den-berg",
+    "nijlen",
+    "putte"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.vlaanderen.be/image/upload/v1774293722/repositories-prd/Wonen_-_Werkgebieden_per_WM_-_Febr2025_cfvauz.pdf",
+    "https://nl.wikipedia.org/wiki/Sociale_huisvestingsmaatschappij"
+   ]
+  },
+  {
+   "id": "wonen-woonstroom",
+   "type": "wonen",
+   "naam": "Woonstroom",
+   "code": null,
+   "omschrijving": "Werkingsgebied Rivierenland-Midden.",
+   "website": null,
+   "leden": [
+    "bonheiden",
+    "duffel",
+    "lier",
+    "sint-katelijne-waver"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.vlaanderen.be/image/upload/v1774293722/repositories-prd/Wonen_-_Werkgebieden_per_WM_-_Febr2025_cfvauz.pdf",
+    "https://nl.wikipedia.org/wiki/Sociale_huisvestingsmaatschappij"
+   ]
+  },
+  {
+   "id": "wonen-de-thuisbouwer",
+   "type": "wonen",
+   "naam": "de Thuisbouwer",
+   "code": null,
+   "omschrijving": "Werkingsgebied Denderregio-Noord.",
+   "website": "https://dethuisbouwer.be/",
+   "leden": [
+    "hamme",
+    "zele"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.vlaanderen.be/image/upload/v1774293722/repositories-prd/Wonen_-_Werkgebieden_per_WM_-_Febr2025_cfvauz.pdf",
+    "https://nl.wikipedia.org/wiki/Sociale_huisvestingsmaatschappij"
+   ]
+  },
+  {
+   "id": "wonen-tuinwijk",
+   "type": "wonen",
+   "naam": "Tuinwijk",
+   "code": null,
+   "omschrijving": "Werkingsgebied Waasland-West.",
+   "website": null,
+   "leden": [
+    "lokeren",
+    "waasmunster"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.vlaanderen.be/image/upload/v1774293722/repositories-prd/Wonen_-_Werkgebieden_per_WM_-_Febr2025_cfvauz.pdf",
+    "https://nl.wikipedia.org/wiki/Sociale_huisvestingsmaatschappij"
+   ]
+  },
+  {
+   "id": "wonen-de-noorderkempen",
+   "type": "wonen",
+   "naam": "Woonmaatschappij De Noorderkempen",
+   "code": null,
+   "omschrijving": "Werkingsgebied Kempen-Noord.",
+   "website": "https://www.denoorderkempen.be/",
+   "leden": [
+    "arendonk",
+    "hoogstraten",
+    "merksplas",
+    "ravels",
+    "rijkevorsel"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.vlaanderen.be/image/upload/v1774293722/repositories-prd/Wonen_-_Werkgebieden_per_WM_-_Febr2025_cfvauz.pdf",
+    "https://nl.wikipedia.org/wiki/Sociale_huisvestingsmaatschappij"
+   ]
+  },
+  {
+   "id": "wonen-vivus",
+   "type": "wonen",
+   "naam": "Woonmaatschappij Vivus",
+   "code": null,
+   "omschrijving": "Werkingsgebied Zuid-West-Vlaanderen-Midden.",
+   "website": null,
+   "leden": [
+    "anzegem",
+    "deerlijk",
+    "dentergem",
+    "harelbeke",
+    "lendelede",
+    "oostrozebeke",
+    "waregem",
+    "wielsbeke"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.vlaanderen.be/image/upload/v1774293722/repositories-prd/Wonen_-_Werkgebieden_per_WM_-_Febr2025_cfvauz.pdf",
+    "https://nl.wikipedia.org/wiki/Sociale_huisvestingsmaatschappij"
+   ]
+  },
+  {
+   "id": "wonen-woonpunt-zennevallei",
+   "type": "wonen",
+   "naam": "Woonpunt Zennevallei",
+   "code": null,
+   "omschrijving": "Werkingsgebied Halle-Vilvoorde-Zuid.",
+   "website": null,
+   "leden": [
+    "beersel",
+    "drogenbos",
+    "halle",
+    "linkebeek",
+    "pepingen",
+    "sint-genesius-rode",
+    "sint-pieters-leeuw"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.vlaanderen.be/image/upload/v1774293722/repositories-prd/Wonen_-_Werkgebieden_per_WM_-_Febr2025_cfvauz.pdf",
+    "https://nl.wikipedia.org/wiki/Sociale_huisvestingsmaatschappij"
+   ]
+  },
+  {
+   "id": "wonen-elan",
+   "type": "wonen",
+   "naam": "Woonmaatschappij Elan",
+   "code": null,
+   "omschrijving": "Werkingsgebied Zuid-West-Vlaanderen-Zuid.",
+   "website": null,
+   "leden": [
+    "avelgem",
+    "kuurne",
+    "spiere-helkijn",
+    "zwevegem"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.vlaanderen.be/image/upload/v1774293722/repositories-prd/Wonen_-_Werkgebieden_per_WM_-_Febr2025_cfvauz.pdf",
+    "https://nl.wikipedia.org/wiki/Sociale_huisvestingsmaatschappij"
+   ]
+  },
+  {
+   "id": "wonen-woontrots",
+   "type": "wonen",
+   "naam": "Woontrots",
+   "code": null,
+   "omschrijving": "Werkingsgebied Oost-Brabant-West.",
+   "website": "https://www.woontrots.be/",
+   "leden": [
+    "bertem",
+    "boortmeerbeek",
+    "haacht",
+    "herent",
+    "hoeilaart",
+    "huldenberg",
+    "keerbergen",
+    "kortenberg",
+    "kraainem",
+    "overijse",
+    "tervuren",
+    "wezembeek-oppem",
+    "zaventem"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.vlaanderen.be/image/upload/v1774293722/repositories-prd/Wonen_-_Werkgebieden_per_WM_-_Febr2025_cfvauz.pdf",
+    "https://nl.wikipedia.org/wiki/Sociale_huisvestingsmaatschappij"
+   ]
+  },
+  {
+   "id": "wonen-leefgoed",
+   "type": "wonen",
+   "naam": "LeefGoed",
+   "code": null,
+   "omschrijving": "Werkingsgebied Kempen-Zuid.",
+   "website": null,
+   "leden": [
+    "geel",
+    "grobbendonk",
+    "herentals",
+    "herenthout",
+    "herselt",
+    "hulshout",
+    "laakdal",
+    "meerhout",
+    "olen",
+    "vorselaar",
+    "westerlo"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.vlaanderen.be/image/upload/v1774293722/repositories-prd/Wonen_-_Werkgebieden_per_WM_-_Febr2025_cfvauz.pdf",
+    "https://nl.wikipedia.org/wiki/Sociale_huisvestingsmaatschappij"
+   ]
+  },
+  {
+   "id": "wonen-rivierenland",
+   "type": "wonen",
+   "naam": "Woonmaatschappij Rivierenland",
+   "code": null,
+   "omschrijving": "Werkingsgebied Willebroek-Mechelen.",
+   "website": null,
+   "leden": [
+    "mechelen",
+    "willebroek"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.vlaanderen.be/image/upload/v1774293722/repositories-prd/Wonen_-_Werkgebieden_per_WM_-_Febr2025_cfvauz.pdf",
+    "https://nl.wikipedia.org/wiki/Sociale_huisvestingsmaatschappij"
+   ]
+  },
+  {
+   "id": "wonen-ons-onderdak",
+   "type": "wonen",
+   "naam": "Ons Onderdak",
+   "code": null,
+   "omschrijving": "Werkingsgebied Westhoek-Zuid.",
+   "website": null,
+   "leden": [
+    "heuvelland",
+    "ieper",
+    "mesen"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.vlaanderen.be/image/upload/v1774293722/repositories-prd/Wonen_-_Werkgebieden_per_WM_-_Febr2025_cfvauz.pdf",
+    "https://nl.wikipedia.org/wiki/Sociale_huisvestingsmaatschappij"
+   ]
+  },
+  {
+   "id": "wonen-wonen-in-limburg-wil",
+   "type": "wonen",
+   "naam": "Wonen in Limburg (WiL)",
+   "code": null,
+   "omschrijving": "Werkingsgebied Limburg.",
+   "website": null,
+   "leden": [
+    "alken",
+    "as",
+    "beringen",
+    "bilzen-hoeselt",
+    "bocholt",
+    "bree",
+    "diepenbeek",
+    "dilsen-stokkem",
+    "genk",
+    "gingelom",
+    "halen",
+    "hamont-achel",
+    "hasselt",
+    "hechtel-eksel",
+    "heers",
+    "herk-de-stad",
+    "herstappe",
+    "heusden-zolder",
+    "houthalen-helchteren",
+    "kinrooi",
+    "lanaken",
+    "leopoldsburg",
+    "lommel",
+    "lummen",
+    "maaseik",
+    "maasmechelen",
+    "nieuwerkerken",
+    "oudsbergen",
+    "peer",
+    "pelt",
+    "riemst",
+    "sint-truiden",
+    "tessenderlo-ham",
+    "tongeren-borgloon",
+    "voeren",
+    "wellen",
+    "zonhoven",
+    "zutendaal"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.vlaanderen.be/image/upload/v1774293722/repositories-prd/Wonen_-_Werkgebieden_per_WM_-_Febr2025_cfvauz.pdf",
+    "https://nl.wikipedia.org/wiki/Sociale_huisvestingsmaatschappij"
+   ]
+  },
+  {
+   "id": "wonen-het-vlaamse-woonanker",
+   "type": "wonen",
+   "naam": "Het Vlaamse Woonanker",
+   "code": null,
+   "omschrijving": "Werkingsgebied Halle-Vilvoorde-Noord.",
+   "website": null,
+   "leden": [
+    "grimbergen",
+    "kampenhout",
+    "kapelle-op-den-bos",
+    "londerzeel",
+    "meise",
+    "steenokkerzeel",
+    "zemst"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.vlaanderen.be/image/upload/v1774293722/repositories-prd/Wonen_-_Werkgebieden_per_WM_-_Febr2025_cfvauz.pdf",
+    "https://nl.wikipedia.org/wiki/Sociale_huisvestingsmaatschappij"
+   ]
+  },
+  {
+   "id": "wonen-thuiswest",
+   "type": "wonen",
+   "naam": "Thuiswest",
+   "code": null,
+   "omschrijving": "Werkingsgebied Midwest-West.",
+   "website": "https://www.thuiswest.be/",
+   "leden": [
+    "ardooie",
+    "hooglede",
+    "ingelmunster",
+    "izegem",
+    "langemark-poelkapelle",
+    "ledegem",
+    "lichtervelde",
+    "moorslede",
+    "poperinge",
+    "roeselare",
+    "staden",
+    "torhout",
+    "vleteren",
+    "zonnebeke"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.vlaanderen.be/image/upload/v1774293722/repositories-prd/Wonen_-_Werkgebieden_per_WM_-_Febr2025_cfvauz.pdf",
+    "https://nl.wikipedia.org/wiki/Sociale_huisvestingsmaatschappij"
+   ]
+  },
+  {
+   "id": "wonen-woonpijler",
+   "type": "wonen",
+   "naam": "Woonpijler",
+   "code": null,
+   "omschrijving": "Werkingsgebied Gent-Oost.",
+   "website": null,
+   "leden": [
+    "laarne",
+    "lochristi",
+    "wetteren"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.vlaanderen.be/image/upload/v1774293722/repositories-prd/Wonen_-_Werkgebieden_per_WM_-_Febr2025_cfvauz.pdf",
+    "https://nl.wikipedia.org/wiki/Sociale_huisvestingsmaatschappij"
+   ]
+  },
+  {
+   "id": "wonen-inter-vilvoordse-maatschappij-voor-huisvesting",
+   "type": "wonen",
+   "naam": "Inter-Vilvoordse Maatschappij voor Huisvesting",
+   "code": null,
+   "omschrijving": "Werkingsgebied Halle-Vilvoorde-Oost.",
+   "website": null,
+   "leden": [
+    "machelen",
+    "vilvoorde"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.vlaanderen.be/image/upload/v1774293722/repositories-prd/Wonen_-_Werkgebieden_per_WM_-_Febr2025_cfvauz.pdf",
+    "https://nl.wikipedia.org/wiki/Sociale_huisvestingsmaatschappij"
+   ]
+  },
+  {
+   "id": "wonen-dijledal",
+   "type": "wonen",
+   "naam": "Dijledal",
+   "code": null,
+   "omschrijving": "Werkingsgebied Oost-Brabant-Midden.",
+   "website": null,
+   "leden": [
+    "bierbeek",
+    "boutersem",
+    "leuven",
+    "oud-heverlee"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.vlaanderen.be/image/upload/v1774293722/repositories-prd/Wonen_-_Werkgebieden_per_WM_-_Febr2025_cfvauz.pdf",
+    "https://nl.wikipedia.org/wiki/Sociale_huisvestingsmaatschappij"
+   ]
+  },
+  {
+   "id": "wonen-dender-zuid",
+   "type": "wonen",
+   "naam": "Woonmaatschappij Dender-Zuid",
+   "code": null,
+   "omschrijving": "Werkingsgebied Denderregio-Zuid.",
+   "website": null,
+   "leden": [
+    "aalst",
+    "denderleeuw",
+    "erpe-mere",
+    "geraardsbergen",
+    "haaltert",
+    "lede",
+    "ninove",
+    "wichelen"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.vlaanderen.be/image/upload/v1774293722/repositories-prd/Wonen_-_Werkgebieden_per_WM_-_Febr2025_cfvauz.pdf",
+    "https://nl.wikipedia.org/wiki/Sociale_huisvestingsmaatschappij"
+   ]
+  },
+  {
+   "id": "wonen-meetjesland",
+   "type": "wonen",
+   "naam": "Woonmaatschappij Meetjesland",
+   "code": null,
+   "omschrijving": "Werkingsgebied Gent-Meetjesland.",
+   "website": null,
+   "leden": [
+    "assenede",
+    "eeklo",
+    "evergem",
+    "kaprijke",
+    "maldegem",
+    "sint-laureins",
+    "zelzate"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.vlaanderen.be/image/upload/v1774293722/repositories-prd/Wonen_-_Werkgebieden_per_WM_-_Febr2025_cfvauz.pdf",
+    "https://nl.wikipedia.org/wiki/Sociale_huisvestingsmaatschappij"
+   ]
+  },
+  {
+   "id": "wonen-woonsprong",
+   "type": "wonen",
+   "naam": "Woonsprong",
+   "code": null,
+   "omschrijving": "Werkingsgebied Oostende-regio.",
+   "website": null,
+   "leden": [
+    "bredene",
+    "gistel",
+    "ichtegem",
+    "middelkerke",
+    "oostende",
+    "oudenburg"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.vlaanderen.be/image/upload/v1774293722/repositories-prd/Wonen_-_Werkgebieden_per_WM_-_Febr2025_cfvauz.pdf",
+    "https://nl.wikipedia.org/wiki/Sociale_huisvestingsmaatschappij"
+   ]
+  },
+  {
+   "id": "wonen-woonstart",
+   "type": "wonen",
+   "naam": "Woonstart",
+   "code": null,
+   "omschrijving": "Werkingsgebied Midwest-Oost.",
+   "website": "https://www.woonstart.be/",
+   "leden": [
+    "pittem",
+    "tielt",
+    "wingene"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.vlaanderen.be/image/upload/v1774293722/repositories-prd/Wonen_-_Werkgebieden_per_WM_-_Febr2025_cfvauz.pdf",
+    "https://nl.wikipedia.org/wiki/Sociale_huisvestingsmaatschappij"
+   ]
+  },
+  {
+   "id": "wonen-ijzer-en-zee",
+   "type": "wonen",
+   "naam": "Woonmaatschappij IJzer en Zee",
+   "code": null,
+   "omschrijving": "Werkingsgebied Westhoek-Noord.",
+   "website": null,
+   "leden": [
+    "alveringem",
+    "de-panne",
+    "diksmuide",
+    "houthulst",
+    "koekelare",
+    "koksijde",
+    "kortemark",
+    "lo-reninge",
+    "nieuwpoort",
+    "veurne"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.vlaanderen.be/image/upload/v1774293722/repositories-prd/Wonen_-_Werkgebieden_per_WM_-_Febr2025_cfvauz.pdf",
+    "https://nl.wikipedia.org/wiki/Sociale_huisvestingsmaatschappij"
+   ]
+  },
+  {
+   "id": "wonen-woonhaven-antwerpen",
+   "type": "wonen",
+   "naam": "Woonhaven Antwerpen",
+   "code": null,
+   "omschrijving": "Werkingsgebied Antwerpen-Stad.",
+   "website": null,
+   "leden": [
+    "antwerpen"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.vlaanderen.be/image/upload/v1774293722/repositories-prd/Wonen_-_Werkgebieden_per_WM_-_Febr2025_cfvauz.pdf",
+    "https://nl.wikipedia.org/wiki/Sociale_huisvestingsmaatschappij"
+   ]
+  },
+  {
+   "id": "wonen-woonpunt-waas",
+   "type": "wonen",
+   "naam": "Woonpunt Waas",
+   "code": null,
+   "omschrijving": "Werkingsgebied Waasland-Oost.",
+   "website": null,
+   "leden": [
+    "beveren-kruibeke-zwijndrecht",
+    "sint-gillis-waas",
+    "stekene"
+   ],
+   "volledig": true,
+   "bronnen": [
+    "https://assets.vlaanderen.be/image/upload/v1774293722/repositories-prd/Wonen_-_Werkgebieden_per_WM_-_Febr2025_cfvauz.pdf",
+    "https://nl.wikipedia.org/wiki/Sociale_huisvestingsmaatschappij"
+   ]
+  }
+ ]
+}

@@ -36,3 +36,15 @@ Regel: nooit gokken. Wat niet in een geraadpleegde bron staat, is `null` of `[]`
 ## data/intercommunales.json
 `[{ "id", "naam", "categorie": "afval|energie|water|streekontwikkeling|zorg|crematoria|andere",
    "omschrijving", "website"|null, "leden": [slug], "volledig": bool, "bronnen": [url] }]`
+
+## data/zones.json
+Indelingen waarbij elke gemeente (normaal) in precies één zone per type zit.
+```
+{ "types": [{ "id", "naam" (meervoud), "enkelvoud", "omschrijving", "bijgewerkt": string|null }],
+  "zones": [{ "id" (uniek, begint met "<type>-"), "type", "naam", "code": string|null,
+              "omschrijving": string|null, "website": string|null,
+              "leden": [slug], "volledig": bool, "bronnen": [url] }] }
+```
+types, in deze volgorde: `politie`, `hulpverlening`, `vervoer`, `eerstelijn`, `referentie`, `gerecht`, `wonen`.
+Een gemeente mag in meer dan één zone van een type zitten als dat echt zo is (bv. Antwerpen en
+Antwerpen bij de eerstelijnszones); dat staat dan in de omschrijving.
