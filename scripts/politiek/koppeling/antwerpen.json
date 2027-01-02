@@ -1,0 +1,2258 @@
+{
+ "aartselaar": {
+  "fracties": {
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "ieder1 Aartselaar": {
+    "lijst": "Ieder1 Aartselaar",
+    "partij": "onbekend"
+   },
+   "Onafhankelijk": {
+    "lijst": "Onafhankelijk",
+    "partij": "lokaal"
+   },
+   "Samen NAP": {
+    "lijst": "Samen NAP (Nieuwe Aartselaarse Partij)",
+    "partij": "lokaal"
+   },
+   "Lokaal Liberaal": {
+    "lijst": "Lokaal Liberaal (Open Vld)",
+    "partij": "openvld"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "GROEN": {
+    "lijst": "Groen",
+    "partij": "groen"
+   }
+  },
+  "coalitie": [
+   "N-VA"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Aartselaar"
+  ],
+  "zekerheid": "hoog"
+ },
+ "antwerpen": {
+  "fracties": {
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "PVDA": {
+    "lijst": "PVDA",
+    "partij": "pvda"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "GROEN": {
+    "lijst": "Groen",
+    "partij": "groen"
+   },
+   "Vooruit": {
+    "lijst": "Vooruit",
+    "partij": "vooruit"
+   },
+   "cd&v": {
+    "lijst": "CD&V",
+    "partij": "cdv"
+   }
+  },
+  "coalitie": [
+   "N-VA",
+   "Vooruit"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": "Bart De Wever is titelvoerend burgemeester; Els van Doesburg (N-VA) neemt het ambt waar.",
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Antwerpen_(stad)"
+  ],
+  "zekerheid": "hoog"
+ },
+ "arendonk": {
+  "fracties": {
+   "iedereen 2370": {
+    "lijst": "Iedereen 2370 (CD&V)",
+    "partij": "cdv"
+   },
+   "N-VA+": {
+    "lijst": "N-VA+",
+    "partij": "nva"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "Vooruit": {
+    "lijst": "Vooruit",
+    "partij": "vooruit"
+   }
+  },
+  "coalitie": [
+   "iedereen 2370"
+  ],
+  "burgemeester_partij": "cdv",
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Arendonk"
+  ],
+  "zekerheid": "hoog"
+ },
+ "baarle-hertog": {
+  "fracties": {
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "CDK": {
+    "lijst": "CDK",
+    "partij": "onbekend"
+   },
+   "FORUM+": {
+    "lijst": "Forum+ (Groen)",
+    "partij": "groen"
+   }
+  },
+  "coalitie": [
+   "N-VA",
+   "FORUM+"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Baarle-Hertog"
+  ],
+  "zekerheid": "middel"
+ },
+ "balen": {
+  "fracties": {
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "cd&v": {
+    "lijst": "CD&V",
+    "partij": "cdv"
+   },
+   "Vooruit": {
+    "lijst": "Vooruit",
+    "partij": "vooruit"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "DEGOEIZAAK": {
+    "lijst": "DEGOEIZAAK",
+    "partij": "onbekend"
+   }
+  },
+  "coalitie": [
+   "cd&v",
+   "Vooruit"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Balen_(Belgi%C3%AB)",
+   "https://www.vrt.be/vrtnws/nl/2024/10/15/coalitie-in-balen-bekend-sofie-leysen-cd-v-neemt-fakkel-van-v/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "beerse": {
+  "fracties": {
+   "Ons2340": {
+    "lijst": "Ons2340",
+    "partij": "onbekend"
+   },
+   "CDE-Vlim.be": {
+    "lijst": "CDE-Vlim.be (CD&V)",
+    "partij": "cdv"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "BEERSEPLus": {
+    "lijst": "Beerse Plus (Vooruit + Open Vld + onafhankelijken)",
+    "partij": "lokaal"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   }
+  },
+  "coalitie": [
+   "CDE-Vlim.be",
+   "N-VA"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Beerse",
+   "https://www.vrt.be/vrtnws/nl/2024/10/17/coalitie-beerse/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "berlaar": {
+  "fracties": {
+   "ONS DORP": {
+    "lijst": "Ons Dorp",
+    "partij": "lokaal"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "cd&v": {
+    "lijst": "CD&V",
+    "partij": "cdv"
+   },
+   "GROEN TOEKOMST 2590": {
+    "lijst": "Groen Toekomst 2590",
+    "partij": "groen"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   }
+  },
+  "coalitie": [
+   "cd&v",
+   "ONS DORP"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Berlaar"
+  ],
+  "zekerheid": "hoog"
+ },
+ "boechout": {
+  "fracties": {
+   "'t Dorp": {
+    "lijst": "'t Dorp Boechout-Vremde",
+    "partij": "onbekend"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "PRO Boechout&Vremde": {
+    "lijst": "PRO Boechout&Vremde",
+    "partij": "lokaal"
+   },
+   "Hart voor B-V": {
+    "lijst": "Hart voor Boechout-Vremde (CD&V)",
+    "partij": "cdv"
+   },
+   "Groen-Gangmaker": {
+    "lijst": "Groen-Gangmaker",
+    "partij": "groen"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   }
+  },
+  "coalitie": [
+   "PRO Boechout&Vremde",
+   "Groen-Gangmaker",
+   "Hart voor B-V"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": "Burgemeester Koen T'Sijen is sinds 2008 alleen nog actief voor de lokale partij PRO Boechout&Vremde.",
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Boechout",
+   "https://nl.wikipedia.org/wiki/Koen_T'Sijen",
+   "https://www.vrt.be/vrtnws/nl/2024/06/18/boechout-gemeenteraadsverkiezingen-verkiezingen-fietsgemeente-op/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "bonheiden": {
+  "fracties": {
+   "TEAM2820": {
+    "lijst": "Team 2820 (Open Vld)",
+    "partij": "openvld"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "GROEN": {
+    "lijst": "Groen",
+    "partij": "groen"
+   },
+   "BRUG!": {
+    "lijst": "Brug! (BR30 + CD&V)",
+    "partij": "lokaal"
+   },
+   "Onafhankelijk": {
+    "lijst": "Onafhankelijk",
+    "partij": "lokaal"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   }
+  },
+  "coalitie": [
+   "BRUG!",
+   "TEAM2820"
+  ],
+  "burgemeester_partij": "lokaal",
+  "opmerking": "Burgemeester Lode Van Looy is van BR30, dat met CD&V de lijst Brug! vormt.",
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Bonheiden"
+  ],
+  "zekerheid": "hoog"
+ },
+ "boom": {
+  "fracties": {
+   "BOOM +": {
+    "lijst": "BOOM+",
+    "partij": "lokaal"
+   },
+   "Vooruit": {
+    "lijst": "Vooruit",
+    "partij": "vooruit"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "Samen2850": {
+    "lijst": "Samen2850 (CD&V + Groen)",
+    "partij": "lokaal"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "PVDA": {
+    "lijst": "PVDA",
+    "partij": "pvda"
+   }
+  },
+  "coalitie": [
+   "N-VA",
+   "Samen2850",
+   "Vooruit"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": "BOOM+ is een afsplitsing van Vooruit.",
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Boom_(Belgi%C3%AB)"
+  ],
+  "zekerheid": "hoog"
+ },
+ "bornem": {
+  "fracties": {
+   "cd&v Bornem": {
+    "lijst": "CD&V Bornem",
+    "partij": "cdv"
+   },
+   "Onafhankelijk": {
+    "lijst": "Onafhankelijk",
+    "partij": "lokaal"
+   },
+   "Vooruit Bornem": {
+    "lijst": "Vooruit Bornem",
+    "partij": "vooruit"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "Samen Groen": {
+    "lijst": "Samen Groen",
+    "partij": "groen"
+   }
+  },
+  "coalitie": [
+   "cd&v Bornem",
+   "Vooruit Bornem"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Bornem"
+  ],
+  "zekerheid": "hoog"
+ },
+ "brasschaat": {
+  "fracties": {
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "cd&v 2930": {
+    "lijst": "CD&V 2930",
+    "partij": "cdv"
+   },
+   "Brasschaat2012": {
+    "lijst": "Brasschaat 2012 (Groen + Vooruit + onafhankelijken)",
+    "partij": "lokaal"
+   },
+   "PVDA": {
+    "lijst": "PVDA",
+    "partij": "pvda"
+   }
+  },
+  "coalitie": [
+   "N-VA",
+   "cd&v 2930"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": "Jan Jambon is titelvoerend burgemeester; Adinda Van Gerven (N-VA) neemt het ambt waar. N-VA heeft alleen al een absolute meerderheid, maar bestuurt met CD&V.",
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Brasschaat",
+   "https://www.vrt.be/vrtnws/nl/2024/12/03/jan-jambon-n-va-legt-eed-af-als-burgemeester-brasschaat-mogel/",
+   "https://www.vrt.be/vrtnws/nl/2018/12/10/jambon-terug-naar-brasschaat/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "brecht": {
+  "fracties": {
+   "nu2960": {
+    "lijst": "nu2960 (ex-CD&V, ex-Open Vld, ex-Vooruit en onafhankelijken)",
+    "partij": "lokaal"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "Ons Brecht": {
+    "lijst": "Ons Brecht (Vlaams Belang)",
+    "partij": "vb"
+   }
+  },
+  "coalitie": [
+   "nu2960",
+   "Ons Brecht"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": "Coalitie met Vlaams Belang, dat lokaal verdergaat als Ons Brecht. De verkozenen van nu2960 met een lidkaart van CD&V, Open Vld of Vooruit moesten die inleveren.",
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Brecht_(Belgi%C3%AB)",
+   "https://www.vrt.be/vrtnws/nl/2024/12/06/eerste-gemeentebestuur-met-vlaams-belang-in-brecht-geinstalleerd/",
+   "https://www.vrt.be/vrtnws/nl/2024/11/26/cordon-gebroken-in-brecht-nu2960-en-vlaams-belang-bereiken-akko/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "dessel": {
+  "fracties": {
+   "D&W": {
+    "lijst": "Dessel & Witgoor (D&W)",
+    "partij": "lokaal"
+   },
+   "N-VA/cd&v": {
+    "lijst": "N-VA/CD&V",
+    "partij": "nva"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   }
+  },
+  "coalitie": [
+   "N-VA/cd&v"
+  ],
+  "burgemeester_partij": "nva",
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Dessel"
+  ],
+  "zekerheid": "hoog"
+ },
+ "duffel": {
+  "fracties": {
+   "GROEN DUFFEL": {
+    "lijst": "Groen Duffel",
+    "partij": "groen"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "cd&v +": {
+    "lijst": "CD&V+ (CD&V + Open Vld)",
+    "partij": "cdv"
+   }
+  },
+  "coalitie": [
+   "N-VA",
+   "cd&v +"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Duffel"
+  ],
+  "zekerheid": "hoog"
+ },
+ "edegem": {
+  "fracties": {
+   "cd&v - Edegem": {
+    "lijst": "CD&V Edegem",
+    "partij": "cdv"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "Lijst voor Edegem": {
+    "lijst": "Lijst voor Edegem (Groen)",
+    "partij": "groen"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   }
+  },
+  "coalitie": [
+   "N-VA",
+   "cd&v - Edegem"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Edegem",
+   "https://www.vrt.be/vrtnws/nl/2024/10/25/edegem-coalitie-n-va-cd-v-gemeenteraadsverkiezingen/",
+   "https://www.vrt.be/vrtnws/nl/2024/06/11/gemeenteraadsverkiezingen-edegem-dienstverlening-verkeersveiligh/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "essen": {
+  "fracties": {
+   "N-VA/PLE": {
+    "lijst": "N-VA/PLE",
+    "partij": "nva"
+   },
+   "Vooruit": {
+    "lijst": "Vooruit",
+    "partij": "vooruit"
+   },
+   "cd&v Essen": {
+    "lijst": "CD&V Essen",
+    "partij": "cdv"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   }
+  },
+  "coalitie": [
+   "N-VA/PLE",
+   "Vooruit"
+  ],
+  "burgemeester_partij": "nva",
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Essen_(Belgi%C3%AB)"
+  ],
+  "zekerheid": "hoog"
+ },
+ "geel": {
+  "fracties": {
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "CD&VGeel Team Marlon": {
+    "lijst": "CD&V Geel - Team Marlon",
+    "partij": "cdv"
+   },
+   "De Brugpartij": {
+    "lijst": "De Brugpartij (Groen)",
+    "partij": "groen"
+   },
+   "Vooruit": {
+    "lijst": "Vooruit",
+    "partij": "vooruit"
+   },
+   "PVDA": {
+    "lijst": "PVDA",
+    "partij": "pvda"
+   },
+   "DURF": {
+    "lijst": "DURF (Open Vld)",
+    "partij": "openvld"
+   },
+   "Onafhankelijk": {
+    "lijst": "Onafhankelijk",
+    "partij": "lokaal"
+   }
+  },
+  "coalitie": [
+   "CD&VGeel Team Marlon",
+   "N-VA"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Geel_(stad)"
+  ],
+  "zekerheid": "hoog"
+ },
+ "grobbendonk": {
+  "fracties": {
+   "GIB": {
+    "lijst": "GiB - Gemeente in Beweging (Open Vld)",
+    "partij": "openvld"
+   },
+   "Vooruit": {
+    "lijst": "Vooruit",
+    "partij": "vooruit"
+   },
+   "cd&v": {
+    "lijst": "CD&V",
+    "partij": "cdv"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   }
+  },
+  "coalitie": [
+   "GIB"
+  ],
+  "burgemeester_partij": "openvld",
+  "opmerking": "GiB is een lokale lijst; burgemeester Marianne Verhaert is lid van Anders (vroeger Open Vld).",
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Grobbendonk",
+   "https://nl.wikipedia.org/wiki/Marianne_Verhaert",
+   "https://www.vrt.be/vrtnws/nl/2024/10/13/liberale-burgemeesters-provincie-antwerpen/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "heist-op-den-berg": {
+  "fracties": {
+   "Onafhankelijk": {
+    "lijst": "Onafhankelijk",
+    "partij": "lokaal"
+   },
+   "cd&v": {
+    "lijst": "CD&V",
+    "partij": "cdv"
+   },
+   "PRO Heist - Vooruit": {
+    "lijst": "PRO Heist - Vooruit",
+    "partij": "vooruit"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "eta+": {
+    "lijst": "E.T.A.+",
+    "partij": "onbekend"
+   },
+   "PVDA": {
+    "lijst": "PVDA",
+    "partij": "pvda"
+   }
+  },
+  "coalitie": [
+   "cd&v",
+   "PRO Heist - Vooruit"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": "N-VA kwam in 2024 op met Open Vld en Groen als Lijst voor Heist; die fractie bestaat in de mandatendatabank niet meer.",
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Heist-op-den-Berg"
+  ],
+  "zekerheid": "hoog"
+ },
+ "hemiksem": {
+  "fracties": {
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "CD&V-Groen-Anders.": {
+    "lijst": "CD&V-Groen-Anders",
+    "partij": "cdv"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "SAMEN Hemiksem": {
+    "lijst": "SAMEN Hemiksem",
+    "partij": "lokaal"
+   },
+   "Vooruit": {
+    "lijst": "Vooruit",
+    "partij": "vooruit"
+   },
+   "CD&V Groen Open VLD": {
+    "lijst": "CD&V-Groen-Anders",
+    "partij": "cdv"
+   }
+  },
+  "coalitie": [
+   "CD&V-Groen-Anders.",
+   "N-VA"
+  ],
+  "burgemeester_partij": "groen",
+  "opmerking": "Jenne Meyvis (Groen) volgde in februari 2026 Luc Bouckaert (CD&V) op als burgemeester. De kartellijst van CD&V, Groen en Open Vld heet nu CD&V-Groen-Anders.",
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Hemiksem",
+   "https://www.vrt.be/vrtnws/nl/2025/12/10/luc-bouckaert-stopt-na-13-jaar-als-burgemeester-in-hemiksem/",
+   "https://www.vrt.be/vrtnws/nl/2024/10/23/vooruit-in-hemiksem-aan-de-kant-geschoven-door-kartel-van-de-bur/",
+   "https://www.vrt.be/vrtnws/nl/2024/06/20/hemiksem-gemeenteraadsverkiezingen-verkiezingen-mobiliteit/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "herentals": {
+  "fracties": {
+   "cd&vPLUS": {
+    "lijst": "CD&V Plus",
+    "partij": "cdv"
+   },
+   "Vooruit": {
+    "lijst": "Vooruit",
+    "partij": "vooruit"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "GROEN": {
+    "lijst": "Groen",
+    "partij": "groen"
+   },
+   "Stadslijst": {
+    "lijst": "Stadslijst",
+    "partij": "onbekend"
+   }
+  },
+  "coalitie": [
+   "Vooruit",
+   "N-VA"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Herentals",
+   "https://www.vrt.be/vrtnws/nl/2024/10/16/coalitie-herentals-is-rond-2024/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "herenthout": {
+  "fracties": {
+   "cd&v": {
+    "lijst": "CD&V",
+    "partij": "cdv"
+   },
+   "GBL": {
+    "lijst": "GBL (Gemeentebelangen)",
+    "partij": "onbekend"
+   },
+   "Eenheid-N-VA": {
+    "lijst": "Eenheid-N-VA",
+    "partij": "nva"
+   },
+   "S.A.M.E.N.": {
+    "lijst": "SAMEN (Vooruit)",
+    "partij": "vooruit"
+   }
+  },
+  "coalitie": [
+   "Eenheid-N-VA",
+   "cd&v",
+   "S.A.M.E.N."
+  ],
+  "burgemeester_partij": "lokaal",
+  "opmerking": "Burgemeester Sander Ooms is van de lokale partij Eenheid, die een kartel vormt met N-VA.",
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Herenthout"
+  ],
+  "zekerheid": "middel"
+ },
+ "herselt": {
+  "fracties": {
+   "cd&v+2230": {
+    "lijst": "CD&V+2230",
+    "partij": "cdv"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "Mensen Met Mensen": {
+    "lijst": "MENSEN MET MENSEN",
+    "partij": "onbekend"
+   }
+  },
+  "coalitie": [
+   "cd&v+2230",
+   "N-VA"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Herselt"
+  ],
+  "zekerheid": "hoog"
+ },
+ "hoogstraten": {
+  "fracties": {
+   "Hoogstraten LEEFT": {
+    "lijst": "Hoogstraten Leeft (Open Vld)",
+    "partij": "openvld"
+   },
+   "N-VA+": {
+    "lijst": "N-VA+",
+    "partij": "nva"
+   },
+   "samen! / cd&v": {
+    "lijst": "Samen! - CD&V",
+    "partij": "cdv"
+   },
+   "anders": {
+    "lijst": "Anders (Groen + Vooruit)",
+    "partij": "lokaal"
+   }
+  },
+  "coalitie": [
+   "samen! / cd&v",
+   "Hoogstraten LEEFT"
+  ],
+  "burgemeester_partij": "cdv",
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Hoogstraten"
+  ],
+  "zekerheid": "hoog"
+ },
+ "hove": {
+  "fracties": {
+   "Hove Beweegt": {
+    "lijst": "Hove Beweegt (Groen + Vooruit)",
+    "partij": "lokaal"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "Hove, natuurlijk!": {
+    "lijst": "Hove, natuurlijk!",
+    "partij": "lokaal"
+   },
+   "Fan van Hove": {
+    "lijst": "Fan van Hove (CD&V + Open Vld)",
+    "partij": "lokaal"
+   }
+  },
+  "coalitie": [
+   "Hove, natuurlijk!",
+   "N-VA"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Hove_(Antwerpen)"
+  ],
+  "zekerheid": "hoog"
+ },
+ "hulshout": {
+  "fracties": {
+   "HOP": {
+    "lijst": "Hulshout op Punt (CD&V)",
+    "partij": "cdv"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "Vooruit": {
+    "lijst": "Vooruit",
+    "partij": "vooruit"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   }
+  },
+  "coalitie": [
+   "HOP"
+  ],
+  "burgemeester_partij": "cdv",
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Hulshout"
+  ],
+  "zekerheid": "hoog"
+ },
+ "kalmthout": {
+  "fracties": {
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "GROEN - Vooruit": {
+    "lijst": "Groen-Vooruit",
+    "partij": "lokaal"
+   },
+   "cd&v": {
+    "lijst": "CD&V",
+    "partij": "cdv"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   }
+  },
+  "coalitie": [
+   "cd&v"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Kalmthout",
+   "https://www.vrt.be/vrtnws/nl/2024/08/08/gemeenteraadsverkiezingen-in-kalmthout/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "kapellen": {
+  "fracties": {
+   "Open Vld": {
+    "lijst": "Open Vld",
+    "partij": "openvld"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "GROEN": {
+    "lijst": "Groen",
+    "partij": "groen"
+   },
+   "Vooruit": {
+    "lijst": "Vooruit",
+    "partij": "vooruit"
+   }
+  },
+  "coalitie": [
+   "Open Vld",
+   "GROEN",
+   "Vooruit"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Kapellen"
+  ],
+  "zekerheid": "hoog"
+ },
+ "kasterlee": {
+  "fracties": {
+   "cd&v team KLT": {
+    "lijst": "CD&V Team KLT",
+    "partij": "cdv"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "Actief2460": {
+    "lijst": "Actief 2460 (Open Vld)",
+    "partij": "openvld"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   }
+  },
+  "coalitie": [
+   "cd&v team KLT",
+   "N-VA"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Kasterlee"
+  ],
+  "zekerheid": "hoog"
+ },
+ "kontich": {
+  "fracties": {
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "Anders.+Lokaal": {
+    "lijst": "Anders+Lokaal (Open Vld)",
+    "partij": "openvld"
+   },
+   "Dorpslijst Sander": {
+    "lijst": "Dorpslijst Sander (Groen)",
+    "partij": "groen"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "cd&v": {
+    "lijst": "CD&V",
+    "partij": "cdv"
+   }
+  },
+  "coalitie": [
+   "N-VA",
+   "Anders.+Lokaal"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Kontich"
+  ],
+  "zekerheid": "hoog"
+ },
+ "laakdal": {
+  "fracties": {
+   "Prolaakdal": {
+    "lijst": "ProLaakdal (Vooruit)",
+    "partij": "vooruit"
+   },
+   "cd&v/N-VA": {
+    "lijst": "CD&V/N-VA",
+    "partij": "cdv"
+   },
+   "Stem! PLUS groen": {
+    "lijst": "Stem! plus Groen",
+    "partij": "groen"
+   },
+   "Onafhankelijk": {
+    "lijst": "Onafhankelijk",
+    "partij": "lokaal"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "null": {
+    "lijst": "Fractie niet geregistreerd",
+    "partij": "onbekend"
+   }
+  },
+  "coalitie": [
+   "cd&v/N-VA"
+  ],
+  "burgemeester_partij": "cdv",
+  "opmerking": "Eén raadslid (René Rits) staat in de mandatendatabank zonder fractie.",
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Laakdal"
+  ],
+  "zekerheid": "middel"
+ },
+ "lier": {
+  "fracties": {
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "missie2500": {
+    "lijst": "Missie2500 (CD&V + Groen-Lier&Ko + onafhankelijken)",
+    "partij": "lokaal"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "Lokaal Liberaal": {
+    "lijst": "Lokaal Liberaal (Open Vld)",
+    "partij": "openvld"
+   },
+   "Vooruit": {
+    "lijst": "Vooruit",
+    "partij": "vooruit"
+   }
+  },
+  "coalitie": [
+   "N-VA",
+   "Lokaal Liberaal"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Lier_(Belgi%C3%AB)",
+   "https://www.vrt.be/vrtnws/nl/2024/06/11/lier-gemeenteraadsverkiezingen-veiligheid-leegstand/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "lille": {
+  "fracties": {
+   "L-vier": {
+    "lijst": "L-Vier (CD&V)",
+    "partij": "cdv"
+   },
+   "Inzet Sociaal&Groen": {
+    "lijst": "Inzet Sociaal&Groen (Groen)",
+    "partij": "groen"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "LEF": {
+    "lijst": "LEF",
+    "partij": "lokaal"
+   }
+  },
+  "coalitie": [
+   "N-VA",
+   "LEF"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Lille_(Belgi%C3%AB)"
+  ],
+  "zekerheid": "hoog"
+ },
+ "lint": {
+  "fracties": {
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "cd&v": {
+    "lijst": "CD&V",
+    "partij": "cdv"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "Team Lint": {
+    "lijst": "Team Lint",
+    "partij": "onbekend"
+   },
+   "'voor Lint'": {
+    "lijst": "Voor Lint (Open Vld)",
+    "partij": "openvld"
+   },
+   "GROENXL": {
+    "lijst": "GroenXL",
+    "partij": "groen"
+   }
+  },
+  "coalitie": [
+   "N-VA",
+   "'voor Lint'"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Lint_(Belgi%C3%AB)"
+  ],
+  "zekerheid": "hoog"
+ },
+ "malle": {
+  "fracties": {
+   "OOSTWEST": {
+    "lijst": "OostWest",
+    "partij": "lokaal"
+   },
+   "Progressief Malle": {
+    "lijst": "Progressief Malle (Vooruit + Groen)",
+    "partij": "lokaal"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "DBM-CD&V": {
+    "lijst": "DBM-CD&V",
+    "partij": "cdv"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   }
+  },
+  "coalitie": [
+   "N-VA",
+   "OOSTWEST",
+   "Progressief Malle"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Malle",
+   "https://www.vrt.be/vrtnws/nl/2024/11/25/malle-coalitie-n-va-oostwest-progressief-malle/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "mechelen": {
+  "fracties": {
+   "Voor Mechelen": {
+    "lijst": "Voor Mechelen (Open Vld + Groen)",
+    "partij": "openvld"
+   },
+   "cd&v Mechelen": {
+    "lijst": "CD&V Mechelen",
+    "partij": "cdv"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "Vooruit": {
+    "lijst": "Vooruit",
+    "partij": "vooruit"
+   },
+   "PVDA": {
+    "lijst": "PVDA",
+    "partij": "pvda"
+   }
+  },
+  "coalitie": [
+   "Voor Mechelen",
+   "Vooruit"
+  ],
+  "burgemeester_partij": "openvld",
+  "opmerking": "Voor Mechelen heeft 19 van de 43 zetels en bestuurt samen met Vooruit.",
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Mechelen_(stad)",
+   "https://www.vrt.be/vrtnws/nl/2024/10/24/bart-somers-mechelen-vooruit-verbeurgt-coalitie-groen/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "meerhout": {
+  "fracties": {
+   "cd-Meerhout": {
+    "lijst": "CD Meerhout (CD&V)",
+    "partij": "cdv"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "MERRET": {
+    "lijst": "MERRET (Open Vld)",
+    "partij": "openvld"
+   },
+   "Vooruit": {
+    "lijst": "Vooruit",
+    "partij": "vooruit"
+   },
+   "N-VA PLUS": {
+    "lijst": "N-VA Plus",
+    "partij": "nva"
+   }
+  },
+  "coalitie": [
+   "Vooruit",
+   "N-VA PLUS",
+   "MERRET"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Meerhout"
+  ],
+  "zekerheid": "hoog"
+ },
+ "merksplas": {
+  "fracties": {
+   "Leefbaar Merksplas": {
+    "lijst": "Leefbaar Merksplas (Open Vld)",
+    "partij": "openvld"
+   },
+   "visie 2330": {
+    "lijst": "Visie 2330 (N-VA)",
+    "partij": "nva"
+   }
+  },
+  "coalitie": [
+   "Leefbaar Merksplas"
+  ],
+  "burgemeester_partij": "openvld",
+  "opmerking": "Leefbaar Merksplas is een lokale lijst; burgemeester Frank Wilrycx is lid van Anders (vroeger Open Vld).",
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Merksplas",
+   "https://nl.wikipedia.org/wiki/Frank_Wilrycx",
+   "https://www.vrt.be/vrtnws/nl/2024/10/13/liberale-burgemeesters-provincie-antwerpen/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "mol": {
+  "fracties": {
+   "cd&v teamWim": {
+    "lijst": "CD&V Team Wim",
+    "partij": "cdv"
+   },
+   "ProMol": {
+    "lijst": "Pro Mol (Open Vld)",
+    "partij": "openvld"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "VooruitMemo": {
+    "lijst": "VooruitMemo",
+    "partij": "vooruit"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   }
+  },
+  "coalitie": [
+   "cd&v teamWim",
+   "N-VA"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Mol_(Belgi%C3%AB)"
+  ],
+  "zekerheid": "hoog"
+ },
+ "mortsel": {
+  "fracties": {
+   "Groen Vooruit": {
+    "lijst": "Groen Vooruit",
+    "partij": "groen"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "PRO-Mortsel": {
+    "lijst": "PRO-Mortsel",
+    "partij": "lokaal"
+   },
+   "VLD": {
+    "lijst": "Open Vld",
+    "partij": "openvld"
+   },
+   "PVDA": {
+    "lijst": "PVDA",
+    "partij": "pvda"
+   }
+  },
+  "coalitie": [
+   "Groen Vooruit",
+   "PRO-Mortsel"
+  ],
+  "burgemeester_partij": "groen",
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Mortsel",
+   "https://www.vrt.be/vrtnws/nl/2024/10/22/morstel-levert-eerste-groene-burgemeester-in-vlaanderen-michiel/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "niel": {
+  "fracties": {
+   "Vooruit én Groen": {
+    "lijst": "Vooruit én Groen",
+    "partij": "vooruit"
+   },
+   "Team Burgemeester": {
+    "lijst": "Team 2845 (Open Vld)",
+    "partij": "openvld"
+   },
+   "Burgerbelangen Niel": {
+    "lijst": "Burgerbelangen Niel",
+    "partij": "onbekend"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "N-VA + CD&V": {
+    "lijst": "N-VA + CD&V",
+    "partij": "lokaal"
+   },
+   "Onafhankelijk": {
+    "lijst": "Onafhankelijk",
+    "partij": "lokaal"
+   }
+  },
+  "coalitie": [
+   "Vooruit én Groen",
+   "Burgerbelangen Niel",
+   "N-VA + CD&V"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": "In juni 2026 werd Team 2845 (Open Vld) uit de coalitie gezet en vervangen door Burgerbelangen Niel. Ingrid Meulders is burgemeester sinds augustus 2026.",
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Niel_(Antwerpen)",
+   "https://www.vrt.be/vrtnws/nl/2026/06/02/niel-coalitie-burgerbelangen-in-de-plaats-van-team2845/",
+   "https://www.vrt.be/vrtnws/nl/2024/10/29/gemeenteraadsverkiezingen-niel-initiatiefrecht/"
+  ],
+  "zekerheid": "middel"
+ },
+ "nijlen": {
+  "fracties": {
+   "TROTS": {
+    "lijst": "TROTS (CD&V + N&U)",
+    "partij": "cdv"
+   },
+   "N-VA - NIEUW NIJLEN": {
+    "lijst": "N-VA - Nieuw Nijlen",
+    "partij": "nva"
+   },
+   "GROEN&PRO": {
+    "lijst": "Groen & PRO",
+    "partij": "groen"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "Voor 2560": {
+    "lijst": "Voor 2560 (Vooruit + Open Vld)",
+    "partij": "lokaal"
+   }
+  },
+  "coalitie": [
+   "N-VA - NIEUW NIJLEN",
+   "Voor 2560"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Nijlen"
+  ],
+  "zekerheid": "hoog"
+ },
+ "olen": {
+  "fracties": {
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "O1": {
+    "lijst": "O1",
+    "partij": "lokaal"
+   },
+   "GROEN": {
+    "lijst": "Groen",
+    "partij": "groen"
+   },
+   "cd&v": {
+    "lijst": "CD&V",
+    "partij": "cdv"
+   },
+   "Vooruit": {
+    "lijst": "Vooruit",
+    "partij": "vooruit"
+   }
+  },
+  "coalitie": [
+   "cd&v",
+   "O1"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Olen_(Belgi%C3%AB)"
+  ],
+  "zekerheid": "hoog"
+ },
+ "oud-turnhout": {
+  "fracties": {
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "Vooruit": {
+    "lijst": "Vooruit",
+    "partij": "vooruit"
+   },
+   "GOUDT": {
+    "lijst": "GOUDT",
+    "partij": "onbekend"
+   },
+   "GROEN": {
+    "lijst": "Groen",
+    "partij": "groen"
+   },
+   "cd&v": {
+    "lijst": "CD&V",
+    "partij": "cdv"
+   }
+  },
+  "coalitie": [
+   "GOUDT",
+   "Vooruit",
+   "cd&v",
+   "GROEN"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": "Van GOUDT, de lijst van de burgemeester, is geen band met een nationale partij teruggevonden.",
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Oud-Turnhout"
+  ],
+  "zekerheid": "middel"
+ },
+ "putte": {
+  "fracties": {
+   "cd&v": {
+    "lijst": "CD&V",
+    "partij": "cdv"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "Lijst Burgemeester": {
+    "lijst": "Lijst Burgemeester (Open Vld)",
+    "partij": "openvld"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "De Ploeg": {
+    "lijst": "De Ploeg",
+    "partij": "lokaal"
+   }
+  },
+  "coalitie": [
+   "cd&v",
+   "De Ploeg",
+   "N-VA"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Putte_(Belgische_gemeente)",
+   "https://www.vrt.be/vrtnws/nl/2024/10/13/liberale-burgemeesters-provincie-antwerpen/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "puurs-sint-amands": {
+  "fracties": {
+   "cd&v-teamkoen": {
+    "lijst": "CD&V - Team Koen",
+    "partij": "cdv"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "Open GROEN": {
+    "lijst": "Open Groen",
+    "partij": "groen"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   }
+  },
+  "coalitie": [
+   "cd&v-teamkoen"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Puurs-Sint-Amands"
+  ],
+  "zekerheid": "hoog"
+ },
+ "ranst": {
+  "fracties": {
+   "GROEN": {
+    "lijst": "Groen",
+    "partij": "groen"
+   },
+   "PIT": {
+    "lijst": "PIT (ex-CD&V, Goesting en onafhankelijken)",
+    "partij": "lokaal"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "Vrij Ranst.": {
+    "lijst": "Vrij Ranst (ex-Open Vld)",
+    "partij": "lokaal"
+   }
+  },
+  "coalitie": [
+   "PIT",
+   "VLAAMS BELANG",
+   "Vrij Ranst."
+  ],
+  "burgemeester_partij": null,
+  "opmerking": "Coalitie met Vlaams Belang. De mandatarissen van PIT en Vrij Ranst met een lidkaart van CD&V of Open Vld werden uit hun partij gezet.",
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Ranst"
+  ],
+  "zekerheid": "hoog"
+ },
+ "ravels": {
+  "fracties": {
+   "cd&v": {
+    "lijst": "CD&V",
+    "partij": "cdv"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "GROEN Ravels": {
+    "lijst": "Groen Ravels",
+    "partij": "groen"
+   }
+  },
+  "coalitie": [
+   "cd&v"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Ravels"
+  ],
+  "zekerheid": "hoog"
+ },
+ "retie": {
+  "fracties": {
+   "RIA - Retie In Actie": {
+    "lijst": "RIA - Retie In Actie",
+    "partij": "lokaal"
+   },
+   "Nieuw Retie": {
+    "lijst": "Nieuw Retie",
+    "partij": "lokaal"
+   }
+  },
+  "coalitie": [
+   "Nieuw Retie"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": "Natalie Adriaensen volgde eind november 2026 partijgenoot Patrick Geuens op als burgemeester.",
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Retie",
+   "https://www.vrt.be/vrtnws/nl/2026/06/03/patrick-geuens-natalie-adriaensen-burgemeester-wissel-retie/",
+   "https://www.vrt.be/vrtnws/nl/2024/10/13/retie-nipt-absolute-meerderheid/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "rijkevorsel": {
+  "fracties": {
+   "samen2310": {
+    "lijst": "Samen2310 (CD&V)",
+    "partij": "cdv"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "GemeenteBelangen+": {
+    "lijst": "GemeenteBelangen+ (Open Vld)",
+    "partij": "openvld"
+   },
+   "GROEN Rijkevorsel": {
+    "lijst": "Groen Rijkevorsel",
+    "partij": "groen"
+   }
+  },
+  "coalitie": [
+   "N-VA",
+   "samen2310"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Rijkevorsel"
+  ],
+  "zekerheid": "hoog"
+ },
+ "rumst": {
+  "fracties": {
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "Vooruit en Groen": {
+    "lijst": "Vooruit en Groen",
+    "partij": "vooruit"
+   },
+   "LOKAAL2840": {
+    "lijst": "Lokaal2840 (CD&V + 3 Dorpen)",
+    "partij": "cdv"
+   },
+   "Onafhankelijk": {
+    "lijst": "Onafhankelijk",
+    "partij": "lokaal"
+   }
+  },
+  "coalitie": [
+   "N-VA",
+   "Vooruit en Groen"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": "Wikipedia telt 14 zetels voor de coalitie; volgens de mandatendatabank zijn het er nu 13.",
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Rumst"
+  ],
+  "zekerheid": "middel"
+ },
+ "schelle": {
+  "fracties": {
+   "cd&v": {
+    "lijst": "CD&V",
+    "partij": "cdv"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "GROEN": {
+    "lijst": "Groen",
+    "partij": "groen"
+   },
+   "Vooruit": {
+    "lijst": "Vooruit",
+    "partij": "vooruit"
+   }
+  },
+  "coalitie": [
+   "cd&v",
+   "GROEN"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Schelle_(Belgi%C3%AB)"
+  ],
+  "zekerheid": "hoog"
+ },
+ "schilde": {
+  "fracties": {
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "DORP24": {
+    "lijst": "DORP24 (CD&V)",
+    "partij": "cdv"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "Lokaal-Liberaal": {
+    "lijst": "Lokaal Liberaal (Open Vld)",
+    "partij": "openvld"
+   }
+  },
+  "coalitie": [
+   "N-VA",
+   "Lokaal-Liberaal"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Schilde"
+  ],
+  "zekerheid": "hoog"
+ },
+ "schoten": {
+  "fracties": {
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "cd&v plus": {
+    "lijst": "CD&V Plus",
+    "partij": "cdv"
+   },
+   "Groen": {
+    "lijst": "Groen",
+    "partij": "groen"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "Vooruit": {
+    "lijst": "Vooruit",
+    "partij": "vooruit"
+   }
+  },
+  "coalitie": [
+   "N-VA",
+   "cd&v plus"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Schoten_(Belgi%C3%AB)"
+  ],
+  "zekerheid": "hoog"
+ },
+ "sint-katelijne-waver": {
+  "fracties": {
+   "Samen Anders": {
+    "lijst": "Samen Anders (Open Vld + Vooruit + onafhankelijken)",
+    "partij": "openvld"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "cd&v": {
+    "lijst": "CD&V",
+    "partij": "cdv"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   }
+  },
+  "coalitie": [
+   "Samen Anders",
+   "cd&v"
+  ],
+  "burgemeester_partij": "openvld",
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Sint-Katelijne-Waver",
+   "https://www.vrt.be/vrtnws/nl/2025/02/20/sint-katelijne-waver-gaat-bestuursakkoord-voorleggen-aan-inwoner/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "stabroek": {
+  "fracties": {
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "PuSH": {
+    "lijst": "PuSH (Open Vld)",
+    "partij": "openvld"
+   },
+   "STERK2940": {
+    "lijst": "STERK2940 (CD&V + Vooruit + Groen + onafhankelijken)",
+    "partij": "lokaal"
+   }
+  },
+  "coalitie": [
+   "STERK2940",
+   "N-VA"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": "STERK2940 is een kartel; de partij van de burgemeester zelf is niet in de geraadpleegde bronnen vermeld.",
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Stabroek_(Belgi%C3%AB)",
+   "https://www.vrt.be/vrtnws/nl/2024/11/14/stabroek-coalitie-sterk-2940-n-va/",
+   "https://www.vrt.be/vrtnws/nl/2024/10/14/stabroek-verkiezingen-frans-jongenelen/"
+  ],
+  "zekerheid": "middel"
+ },
+ "turnhout": {
+  "fracties": {
+   "Vooruit": {
+    "lijst": "Vooruit",
+    "partij": "vooruit"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "N-VA cd&v": {
+    "lijst": "N-VA/CD&V",
+    "partij": "nva"
+   },
+   "TIM": {
+    "lijst": "TIM (Turnhout Iedereen Mee)",
+    "partij": "lokaal"
+   },
+   "GROEN": {
+    "lijst": "Groen",
+    "partij": "groen"
+   },
+   "PVDA": {
+    "lijst": "PVDA",
+    "partij": "pvda"
+   }
+  },
+  "coalitie": [
+   "Vooruit",
+   "N-VA cd&v"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Turnhout",
+   "https://www.vrt.be/vrtnws/nl/2024/10/21/coalitie-turnhout-vooruit-n-va-cd-v/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "vorselaar": {
+  "fracties": {
+   "Koester 2290": {
+    "lijst": "Koester 2290 (CD&V)",
+    "partij": "cdv"
+   },
+   "ACTIEV": {
+    "lijst": "ActieV",
+    "partij": "lokaal"
+   }
+  },
+  "coalitie": [
+   "Koester 2290",
+   "ACTIEV"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": "Alle fracties zitten in de coalitie; er is geen oppositie.",
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Vorselaar",
+   "https://www.vrt.be/vrtnws/nl/2024/10/26/monstercoalitie-vorselaar-alle-partijen-in-gemeenteraad-werken/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "vosselaar": {
+  "fracties": {
+   "VOLK*": {
+    "lijst": "VOLK* (CD&V)",
+    "partij": "cdv"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "V!SIE op Vosselaar": {
+    "lijst": "V!SIE op Vosselaar (met Vosselaar Vooruit)",
+    "partij": "lokaal"
+   },
+   "VOORUIT Vosselaar": {
+    "lijst": "Vooruit Vosselaar",
+    "partij": "vooruit"
+   }
+  },
+  "coalitie": [
+   "VOLK*",
+   "V!SIE op Vosselaar",
+   "VOORUIT Vosselaar"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": "Vooruit Vosselaar zit in de coalitie, maar heeft geen schepen.",
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Vosselaar"
+  ],
+  "zekerheid": "hoog"
+ },
+ "westerlo": {
+  "fracties": {
+   "cd&v Westerlo": {
+    "lijst": "CD&V Westerlo",
+    "partij": "cdv"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "POSITIEF Westerlo": {
+    "lijst": "Positief Westerlo (Open Vld)",
+    "partij": "openvld"
+   }
+  },
+  "coalitie": [
+   "cd&v Westerlo"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Westerlo_(Belgi%C3%AB)"
+  ],
+  "zekerheid": "hoog"
+ },
+ "wijnegem": {
+  "fracties": {
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "dorpspartij durf!": {
+    "lijst": "Dorpspartij durf!",
+    "partij": "lokaal"
+   },
+   "WIJ voor Wijnegem": {
+    "lijst": "WIJ voor Wijnegem (CD&V + Open Vld)",
+    "partij": "lokaal"
+   }
+  },
+  "coalitie": [
+   "dorpspartij durf!",
+   "N-VA"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": "De mandatendatabank telt 20 zetelende raadsleden voor 21 zetels: één raadslid is verhinderd.",
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Wijnegem"
+  ],
+  "zekerheid": "hoog"
+ },
+ "willebroek": {
+  "fracties": {
+   "N-VA Team Eddy": {
+    "lijst": "N-VA Team Eddy",
+    "partij": "nva"
+   },
+   "Forta Vox": {
+    "lijst": "Forta Vox",
+    "partij": "lokaal"
+   },
+   "Iedereen 2830": {
+    "lijst": "Iedereen 2830 (Vooruit + CD&V + onafhankelijken)",
+    "partij": "lokaal"
+   },
+   "Onafhankelijk": {
+    "lijst": "Onafhankelijk",
+    "partij": "lokaal"
+   }
+  },
+  "coalitie": [
+   "N-VA Team Eddy",
+   "Iedereen 2830"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": "Karim Hassoun werd in januari 2025 uit Iedereen 2830 gezet en zetelt onafhankelijk. Forta Vox is een afsplitsing van Vlaams Belang (april 2025).",
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Willebroek",
+   "https://www.vrt.be/vrtnws/nl/2025/04/23/vlaams-belang-willebroek-forta-vox-afsplitsing-veronique-de-weve/",
+   "https://www.vrt.be/vrtnws/nl/2025/01/07/witte-rook-in-willebroek-iedereen2830-offert-karim-hassoun-op-v/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "wommelgem": {
+  "fracties": {
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "Lokaal Liberaal": {
+    "lijst": "Lokaal Liberaal (Open Vld)",
+    "partij": "openvld"
+   },
+   "Wommelgemse Belangen": {
+    "lijst": "Wommelgemse Belangen",
+    "partij": "onbekend"
+   },
+   "GROEN": {
+    "lijst": "Groen",
+    "partij": "groen"
+   },
+   "Gemeentebelangen": {
+    "lijst": "Gemeentebelangen (CD&V)",
+    "partij": "cdv"
+   }
+  },
+  "coalitie": [
+   "N-VA",
+   "Lokaal Liberaal"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Wommelgem"
+  ],
+  "zekerheid": "hoog"
+ },
+ "wuustwezel": {
+  "fracties": {
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "GROEN PLUS": {
+    "lijst": "GROEN PLUS (Groen + Vooruit)",
+    "partij": "groen"
+   },
+   "cd&v": {
+    "lijst": "CD&V",
+    "partij": "cdv"
+   },
+   "P.R.O. Wuustwezel": {
+    "lijst": "P.R.O. Wuustwezel (Open Vld)",
+    "partij": "openvld"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   }
+  },
+  "coalitie": [
+   "cd&v"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Wuustwezel"
+  ],
+  "zekerheid": "hoog"
+ },
+ "zandhoven": {
+  "fracties": {
+   "cd&v": {
+    "lijst": "CD&V",
+    "partij": "cdv"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   }
+  },
+  "coalitie": [
+   "cd&v"
+  ],
+  "burgemeester_partij": null,
+  "opmerking": "Steven Van Staeyen volgde in maart 2026 Luc Van Hove (CD&V) op als burgemeester.",
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Zandhoven",
+   "https://www.vrt.be/vrtnws/nl/2026/02/19/afscheid-luc-van-hove-burgemeester-zandhoven-na-19-jaar/"
+  ],
+  "zekerheid": "hoog"
+ },
+ "zoersel": {
+  "fracties": {
+   "VLAAMS BELANG": {
+    "lijst": "Vlaams Belang",
+    "partij": "vb"
+   },
+   "cd&v+Vooruit": {
+    "lijst": "CD&V+Vooruit",
+    "partij": "cdv"
+   },
+   "TEAM PAUL": {
+    "lijst": "TEAM PAUL (Open Vld)",
+    "partij": "openvld"
+   },
+   "N-VA": {
+    "lijst": "N-VA",
+    "partij": "nva"
+   },
+   "Heerlijk Zoersel": {
+    "lijst": "H-eerlijk Zoersel",
+    "partij": "onbekend"
+   },
+   "GROEN": {
+    "lijst": "Groen",
+    "partij": "groen"
+   }
+  },
+  "coalitie": [
+   "cd&v+Vooruit",
+   "N-VA"
+  ],
+  "burgemeester_partij": "cdv",
+  "opmerking": null,
+  "bronnen": [
+   "https://nl.wikipedia.org/wiki/Zoersel"
+  ],
+  "zekerheid": "hoog"
+ }
+}

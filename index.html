@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kaart van Vlaanderen: gemeenten en hun besturen</title>
+<meta name="claude:search" content="Interactieve kaart van Vlaanderen met alle 285 gemeenten en hun deelgemeenten. Klik op een gemeente voor burgemeester, schepencollege, coalitie en gemeenteraad in partijkleuren, of kleur de kaart volgens burgemeesterspartij, coalitie, grootste partij, provincie, intercommunale, politiezone of hulpverleningszone. Een tijdlijn toont alle gemeentefusies van 1961 tot 2025. Politieke atlas, bestuurskaart, fusiekaart.">
+<meta name="description" content="Interactieve kaart van de Vlaamse gemeenten en deelgemeenten, met burgemeesters, coalities, gemeenteraden, intercommunales en alle fusies sinds 1961.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="fusies.css">
+<script>try{var t=localStorage.getItem('thema');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<aside class="zij" aria-label="Kaartinstellingen">
+  <header class="kop">
+    <h1>Kaart van Vlaanderen</h1>
+    <p class="kop-sub">Gemeentebesturen 2025-2030</p>
+    <div class="weergave" role="group" aria-label="Weergave"><button type="button" data-weergave="besturen" aria-pressed="true">Besturen</button><button type="button" data-weergave="fusies" aria-pressed="false">Fusies</button></div>
+    <div class="zoek" role="search">
+      <label class="vh" for="zoek">Zoek een gemeente, deelgemeente, burgemeester, intercommunale of zone</label>
+      <input id="zoek" type="text" inputmode="search" enterkeyhint="search" placeholder="Zoek gemeente, naam of zone" autocomplete="off" spellcheck="false"
+        role="combobox" aria-expanded="false" aria-controls="zoek-lijst" aria-autocomplete="list">
+      <button type="button" id="zoek-wis" class="kruis" aria-label="Zoekveld leegmaken" hidden>&times;</button>
+      <ul id="zoek-lijst" role="listbox" aria-label="Zoekresultaten" hidden></ul>
+    </div>
+  </header>
+  <fieldset class="modi" id="modi"><legend>Kleur de kaart volgens</legend></fieldset>
+  <section class="legende" id="legende" aria-labelledby="legende-kop">
+    <button type="button" id="legende-greep" class="legende-greep" aria-expanded="false" aria-controls="legende-inhoud"><span id="legende-greep-tekst">Legende</span></button>
+    <h2 id="legende-kop" class="vh">Legende</h2>
+    <div id="legende-inhoud"></div>
+  </section>
+  <footer class="voet">
+    <button type="button" id="knop-tabel">Tabel</button>
+    <button type="button" id="knop-info">Over de kaart</button>
+    <button type="button" id="knop-thema">Donker</button>
+  </footer>
+</aside>
+
+<main class="kaart" id="kaart">
+  <svg id="svg" tabindex="0" role="application" aria-label="Kaart van de Vlaamse gemeenten. Pijltjes verschuiven, plus en min zoomen, 0 toont heel Vlaanderen. Gebruik het zoekveld of de tabel om een gemeente te kiezen."></svg>
+  <canvas id="lijnen" aria-hidden="true"></canvas>
+  <svg id="mark" aria-hidden="true"></svg>
+  <canvas id="labels" aria-hidden="true"></canvas>
+  <div class="knoppen" role="group" aria-label="Kaartbediening">
+    <button type="button" id="deel-knop" class="deel-knop" aria-pressed="false" title="Deelgemeentegrenzen altijd tonen">Deelgemeenten</button>
+    <button type="button" id="zoom-in" aria-label="Inzoomen">+</button>
+    <button type="button" id="zoom-uit" aria-label="Uitzoomen">&minus;</button>
+    <button type="button" id="zoom-reset" aria-label="Heel Vlaanderen tonen" title="Heel Vlaanderen tonen"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M3 7V3h4M13 3h4v4M17 13v4h-4M7 17H3v-4" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+  </div>
+  <p class="bron-regel">Grenzen &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap-bijdragers</a> via Overture Maps</p>
+  <div id="melding" class="melding" role="status">Kaart laden&hellip;</div>
+</main>
+
+<section id="detail" class="detail" aria-label="Gegevens van de gekozen gemeente" hidden>
+  <button type="button" id="greep" class="greep" aria-label="Paneel groter of kleiner maken"><span></span></button>
+  <div id="detail-inhoud" class="detail-inhoud" tabindex="-1"></div>
+</section>
+
+<div id="tip" class="tip" hidden></div>
+<div id="aankondiging" class="vh" aria-live="polite"></div>
+
+<dialog id="dlg-tabel" class="dlg dlg-breed" aria-labelledby="tabel-kop">
+  <div class="dlg-kop"><h2 id="tabel-kop">Alle gemeenten</h2><button type="button" class="kruis" data-sluit aria-label="Sluiten">&times;</button></div>
+  <div class="tabel-rol" id="tabel-rol" tabindex="0"></div>
+</dialog>
+<dialog id="dlg-info" class="dlg" aria-labelledby="info-kop">
+  <div class="dlg-kop"><h2 id="info-kop">Over de kaart</h2><button type="button" class="kruis" data-sluit aria-label="Sluiten">&times;</button></div>
+  <div class="info" id="info"></div>
+</dialog>
+
+<div id="fusies" hidden>
+<aside aria-label="Fusies">
+  <header>
+    <h1>Gemeentefusies in Vlaanderen</h1>
+    <div class="weergave" role="group" aria-label="Weergave"><button type="button" data-weergave="besturen" aria-pressed="false">Besturen</button><button type="button" data-weergave="fusies" aria-pressed="true">Fusies</button></div>
+    <div class="zoek">
+      <label class="vh" for="f-zoek">Zoek een dorp, stad of verdwenen gemeente</label>
+      <input id="f-zoek" type="text" inputmode="search" placeholder="Zoek dorp of verdwenen gemeente" autocomplete="off" spellcheck="false">
+      <ul id="treffers" aria-label="Zoekresultaten" hidden></ul>
+    </div>
+  </header>
+  <div id="inhoud" tabindex="-1"></div>
+  <footer><button type="button" id="f-knop-info">Over deze kaart</button></footer>
+</aside>
+<main id="f-kaart">
+  <canvas id="doek" tabindex="0" role="img" aria-label="Kaart van de Vlaamse gemeenten in het gekozen jaar. Pijltjes verschuiven, plus en min zoomen, 0 toont heel Vlaanderen. Alle fusies staan ook in de lijst."></canvas>
+  <div class="zoomknoppen" role="group" aria-label="Kaartbediening">
+    <button type="button" id="f-in" aria-label="Inzoomen">+</button><button type="button" id="f-uit" aria-label="Uitzoomen">&minus;</button><button type="button" id="f-heel" aria-label="Heel Vlaanderen tonen">&#x2922;</button>
+  </div>
+  <p id="f-melding" role="status">Kaart laden&hellip;</p>
+</main>
+<nav aria-label="Tijdlijn">
+  <button type="button" id="speel" aria-label="Tijdlijn afspelen"><span></span></button>
+  <div id="jaren"></div>
+</nav>
+<div id="f-tip" hidden></div>
+<dialog id="f-info" aria-labelledby="f-info-kop">
+  <h2 id="f-info-kop">Over deze kaart</h2>
+  <p>De kaart begint in 1961, het jaar van de Eenheidswet. Vroegere aanhechtingen staan er niet op, zoals Mariakerke bij Oostende (1899), of Oosterweel, Oorderen en Wilmarsdonk bij Antwerpen (1929). Berendrecht, Zandvliet en Lillo horen al sinds 1958 bij Antwerpen.</p>
+  <p>De stap "2031?" toont mogelijke fusies. Dat zijn plannen of uitspraken uit het nieuws, geen beslissingen.</p>
+  <p>De grenzen zijn die van de deelgemeenten van vandaag. Grenscorrecties tussen buren en gemeenten die in stukken verdeeld werden, zijn daardoor vereenvoudigd: een dorp staat bij de gemeente waar de kern naartoe ging.</p>
+  <h3>Hoe betrouwbaar is dit?</h3>
+  <p>De fusies komen uit de Nederlandstalige Wikipedia-artikels van de deelgemeenten. De aantallen zijn nagerekend: voor eind 1976 kloppen ze per provincie voor Antwerpen, Limburg, Oost- en West-Vlaanderen, en voor 1977, 1983, 2019 en 2025 klopt het Vlaamse totaal. Voor Vlaams-Brabant en voor de totalen van 1961 tot 1971 was er geen aparte telling om mee te vergelijken.</p>
+  <p>Bij drie dorpen spreken de bronnen elkaar tegen: Henis, Berg (bij Tongeren) en Beek (bij Bree). Daar volgt de kaart de meeste bronnen.</p>
+  <h3>Bronnen</h3>
+  <p><a href="https://nl.wikipedia.org/wiki/Fusies_van_Belgische_gemeenten" target="_blank" rel="noopener">Fusies van Belgische gemeenten</a>, <a href="https://nl.wikipedia.org/wiki/Evolutie_van_Belgische_gemeenten" target="_blank" rel="noopener">Evolutie van Belgische gemeenten</a> en de artikels van de deelgemeenten (Wikipedia, CC BY-SA). Grenzen &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap-bijdragers</a>, via Overture Maps (ODbL).</p>
+  <form method="dialog"><button>Sluiten</button></form>
+</dialog>
+</div>
+
+<script src="vendor/d3.min.js"></script>
+<script src="vendor/topojson-client.min.js"></script>
+<script src="fusies.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

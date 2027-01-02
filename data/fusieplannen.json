@@ -1,0 +1,23 @@
+{
+  "bijgewerkt": "2026-12-30",
+  "plannen": [
+    { "id": "zoutleeuw", "naam": "Zoutleeuw en buren", "stand": "januari 2026",
+      "gemeenten": { "zoutleeuw": "vraagt", "linter": "open", "geetbets": "open", "landen": "open", "kortenaken": "nee" },
+      "tekst": "Zoutleeuw is vragende partij en trok 10.000 euro uit om een fusie te onderzoeken. Linter staat open voor gesprekken, Geetbets sluit een fusie niet uit en Landen twijfelt. Kortenaken zei nee.",
+      "bronnen": ["https://www.vrt.be/vrtnws/nl/2026/01/02/kortenaken-zegt-nee-tegen-fusie-met-zoutleeuw-linter-en-landen/", "https://www.vlaamsparlement.be/nl/parlementair-werk/commissies/commissievergaderingen/1980569/verslag/1982917"] },
+    { "id": "meerhout", "naam": "Meerhout en een buurgemeente", "stand": "augustus 2026",
+      "gemeenten": { "meerhout": "vraagt", "geel": "open", "mol": "genoemd", "balen": "genoemd", "laakdal": "genoemd" },
+      "tekst": "Meerhout kondigde eind 2025 aan een fusie te onderzoeken wegens geldproblemen. In augustus 2026 noemde de burgemeester een fusie de laatste optie, afhankelijk van een financiële audit. Geel wil praten; van Mol, Balen en Laakdal is geen standpunt bekend.",
+      "bronnen": ["https://www.vrt.be/vrtnws/nl/2025/12/23/meerhout-fusie-onderzoeken-buurgemeenten-dramatische-financiele/", "https://p-magazine.com/nl/articles/meerhout-overweegt-fusie-geel-blijft-afwachtend", "https://www.pressreader.com/belgium/het-nieuwsblad/20260803/281681146681854"] },
+    { "id": "staden", "naam": "Staden, Houthulst en Langemark-Poelkapelle", "stand": "2022, geen recenter nieuws",
+      "gemeenten": { "staden": "genoemd", "houthulst": "genoemd", "langemark-poelkapelle": "genoemd" },
+      "tekst": "De drie voerden in 2022 informele gesprekken. Of die nog lopen, is niet bekend.",
+      "bronnen": ["https://nl.wikipedia.org/wiki/Fusies_van_Belgische_gemeenten"] },
+    { "id": "berlaar", "naam": "Berlaar", "stand": "2026", "gemeenten": { "berlaar": "open" },
+      "tekst": "Sluit een fusie op lange termijn niet uit, maar heeft geen concrete plannen.",
+      "bronnen": ["https://www.rtv.be/actualiteit/berlaar-en-bornem-laten-deur-op-een-kier-andere-kleine-gemeenten-rivierenland-willen"] },
+    { "id": "bornem", "naam": "Bornem", "stand": "2026", "gemeenten": { "bornem": "open" },
+      "tekst": "Sluit een fusie op lange termijn niet uit, maar heeft geen concrete plannen.",
+      "bronnen": ["https://www.rtv.be/actualiteit/berlaar-en-bornem-laten-deur-op-een-kier-andere-kleine-gemeenten-rivierenland-willen"] }
+  ]
+}
