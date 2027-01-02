@@ -36,7 +36,6 @@ Wissels van burgemeesters, schepenen en raadsleden die de mandatendatabank nog n
 eerst als aankondiging bij de gemeente, vanaf de ingangsdatum toegepast. `samenvoegen.py` meldt wanneer een regel weg mag of nagekeken moet worden.
 `python3 scripts/politiek/verschil.py` toont welke mandaten er tegenover de laatste commit veranderd zijn.
 Intercommunales en zones pas je rechtstreeks aan in `data/`.
-Op 1 januari 2027 fuseren de politiezones RIHO en MIDOW tot PZ Mandel; dat moet dan in `data/zones.json`.
 Mogelijke fusies (stap "2031?") staan met bron en datum in `data/fusieplannen.json`.
 Fusies pas je aan in `scripts/fusies/fusies.txt`; daarna `python3 scripts/fusies/maak.py`. De grenzen per jaar zijn samengesteld uit de
 deelgemeenten van vandaag, dus kleine grenscorrecties en gesplitste dorpen ontbreken. Twijfelgevallen staan bovenaan in dat bestand.

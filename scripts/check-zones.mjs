@@ -11,6 +11,8 @@ const TYPEVELDEN = ['id', 'naam', 'enkelvoud', 'omschrijving', 'bijgewerkt'];
 const ZONEVELDEN = ['id', 'type', 'naam', 'code', 'omschrijving', 'website', 'leden', 'volledig', 'bronnen'];
 // Gemeenten die echt in meer dan één zone van een type zitten.
 const MEERVOUDIG = { eerstelijn: ['antwerpen'] };
+// Nieuwe politiezones waarvan nog geen bron het zonenummer geeft.
+const ZONDER_NUMMER = ['politie-mandel'];
 const isUrl = (u) => typeof u === 'string' && /^https?:\/\/\S+$/.test(u) && URL.canParse(u);
 const isTekst = (t) => typeof t === 'string' && t.trim() !== '';
 const fouten = [];
@@ -45,7 +47,8 @@ for (const z of zones) {
   namen.add(`${z.type}|${z.naam}`);
   if (!isTekst(z.naam)) fout('naam is leeg');
   for (const v of ['code', 'omschrijving']) if (z[v] !== null && !isTekst(z[v])) fout(`${v} is ongeldig`);
-  if (z.type === 'politie' && !/^5\d{3}$/.test(z.code)) fout('politiezone zonder zonenummer');
+  if (z.type === 'politie' && z.code === null && ZONDER_NUMMER.includes(z.id)) console.warn(`let op: ${z.id} heeft nog geen zonenummer`);
+  else if (z.type === 'politie' && !/^5\d{3}$/.test(z.code)) fout('politiezone zonder zonenummer');
   if (z.website !== null && !isUrl(z.website)) fout('website is geen url of null');
   if (typeof z.volledig !== 'boolean') fout('volledig is geen boolean');
   if (!Array.isArray(z.bronnen) || !z.bronnen.length || !z.bronnen.every(isUrl)) fout('bronnen ontbreken of zijn ongeldig');

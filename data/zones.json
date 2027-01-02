@@ -4,8 +4,8 @@
    "id": "politie",
    "naam": "Politiezones",
    "enkelvoud": "Politiezone",
-   "omschrijving": "De lokale politie is per zone georganiseerd, voor één gemeente of voor meerdere gemeenten samen. Toestand sinds de fusies van 1 juli 2026.",
-   "bijgewerkt": "2026-12-30"
+   "omschrijving": "De lokale politie is per zone georganiseerd, voor één gemeente of voor meerdere gemeenten samen. Toestand sinds de fusie van 1 januari 2027.",
+   "bijgewerkt": "2027-01-02"
   },
   {
    "id": "hulpverlening",
@@ -1606,40 +1606,25 @@
    ]
   },
   {
-   "id": "politie-5453",
+   "id": "politie-mandel",
    "type": "politie",
-   "naam": "Politiezone RIHO",
-   "code": "5453",
-   "omschrijving": "Fuseert op 1 januari 2027 met PZ MIDOW tot PZ Mandel.",
-   "website": "https://www.pzriho.be/",
-   "leden": [
-    "hooglede",
-    "izegem",
-    "roeselare"
-   ],
-   "volledig": true,
-   "bronnen": [
-    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
-    "https://www.wikidata.org/wiki/Q1993791"
-   ]
-  },
-  {
-   "id": "politie-5454",
-   "type": "politie",
-   "naam": "Politiezone MIDOW",
-   "code": "5454",
-   "omschrijving": "Fuseert op 1 januari 2027 met PZ RIHO tot PZ Mandel.",
-   "website": "https://midow.be/",
+   "naam": "Politiezone Mandel",
+   "code": null,
+   "omschrijving": "Ontstond op 1 januari 2027 uit de zones RIHO en MIDOW.",
+   "website": null,
    "leden": [
     "dentergem",
+    "hooglede",
     "ingelmunster",
+    "izegem",
     "oostrozebeke",
+    "roeselare",
     "wielsbeke"
    ],
    "volledig": true,
    "bronnen": [
-    "https://nl.wikipedia.org/wiki/Lijst_van_politiezones_in_Belgi%C3%AB",
-    "https://www.wikidata.org/wiki/Q1880741"
+    "https://nl.wikipedia.org/wiki/Politiezone_Mandel",
+    "https://www.vrt.be/vrtnws/nl/2027/01/01/nieuwjaarsnacht-west-vlaanderen-oostende-kortrijk-brugge-roesela/"
    ]
   },
   {
